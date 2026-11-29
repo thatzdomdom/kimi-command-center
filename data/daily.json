@@ -1,32 +1,16 @@
 {
-  "date": "2026-11-27",
-  "navSgd": 10080155.0,
-  "navChgPct": -0.493,
-  "listedChgPct": -3.03,
+  "date": "2026-11-30",
+  "navSgd": 10140706.0,
+  "navChgPct": 0.381,
+  "listedChgPct": 2.384,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.2901,
-    "CNY": 0.193732,
-    "HKD": 0.164629,
-    "MYR": 0.313512
+    "USD": 1.2906,
+    "CNY": 0.194224,
+    "HKD": 0.164887,
+    "MYR": 0.313214
   },
-  "riskFlags": [
-    {
-      "level": "critical",
-      "title": "SMIC -9.1% in a day",
-      "detail": "Position is 0.8% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "Xiaomi Corp -6.7% in a day",
-      "detail": "Position is 1.2% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "Listed book -3.03% today",
-      "detail": "All listed securities combined."
-    }
-  ],
+  "riskFlags": [],
   "navHistory": [
     {
       "date": "2026-09-01",
@@ -218,14 +202,18 @@
     },
     {
       "date": "2026-11-27",
-      "nav": 10080155.0
+      "nav": 10127016.0
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 10140706.0
     }
   ],
-  "snapshotAt": "2026-11-27T07:40:09+08:00",
+  "snapshotAt": "2026-11-30T07:40:26+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3><b>NAV S$10,080,155</b> - reported -0.49% (stale baseline), recorded -0.03% d/d; essentially flat</h3>\n<ul>\n<li><b>Biggest mover:</b> Asia's Thanksgiving-Day rebound with the US shut - HSI +1.19% to 22,226.88, STI +0.65% to 4,962.64, SMIC +1.3%, Tencent +1.1%, DBS +0.6%; silver futures ~$41.7 and gold ~$3,591 in early Friday Globex, holding Wednesday's reversal</li>\n<li><b>The one thing:</b> global pushback on the Section 301 tariffs - China threatened necessary measures, Japan protested, Singapore said it was very disappointed (up to 20% proposed); AP confirms the US-China truce now expires Jan 10, 2027 with ~$60bn of reciprocal tariff cuts agreed. US reopens today for a 1pm ET half-session</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li>US: closed Thursday (Thanksgiving); Wednesday recap - Dow 50,183 +0.33% (1,100pt intraday recovery), SPX 7,186 -0.21%, Nasdaq 23,586 -0.62%; NVDA $149.30; ANT below $83 IPO; VIX 28.29; 10y ~4.85-4.87%. Friday half-session 9:30am-1pm ET</li>\n<li>Asia Thu: HSI 22,226.88 +1.19% <a href=\"https://en.kabutan.com/jp/news/n202611261095\">Kabutan</a>; STI 4,962.64 +0.65% <a href=\"https://tradingeconomics.com/singapore/stock-market\">Trading Economics</a>; DBS S$65.85 +0.63%; Tencent HK$341.00 +1.07%; SMIC HK$45.88 +1.28%; Xiaomi HK$26.60 +0.15% (holding after Q3: net profit -68% y/y to RMB3.88bn, revenue RMB107.2bn -5%)</li>\n<li>Metals (Fri morning Globex, indicative): silver ~$41.7, gold ~$3,591; Wednesday spot closes silver ~$41.12 +0.8%, gold ~$3,576 +0.6% <a href=\"https://www.kitco.com/news/article/2026-11-25/gold-silver-reverse-early-losses-wall-street-rebounds-ahead-thanksgiving\">Kitco</a>; miners Wed: GDX $73.89 +3.5%, SILJ $19.91 +4.3%, SLVP $25.84 +4.4%</li>\n<li>FX: USDSGD 1.2901; USDCNY ~6.66; USDHKD ~7.84</li>\n</ul>\n<h3>Flags</h3>\n<ul>\n<li>3 critical flags: SMIC -9.1% and Xiaomi -6.7% are 5-session windows anchored to 11-19 closes (actual Thu moves +1.28% and +0.15%); listed book -3.03% same artefact; recorded NAV -0.03% d/d is the truth</li>\n<li>Tencent's flag cleared after Thursday's +1.1%. L46.SI Yahoo 404 - 42nd session</li>\n</ul>\n<h3>Insider trades</h3>\n<ul>\n<li><b>None found for held names in the Nov 20-27 window.</b> Keppel REIT's only SGX item this week (25-Nov) was conference slides, not a dealing</li>\n<li>SGX API still 401 (13th trading day); Wing Tai pause 15 sessions; no HKEX filings for Tencent/SMIC/Xiaomi; US holdings are ETFs</li>\n</ul>\n<h3>Congress trades</h3>\n<ul>\n<li>No new filings after 11/24 (Thanksgiving freeze). Freshest: House Republican (WY-1), filed 11/23 - NVDA partial sale (10/14), MSFT sales, software sales; buys in MU, TSM x2, TSLA, NVDA (4/29) <a href=\"https://unusualwhales.com/politics\">Unusual Whales</a></li>\n<li>Senate Democrat (CT), filed 11/24 - repeated buys of MH Four Winds LLC / MH Built to Last LLC private interests (clips up to $500K-1M); one stock sale: Starling Oncology <a href=\"https://unusualwhales.com/politics\">Unusual Whales</a></li>\n</ul>\n<h3>Trump / policy</h3>\n<ul>\n<li>Global pushback on Section 301: China MFA - false premise, necessary measures pledged; Japan protested; Singapore's trade ministry very disappointed - our policies do not protect our domestic market or subsidize manufacturing for export; Malaysia and EU reject the premise; Vietnam negotiating; Thailand calls 18% better than feared <a href=\"https://krcgtv.com/news/nation-world/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans\">AP via KRCG</a></li>\n<li>Truce math: US-China truce extended two months, expires Jan 10, 2027; ~$60bn reciprocal non-sensitive tariff cuts agreed - the 301 proposals (January at earliest) land exactly on that cliff <a href=\"https://krcgtv.com/news/nation-world/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans\">AP via KRCG</a></li>\n<li>Capital Economics: new tariffs broadly replace rather than add to July's forced-labor duties, but keep core goods inflation firm into next year - feeds the Dec 9 hike calculus (~96-98% for 25bp)</li>\n<li>Rare-earth watch today: China's gallium/germanium export-control clock for Western buyers runs to Nov 27; USCC 2026 report: China's Dy/Lu/Sc/Tb/Y exports to the US fell to zero in May 2026 <a href=\"https://rareearthexchanges.com/countries/canada/\">Rare Earth Exchanges</a></li>\n<li>NVDA: Huang congressional testimony next week; closed Wednesday at $149.30 below $150</li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li>Silver line (est., ~$41.7 x 1.2901): collateral ~S$95,500; loan ~S$56,240; equity ~S$39,300; ratio ~1.70x - stable through the holiday; -$1 silver = -S$2,293 equity</li>\n<li>Singapore named on the 301 board (up to 20%) and publicly very disappointed - overhang for STI exporters, SGD, SG rates into the Jan 5 comment deadline; VNM faces the board's highest proposed rate at 35%</li>\n<li>Thin-tape Friday after a VIX-35 week; FX ~35% non-SGD (USDHKD ~7.84 peg edge, USDCNY ~6.66 into the Jan 10 cliff); metals cluster still dominant; L46.SI 404 42nd session; NAV restatements continue</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Real assets (20%):</b> trigger count advances - Wed hammer (session 1), Thu quiet hold above $3,550 with US shut (session 2), Friday half-session (session 3) with gold ~$3,591. If gold closes the week above ~$3,550, the mechanical trigger is satisfied - first unlevered tranche actionable next week; silver line gets nothing</li>\n<li><b>AI bottlenecks (15%, 0% deployed):</b> NVDA $149.30 below the $150-155 zone into testimony week; ANT below IPO - parked until post-testimony, a 2-3-session base, or the Dec 9 FOMC clears</li>\n<li><b>Defense (15%):</b> 10y ~4.85-4.87% - the 5.20% gate is 33-35bp away and receding on the safety bid; TLT gated AT 5.20% only</li>\n</ul>",
+  "briefHtml": "<h3><b>NAV S$10,140,706</b> - back above S$10.14M; recorded +0.14% d/d (Friday restated UP +S$47k); first flag-free morning in weeks</h3>\n<ul>\n<li><b>Biggest mover:</b> SMIC +16.4% to HK$53.40 - Beijing said Central Huijin should act as a quasi-stabilization fund; CSI Semiconductor Index +17.6%, biggest one-day gain on record; Tencent +3.2%, Xiaomi +4.5%</li>\n<li><b>The one thing:</b> relief everywhere - silver ~$44.4 this morning (+16.7% off Wednesday's $38.09 low), miners closed Friday +7-9%, NVDA back above $150, gallium/germanium cliff extended to Jan 27 - but the week is binary: Jensen Huang testifies Dec 1 (closed House) and Dec 3 (public Senate Banking) with three chip export-control measures in play for the year-end NDAA</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li>US Friday half-session: SPX 7,297.49 +1.60%; Nasdaq +2.31%; Dow's best week since 2022; SOX ~+5%, MU +7%+; NVDA $150.49 +0.80% (lagged chips); VIX 23.81 (-15.8%); 10y 4.94% (30y above 5.3%); gold settle 3,639.6 +2.9% <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html\">Yahoo Finance</a></li>\n<li>Miners (held, Friday US closes): GDX $79.18 +7.2%, SILJ $21.66 +8.8%, SLVP $27.86 +7.9%; VNM $16.16 -2.5% on the 35% Vietnam tariff overhang</li>\n<li>Asia Friday record chip day: CSI Semis +17.60% (record); STAR 50 +15.07%; Shanghai +3.73%; SMIC HK +16.39% HK$53.40; Hua Hong +20.69%; HSI 22,694.77 +2.11%; STI 4,995.23 +0.66%; DBS S$66.15 +0.46%; Tencent HK$352.00 +3.23%; Xiaomi HK$27.80 +4.51% <a href=\"https://mlq.ai/news/chinas-chip-stocks-post-record-176-one-day-gain-on-state-support-pledge/\">mlq.ai</a>, <a href=\"https://english.news.cn/20261127/4133ac91f9154b5290d2f532cf22adc3/c.html\">Xinhua</a></li>\n<li>This morning (early Globex, indicative): silver SI=F ~$44.42 (+2.9% vs 43.17 settle); gold GC=F ~$3,724.6 (+2.3%). FX: USDSGD 1.2906; USDCNY ~6.65; USDHKD ~7.826 (off peg edge)</li>\n</ul>\n<h3>Flags</h3>\n<ul>\n<li><b>Zero risk flags</b> - first clean snapshot in weeks; the SMIC flag cycle fully inverted (Friday morning's -9.1% window artefact, then an actual +16.4% session)</li>\n<li>navChgPct +0.38% and listedChgPct +2.38% still stale-baseline; recorded d/d +0.14% is the truth; Friday NAV restated UP to 10,127,016 (+S$47k); L46.SI Yahoo 404 - 43rd session</li>\n</ul>\n<h3>Insider trades</h3>\n<ul>\n<li><b>None found for held names in the Nov 23-30 window.</b></li>\n<li>SGX API still 401; Wing Tai dealings pause extends; no HKEX filings surfaced for Tencent/SMIC/Xiaomi; Keppel REIT's 25-Nov item was conference slides; US holdings are ETFs</li>\n</ul>\n<h3>Congress trades</h3>\n<ul>\n<li>No new filings since 11/24 (Thanksgiving freeze through the weekend). Freshest: House Republican (WY-1), filed 11/23 - NVDA partial sale (10/14), MSFT sales, software sales; buys in MU, TSM x2, TSLA, NVDA (4/29) <a href=\"https://unusualwhales.com/politics\">Unusual Whales</a></li>\n<li>Senate Democrat (CT), filed 11/24 - repeated buys of MH Four Winds LLC / MH Built to Last LLC private interests (clips up to $500K-1M); one stock sale: Starling Oncology <a href=\"https://unusualwhales.com/politics\">Unusual Whales</a></li>\n</ul>\n<h3>Trump / policy</h3>\n<ul>\n<li>China state-fund pledge (Fri): State Council says Central Huijin should operate as a quasi-stabilization fund providing liquidity in turmoil - the proximate cause of Friday's record chip session <a href=\"https://english.news.cn/20261127/4133ac91f9154b5290d2f532cf22adc3/c.html\">Xinhua</a></li>\n<li>Rare-earth cliff defused: MOFCOM extended the gallium/germanium/antimony/graphite export-control suspension two months, Nov 28 to Jan 27, 2027; military end-user prohibition remains <a href=\"https://www.globaltimes.cn/page/202611/1374956.shtml\">Global Times</a></li>\n<li>Huang testimony week: Dec 1 closed House (3 panels) + GTC DC keynote; Dec 2 GC Teter closed-door; Dec 3 Huang public Senate Banking 10am ET + Commerce's Kessler House hearing; Dec 10 Lutnick; Congress weighing three chip export-control measures for the NDAA <a href=\"https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/\">The Hill</a>, <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\">Senate Banking</a></li>\n<li>Fed blackout began Saturday ahead of Dec 8-9 FOMC (25bp hike ~96-98% priced); jobs data this week. Background cliffs: 301 comments Jan 5; truce expiry Jan 10; Singapore still on the 301 board (up to 20%); Vietnam 35% proposal unresolved</li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li>Silver line (est., ~$44.42 x 1.2906): collateral ~S$101,900; loan ~S$56,240; equity ~S$45,600; ratio ~1.81x - fully de-stressed from Wednesday's 1.55x; -$1 silver = -S$2,294 equity</li>\n<li>Binary testimony week for the AI sleeve; 10y 4.94% and 30y above 5.3% - rates tightening into the Dec 9 hike; VNM -2.5% Friday on the 35% proposal</li>\n<li>FX ~35% non-SGD (USDHKD ~7.826 off peg edge, USDCNY ~6.65 into the Jan 10 cliff); metals cluster still dominant - silver remains the book's biggest swing factor; L46.SI 404 43rd session; NAV restatements continue</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Real assets (20%) - mechanical trigger SATISFIED:</b> gold held $3,500+ through PCE, Thanksgiving and Friday (3,639.6 settle) and gaps to ~$3,724 this morning; silver $38.09 to ~$44.42 (+16.7% in four sessions); miners +7-9% Friday. First unlevered tranche signal is live per the pre-set rule; the silver line gets nothing</li>\n<li><b>AI bottlenecks (15%, 0% deployed):</b> NVDA $150.49 back above the $150-155 zone floor, but testimony week Dec 1/3 plus NDAA amendments is binary - parked until post-testimony and the Dec 9 FOMC clears</li>\n<li><b>Defense (15%):</b> 10y 4.94% - the 5.20% gate is ~26bp away and approaching again as bonds sell off on the risk rally; TLT gated AT 5.20% only</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
@@ -294,46 +282,46 @@
   ],
   "trumpWatch": [
     {
-      "title": "Global pushback on Section 301 tariffs; Singapore very disappointed",
-      "detail": "China MFA's Guo Jiakun: overcapacity is a 'false premise', Beijing will take 'necessary measures'. Japan's Kihara: 'regrettable'. Singapore's trade ministry: 'very disappointed', noting its policies do not protect the domestic market or subsidize manufacturing for export. Malaysia and the EU reject the premise; Vietnam is negotiating; Thailand calls its 18% cap better than feared.",
+      "title": "China pledges Central Huijin as quasi-stabilization fund; record chip rally",
+      "detail": "State Council (chaired by Li Qiang) said Central Huijin should act as a quasi-stabilization fund providing liquidity in turmoil and pledged a bigger role for state-backed funds. CSI Semiconductor Index +17.60%, biggest one-day gain on record; SMIC HK +16.39%, Hua Hong +20.69%. Background: new US Commerce rule restricting Chinese firms' access to advanced AI chips via overseas data centers; UBS sees Chinese suppliers taking 88% of China's AI processor market by 2028.",
+      "url": "https://english.news.cn/20261127/4133ac91f9154b5290d2f532cf22adc3/c.html"
+    },
+    {
+      "title": "Rare-earth cliff defused: China extends gallium/germanium suspension to Jan 27, 2027",
+      "detail": "MOFCOM extended the suspension of gallium/germanium/antimony/graphite export controls by two months, Nov 28, 2026 to Jan 27, 2027. The Nov 27 deadline flagged all week is gone; the military end-user prohibition remains.",
+      "url": "https://www.globaltimes.cn/page/202611/1374956.shtml"
+    },
+    {
+      "title": "Huang testimony week begins; NDAA chip export-control amendments in play",
+      "detail": "Dec 1: Huang closed-door transcribed interview with three House panels (Foreign Affairs / China Select / Intelligence), same day as Nvidia's GTC DC keynote. Dec 2: GC Tim Teter closed-door. Dec 3: Huang public testimony, Senate Banking 10:00am ET ('Protecting America's AI Advantage: Oversight of U.S. Export Controls'); Commerce's Jeffrey Kessler House hearing. Dec 10: Lutnick Senate Banking. Congress is weighing adding three semiconductor export-control measures to the year-end NDAA.",
+      "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
+    },
+    {
+      "title": "Fed blackout underway ahead of Dec 8-9 FOMC; jobs data this week",
+      "detail": "The pre-meeting quiet period began Saturday; a 25bp hike remains ~96-98% priced for Dec 9. Jobs data lands this week. 10y backed up to 4.94% and 30y above 5.3% on the risk rally.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+    },
+    {
+      "title": "Background cliffs unchanged: 301 comments Jan 5, truce expiry Jan 10",
+      "detail": "Section 301 comment deadline Jan 5; US-China truce expires Jan 10, 2027; 301 hearings Jan 25. Singapore remains named on the 301 board (up to 20%); Vietnam's proposed 35% rate unresolved - VNM fell 2.5% Friday.",
       "url": "https://krcgtv.com/news/nation-world/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans"
-    },
-    {
-      "title": "US-China truce confirmed to expire Jan 10, 2027",
-      "detail": "AP background: the truce was extended two months and now expires Jan 10, 2027; both sides agreed tariff cuts on ~$60bn of reciprocal non-sensitive products. The 301 proposals (effect 'January at the earliest') land exactly on that cliff.",
-      "url": "https://krcgtv.com/news/nation-world/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans"
-    },
-    {
-      "title": "Capital Economics: tariffs replace rather than add, but keep goods inflation firm",
-      "detail": "Stephen Brown: the new Section 301 rates broadly replace July's forced-labor duties rather than stacking fully, but will likely push prices higher and 'keep core goods inflation firm into next year' - feeds the Dec 9 hike calculus (~96-98% priced for 25bp).",
-      "url": "https://krcgtv.com/news/nation-world/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans"
-    },
-    {
-      "title": "China gallium/germanium export-control deadline lands today (Nov 27)",
-      "detail": "China's gallium/germanium export-control clock for Western buyers runs to Nov 27. USCC's 2026 report to Congress: China's exports of dysprosium, lutetium, scandium, terbium and yttrium to the US fell to zero in May 2026, with licensing delays persisting despite the truce.",
-      "url": "https://rareearthexchanges.com/countries/canada/"
-    },
-    {
-      "title": "Huang congressional testimony lands next week",
-      "detail": "Jensen Huang appears before congressional committees next week over the scandal that briefly ousted him; Trump has called a pardon 'always an option'. NVDA closed Wednesday at $149.30, below $150.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
     }
   ],
   "opportunities": [
     {
       "ticker": "Gold/Silver",
-      "thesis": "Real assets (target 20%): trigger count advancing - Wednesday's hammer (session 1), Thursday's quiet hold above $3,550 with the US shut (session 2), Friday's half-session (session 3) with gold ~$3,591 and silver ~$41.7 in early Globex. Leveraged line steady at ~1.70x, equity ~S$39.3k.",
-      "signal": "If gold closes the week above ~$3,550, the mechanical stabilisation trigger is satisfied - a first unlevered tranche becomes actionable next week; the silver line gets nothing"
+      "thesis": "Real assets (target 20%): gold held $3,500+ through PCE, Thanksgiving and Friday's half-session (3,639.6 settle) and gaps to ~$3,724 this morning; silver has run $38.09 to ~$44.42 (+16.7% in four sessions); miners closed Friday +7-9%. Leveraged line de-stressed to ~1.81x, equity ~S$45.6k.",
+      "signal": "Mechanical stabilisation trigger SATISFIED (gold closed the week above ~$3,550) - first unlevered tranche signal is live per the pre-set rule; the silver line gets nothing"
     },
     {
       "ticker": "NVDA/ANT/AI",
-      "thesis": "AI bottlenecks (target 15%, 0% deployed): NVDA $149.30 sits below the $150-155 zone into a congressional-testimony week; ANT below its $83 IPO.",
-      "signal": "Parked - earliest sensible reassessment is post-testimony; nothing deploys before a 2-3-session base or the Dec 9 FOMC clears"
+      "thesis": "AI bottlenecks (target 15%, 0% deployed): NVDA $150.49 back above the $150-155 zone floor, but testimony week (Dec 1 closed House, Dec 3 public Senate) plus NDAA chip-export amendments makes this a binary event.",
+      "signal": "Parked until post-testimony; nothing deploys before the Dec 3 hearing and the Dec 9 FOMC clear"
     },
     {
       "ticker": "TLT",
-      "thesis": "Defense (target 15%): 10y ~4.85-4.87% - the 5.20% gate is 33-35bp away and receding on the safety bid.",
-      "signal": "TLT stays gated AT 5.20% only, not in anticipation"
+      "thesis": "Defense (target 15%): 10y 4.94% and 30y above 5.3% - the 5.20% 10y gate is ~26bp away and approaching again as bonds sell off on the risk rally.",
+      "signal": "TLT stays gated AT 5.20% only, not in anticipation; watch whether the backup extends into jobs week"
     }
   ]
 }
