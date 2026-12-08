@@ -1,32 +1,16 @@
 {
-  "date": "2026-12-08",
-  "navSgd": 10115178.0,
-  "navChgPct": -0.128,
-  "listedChgPct": -0.784,
+  "date": "2026-12-09",
+  "navSgd": 10122311.0,
+  "navChgPct": -0.05,
+  "listedChgPct": -0.305,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.2928,
-    "CNY": 0.193951,
-    "HKD": 0.165016,
-    "MYR": 0.310807
+    "USD": 1.2932,
+    "CNY": 0.194093,
+    "HKD": 0.165139,
+    "MYR": 0.312367
   },
-  "riskFlags": [
-    {
-      "level": "critical",
-      "title": "SMIC -7.4% in a day",
-      "detail": "Position is 0.9% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "Xiaomi Corp -9.4% in a day",
-      "detail": "Position is 1.1% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "Tencent Holdings -5.6% in a day",
-      "detail": "Position is 0.6% of NW."
-    }
-  ],
+  "riskFlags": [],
   "navHistory": [
     {
       "date": "2026-09-01",
@@ -246,21 +230,25 @@
     },
     {
       "date": "2026-12-08",
-      "nav": 10115178.0
+      "nav": 10123012.0
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 10122311.0
     }
   ],
-  "snapshotAt": "2026-12-08T07:40:21+08:00",
+  "snapshotAt": "2026-12-09T07:40:26+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,115,178 (+0.03% recorded Mon to Tue; reported -0.13% stale baseline)</h3>\n<ul>\n<li><b>Biggest mover:</b> NVDA -5.72% to $130.87 (-13% in two sessions) after the NT 10-Q disclosed material weaknesses in internal controls; PwC audit report unreliable; 10-Q due Wednesday. ANT $115.68 -8.2% round-trips Friday's record $126; SanDisk -11% as the AI rout broadens. Gold $3,806.60 +0.6% held Sunday's jump; silver faded to $45.58.</li>\n<li><b>The one thing:</b> FOMC sits today - decision Wednesday Dec 9, 2pm ET (3am SGT Thu) with a new dot plot and Warsh presser 2:30pm ET. 25bp ~94-99% priced, but Waller's 50bp \"shock\" comment keeps the tail live; Nov CPI lands Dec 10, a day AFTER the vote. NVDA's 10-Q is due the same Wednesday night.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li>US Mon: SPX 7,222.54 -1.02%; Nasdaq 23,826.04 -1.49%; Dow 50,420.61 -0.67%; VIX 23.26 +7.3%; 10y 5.004% (-1.8bp). NVDA 130.87 -5.72% (volume 64% above avg); AMD -4.98%, AVGO -2.19%, SanDisk -11%; META +4.25%. Gold GC=F 3,806.60 +0.6%; silver SI=F 45.58 -0.2%; GDX 82.20 -0.8%, SILJ 22.71 +0.4%, SLVP 28.92 flat; VNM 16.01 +0.9%.</li>\n<li>Asia Mon: HSI 22,352 +0.4% - snapped a 4-session losing streak; Tencent HK$339.20 +1.44%; SMIC HK$51.60 +1.47%; Xiaomi HK$24.20 +0.75%. STI 4,942.29 -1.32% - broke back below 5,000; DBS S$65.80 -1.35%; Singtel S$4.10 -0.24%; CDL S$6.29 -0.32%.</li>\n</ul>\n<h3>Flags</h3>\n<ul>\n<li>3 critical flags (SMIC -7.4%, Xiaomi -9.4%, Tencent -5.6%) - all three contradict Monday's actual UP closes (+1.47%, +0.75%, +1.44%); another stale-reference artefact family, no clean decode this morning. No MYR flag (+0.40% d/d). Monday NAV restated down S$16.8k. L46.SI 404, 48th session.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found for held names in the Dec 2-8 window. (Singtel and Fraser and Neave repurchases are issuer buybacks, not insider dealings.)</li></ul>\n<h3>Congress trades</h3>\n<ul>\n<li>No new filings dated Dec 6-8; Bacon's Dec 5 batch remains newest. <b>Bacon (R-NE)</b> trade 12/05: 10 ETF buys incl. VUG, SCHF, IVV $15K-$50K each. <a href=\"https://www.congressstock.com/trades\">source</a></li>\n<li><b>Hageman (R-WY)</b> filed 12/03: MRVL sell $1K-$15K (11/17), CSCO sell $1K-$15K (11/24); PEP buys x2 ($1K-$15K and $15K-$50K); CVS sells x2 - exiting chips, buying staples/healthcare. <a href=\"https://www.congressstock.com/trades\">source</a></li>\n<li><b>Suozzi (D-NY)</b> filed 12/03: T-bill buy $15K-$50K. <b>Liccardo (D-CA)</b> filed 12/03: FHLB bonds $15K-$50K. Keating (12-01) and Dingell (12-02) aged out of the window. <a href=\"https://www.congressstock.com/trades\">source</a></li>\n</ul>\n<h3>Policy watch</h3>\n<ul>\n<li>FOMC decision Wednesday 2pm ET + dot plot + Warsh presser 2:30pm ET; Kalshi 94% 25bp / 4.5% 50bp; Waller's \"shock people\" 50bp comment keeps the tail live; CPI lands Dec 10 after the vote. <a href=\"https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting\">Chase</a></li>\n<li>NVDA NT 10-Q: material weaknesses in internal controls; PwC audit report \"can no longer be relied upon\"; no misstatement of prior financials; inquiry covers Huang-Alice Huang, Puri-Super Micro, Taiwan shipments; Warren/Wyden answers due Dec 14 incl. Singapore-billed sales. <a href=\"https://qz.com/nvidia-delays-quarterly-filing-internal-controls-120426\">Quartz</a>, <a href=\"https://www.forbes.com/sites/maryroeloffs/2026/12/04/jensen-huang-loses-more-than-11-billion-as-nvidia-shares-fall-over-sec-reported-filing-delay/\">Forbes</a></li>\n<li>Pentagon will waive the Jan 1 Chinese-minerals ban in urgent cases - contractors cannot deliver missiles/ammo/engines on domestic supplies alone; MP -6%, USAR -9%. <a href=\"https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/\">mining.com</a></li>\n<li>Cliffs: Lutnick Senate Banking Dec 10; CPI Dec 10; USTR 301 overcapacity proposal (14 economies, China 20% tied to KL truce) toward Jan 25 hearings; Xi G20 this month; truce Jan 10; gallium/germanium Jan 27. <a href=\"https://www.wiley.law/trump-administration-tariff-tracker\">Wiley</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li>Silver line ~1.86x at Monday settle (equity ~S$48,452); -$1 silver = -S$2,297.</li>\n<li>Wednesday event cluster: NVDA 10-Q lands the same night as the FOMC statement, SEP and Warsh presser (3am SGT Thu).</li>\n<li>AI rout broadening into memory (SanDisk -11%); VIX 23.26 climbing; STI broke below 5,000; DBS led institutional outflows. FX ~35% non-SGD; MYR +0.40%, no flag. Metals concentration still carries the book.</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Defense:</b> 10y 5.004%, ~20bp from the 5.20% TLT gate - back-to-back trigger sessions Wed (FOMC/SEP/Warsh) and Thu (CPI); Waller's 50bp tail could close the gap in one move. Gate unchanged.</li>\n<li><b>Real assets:</b> gold 3,806.60 holding Sunday's Globex gains; silver faded; line ~1.86x, equity ~S$48.5k. First unlevered tranche signal stands; the line gets nothing. Watch the post-FOMC metals reaction.</li>\n<li><b>AI bottlenecks:</b> park harder - NVDA 130.87 with a controls disclosure and a Dec 14 letter; the FOMC gate and the 10-Q gate land on the SAME night; do not catch the knife before both have landed.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,122,311 (recorded -0.01%; zero risk flags)</h3>\n<ul>\n<li><b>Biggest mover:</b> HK tech — Tencent +3.01% to HK$349.40 (BofA \"peak pain, returns on the horizon\"), Xiaomi +3.14%; HSI +0.9% to 22,553, 2nd straight gain on Beijing's 2027 stimulus pledge. NVDA -0.77% ($129.86), 5th straight decline, ~45% off October high.</li>\n<li><b>The one thing:</b> FOMC decides TONIGHT 2pm ET (3am SGT Thu) — 25bp ~94-99% priced, Waller 50bp tail, dot plot + Warsh presser; Nov CPI lands AFTER the vote. DOJ Megaspeed superseding indictment (Shao/Liaw/Chang) charges the Singapore-corridor smuggling ring while AG Blanche calls NVDA \"a good corporate citizen\" — perimeter drawn around Megaspeed, not Nvidia.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li><b>US Tue:</b> SPX 7,257 +0.48% · Nasdaq +0.84% · VIX 21.83 -6.15% · 10y 5.004% (~20bp from the 5.20% TLT gate). Rally but NARROW — 278 decliners vs 224 risers, Russell 2000 -0.32%; led by software/cyber (MSFT +4%, FTNT +10%). NVDA -0.77% 5th down; AMD -2.3%, MU -1.9% on target cuts. <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html\">Yahoo</a></li>\n<li><b>Asia Tue:</b> HSI 22,553 +0.9% (2nd gain) — Beijing pledges proactive fiscal + loose monetary policy for 2027; China Nov exports +30.2%, imports +41.8%. Tencent HK$349.40 +3.01%, Xiaomi HK$24.96 +3.14%, SMIC +0.58%. STI 4,940.43 -0.04%; DBS S$65.50 -0.46%, Singtel S$4.13 +0.73%, CDL S$6.32 +0.48%. <a href=\"https://tradingeconomics.com/hong-kong/stock-market/news/607643\">TE</a></li>\n<li><b>Wed HK live:</b> Tencent +3.8% ~HK$352, HSI +232 ~22,584 morning session. <a href=\"https://www.investing.com/news/stock-market-news/why-is-tencent-stock-rallying-today-93CH-5072510\">Investing</a></li>\n<li><b>Metals:</b> gold settle $3,778.50 (below $3,800), silver settle $44.975 (spot ~$45.8); GDX -0.86%, SILJ -1.45%, SLVP -0.93%, VNM -0.94%; ANT 116.80 +0.97%. Yahoo revised Monday futures settles down overnight — Tuesday settles are the line.</li>\n</ul>\n<h3>Insider</h3>\n<ul>\n<li>None found for held names in the 7-day window. Singtel \"Change of Interest — Yuen Kuan Moon\" entries (Dec 3 / Nov 14) are recurring share-plan filings, not open-market dealings.</li>\n</ul>\n<h3>Congress</h3>\n<ul>\n<li>No new filings Dec 6-9 (2nd quiet day). Newest: Bacon Dec 5 buys VUG/SCHF/IVV ($15K-$50K). Also in window: Hageman Dec 3 (sells MRVL, CSCO, CVS; buys PEP), Suozzi Dec 3 (T-bill buy), Liccardo Dec 3 (FHLB bonds). <a href=\"https://www.congressstock.com/trades\">congressstock</a></li>\n</ul>\n<h3>Policy watch</h3>\n<ul>\n<li><b>FOMC tonight</b> 2pm ET + SEP + Warsh 2:30pm; 25bp to 4.00-4.25% ~94-99% priced; votes WITHOUT Nov CPI (lands Dec 10); Jan follow-up ~53%. <a href=\"https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting\">Chase</a></li>\n<li><b>DOJ Megaspeed indictment:</b> SDNY charges Shao, Liaw (ex-Super Micro board) and Chang over diverting Nvidia-tech servers to China on behalf of Singapore-based Megaspeed; AG Blanche: NVDA \"a good corporate citizen\". <a href=\"https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700\">MarketWatch</a></li>\n<li><b>NVDA 10-Q due today</b> within extension; Warren/Wyden answers (incl. Singapore-billed sales) due Dec 14. <a href=\"https://qz.com/nvidia-delays-quarterly-filing-internal-controls-120426\">Quartz</a></li>\n<li><b>Beijing 2027 stimulus pledge</b> + China Nov trade beat; HK rate decision this week follows the Fed. <a href=\"https://tradingeconomics.com/hong-kong/stock-market/news/607643\">TE</a></li>\n<li><b>Standing cliffs:</b> Lutnick Dec 10 · CPI Dec 10 · truce Jan 10 · gallium/germanium Jan 27 · Pentagon rare-earth ban Jan 1 (waivers). <a href=\"https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals\">Wiley</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Silver line ~1.84x</b> at settle 44.975 (collateral ~S$103.4k vs S$56,240 loan; equity ~S$47.1k); ~1.87x at spot. -$1 silver = -S$2,297.</li>\n<li>Tonight's double event: FOMC + NVDA 10-Q both resolve by ~3am SGT — gap risk both ways into Thursday's Asia open.</li>\n<li>Narrow breadth (278/224 decliners/risers), VIX 21.83 still above 20; Singapore corridor in DOJ spotlight.</li>\n<li>~35% of net worth non-SGD; MYR drift 3rd day (+0.9% cumulative); L46.SI 404 49th session; Tuesday NAV restated up S$7.8k.</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Defense — decision tonight:</b> 10y 5.004%, ~20bp from the 5.20% TLT gate; gate resolves or survives by tomorrow morning SGT. Gate unchanged: TLT only at 5.20%.</li>\n<li><b>Real assets — post-FOMC tell:</b> gold below $3,800, silver ~$45, miners soft; first unlevered tranche signal stands — the line gets nothing.</li>\n<li><b>AI bottlenecks — NVDA 129.86:</b> DOJ indictment reduces the NVDA-charged tail risk; if the 10-Q lands clean, the reassessment window opens Thursday SGT. ANT 116.80 stabilizing.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "VUG",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
@@ -269,7 +257,7 @@
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "SCHF",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
@@ -278,61 +266,61 @@
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "IVV",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "Hageman",
       "chamber": "House",
       "ticker": "MRVL",
-      "type": "Sell",
+      "type": "Sale",
       "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "Hageman",
       "chamber": "House",
       "ticker": "CSCO",
-      "type": "Sell",
+      "type": "Sale",
       "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "Hageman",
       "chamber": "House",
       "ticker": "PEP",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$1K-$15K / $15K-$50K (x2)",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "Hageman",
       "chamber": "House",
       "ticker": "CVS",
-      "type": "Sell",
+      "type": "Sale",
       "range": "$1K-$15K / $15K-$50K (x2)",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Thomas Suozzi",
+      "member": "Suozzi",
       "chamber": "House",
       "ticker": "US Treasury Bill",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$15K-$50K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Sam Liccardo",
+      "member": "Liccardo",
       "chamber": "House",
       "ticker": "FHLB bonds",
-      "type": "Buy",
+      "type": "Purchase",
       "range": "$15K-$50K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
@@ -340,46 +328,46 @@
   ],
   "trumpWatch": [
     {
-      "title": "FOMC decision Wednesday: 25bp ~94-99% priced, Waller 50bp tail live",
-      "detail": "Statement Wed Dec 9, 2pm ET (3am SGT Thu) with new Summary of Economic Projections and dot plot; Warsh presser 2:30pm ET. Kalshi (Dec 3): 94% 25bp / 4.5% >25bp; CME FedWatch (Nov 27): 99.2% 25bp. Waller (Dec 2): a half-point hike may be needed - Fed may need to shock people. Committee votes without the Nov CPI, which lands Dec 10. Target 3.75-4.00% to 4.00-4.25% expected; January follow-up ~53% priced.",
+      "title": "FOMC decides tonight (3am SGT Thu)",
+      "detail": "25bp to 4.00-4.25% ~94-99% priced; SEP dot plot + Warsh presser 2:30pm ET; Waller 50bp tail live; committee votes without Nov CPI (lands Dec 10); Jan follow-up ~53%.",
       "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
     },
     {
-      "title": "NVDA NT 10-Q: material weaknesses in internal controls; PwC report unreliable",
-      "detail": "NVDA -5.72% to $130.87 (-13% in two sessions). The delay is over material weaknesses in internal control over financial reporting - tone-at-the-top failures, undisclosed relationships, Speak Up hotline failures; PwC's Feb 2026 audit report can no longer be relied upon; no misstatement of previously issued financials. Board inquiry covers Huang-Alice Huang (Megaspeed), Huang's employee relationships, ex-EVP Puri's Super Micro ties, and Taiwan shipment export compliance. 10-Q due Wednesday within the extension; Warren/Wyden answers due Dec 14, including why NVDA stopped breaking out Singapore-billed sales. Gensler: highly unusual. Trump: nothing criminal, Huang should stay CEO.",
+      "title": "DOJ Megaspeed superseding indictment (Dec 8)",
+      "detail": "SDNY charges Shuwei 'Sam' Shao with ex-Super Micro's Liaw and Chang over diverting Nvidia-tech servers to China on behalf of Singapore-based Megaspeed International; AG Blanche says NVDA is 'a good corporate citizen' — perimeter drawn around Megaspeed, not Nvidia.",
+      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700"
+    },
+    {
+      "title": "NVDA 10-Q due today",
+      "detail": "Quarterly filing due 'Wednesday' within extension window; fifth straight daily decline ($129.86, ~45% off October high) into it; Warren/Wyden answers incl. Singapore-billed sales due Dec 14.",
       "url": "https://qz.com/nvidia-delays-quarterly-filing-internal-controls-120426"
     },
     {
-      "title": "AI rout broadens: NVDA -5.7%, ANT -8.2%, SanDisk -11%",
-      "detail": "NVDA -13% in two sessions, ~-31% from a month ago; ANT $115.68 round-trips Friday's record $126 after a 7-day win streak; SanDisk -11% led SPX decliners with STX/WDC -5%+; Anthropic's own AI-slowdown warning weighed; META +4.25% bucked the tape; TSLA -10% on terminated SpaceX merger talks. Gold $3,806.60 +0.6% held Sunday's Globex jump; silver faded to $45.58. Bitcoin ~$47,700 off a weekend $41,200 three-year low; WTI $81.25 -2.3%.",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12072026-12351382"
+      "title": "Beijing pledges 2027 stimulus",
+      "detail": "More proactive fiscal policy + appropriately loose monetary policy for 2027; China Nov exports +30.2% y/y, imports +41.8% beat; HK rate decision this week follows the Fed.",
+      "url": "https://tradingeconomics.com/hong-kong/stock-market/news/607643"
     },
     {
-      "title": "Pentagon will waive Jan 1 Chinese-minerals ban in urgent cases",
-      "detail": "Bloomberg (Dec 4): the Pentagon told defense contractors it will grant waivers to the Jan 1 ban on Chinese critical minerals in urgent cases; suppliers warned they cannot deliver missiles, ammunition and engines - including for the Iran conflict - on domestic/allied supplies alone. Trump's July EO allows case-by-case waivers. MP Materials -6%, USA Rare Earth -9% on the news.",
-      "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/"
-    },
-    {
-      "title": "Week cliffs: Lutnick + CPI Dec 10; USTR 301 toward Jan 25 hearings",
-      "detail": "Lutnick Senate Banking testimony Dec 10; US November CPI Dec 10 (day after the FOMC vote); HK rate decision and China trade data this week. USTR's Section 301 manufacturing-overcapacity proposal covers 14 economies; China's report cites gallium/germanium/rare-earth restrictions; 20% China rate tied to the Kuala Lumpur truce; hearings Jan 25. Xi expected at the Florida G20 this month; truce expiry Jan 10; gallium/germanium suspension Jan 27; Pentagon rare-earth ban Jan 1 (with urgent-case waivers).",
-      "url": "https://www.wiley.law/trump-administration-tariff-tracker"
+      "title": "Standing cliffs",
+      "detail": "Lutnick Senate Banking Dec 10 · US Nov CPI Dec 10 · Xi G20 this month · truce Jan 10 · gallium/germanium Jan 27 · Pentagon rare-earth ban Jan 1 with waivers.",
+      "url": "https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals"
     }
   ],
   "opportunities": [
     {
       "ticker": "TLT",
-      "thesis": "Defense (target 15%) - two back-to-back trigger sessions: 10y 5.004%, ~20bp from the 5.20% gate. Wednesday's statement/SEP/Warsh presser and Thursday's CPI are the exact catalysts the rule was set for; Waller's 50bp tail is the wildcard that could close the gap in one move.",
-      "signal": "Gate unchanged - TLT only at 5.20%, not in anticipation"
+      "thesis": "Defense — decision tonight: 10y at 5.004%, ~20bp from the 5.20% TLT gate; the gate resolves or survives by tomorrow morning SGT.",
+      "signal": "Gate unchanged: TLT only at 5.20%; a Waller 50bp surprise would blow through it."
     },
     {
-      "ticker": "SLVP/SILJ/GDX",
-      "thesis": "Real assets (target 20%) - signal stands, quieter: gold $3,806.60 (+0.6%) holding Sunday's Globex gains; silver $45.58 faded the +2.7% jump; miners mixed (GDX -0.8%, SILJ +0.4%, SLVP flat); the line sits at ~1.86x with equity ~S$48.5k.",
-      "signal": "First unlevered tranche signal stands; the line gets nothing; watch the post-FOMC metals reaction Wednesday night"
+      "ticker": "GDX/SILJ",
+      "thesis": "Real assets — gold ~$3,778 slipping below $3,800, silver ~$45 futures / $45.8 spot, miners soft, silver line ~1.84x; post-FOMC metals reaction is the tell.",
+      "signal": "First unlevered tranche signal stands; the line gets nothing (62% idle cash = patience is free)."
     },
     {
       "ticker": "NVDA",
-      "thesis": "AI bottlenecks (target 15%, 0% deployed) - park harder: NVDA $130.87 with a material-weakness controls disclosure, an unreliable PwC audit report, a 10-Q due Wednesday and a Dec 14 Warren/Wyden deadline; ANT $115.68 round-tripped Friday's record. The FOMC gate and the 10-Q gate land on the SAME night.",
-      "signal": "Do not catch the falling knife before both events have landed"
+      "thesis": "AI bottlenecks — NVDA 129.86 with 10-Q due today; DOJ Megaspeed indictment materially reduces the tail risk of NVDA/Huang being charged.",
+      "signal": "If the 10-Q lands clean, the reassessment window opens Thursday morning SGT; ANT 116.80 stabilizing."
     }
   ]
 }
