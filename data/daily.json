@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-10",
-  "navSgd": 10124720.0,
-  "navChgPct": 0.074,
-  "listedChgPct": 0.457,
+  "date": "2026-12-11",
+  "navSgd": 10102004.0,
+  "navChgPct": -0.314,
+  "listedChgPct": -1.933,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.2915,
-    "CNY": 0.193794,
-    "HKD": 0.165002,
-    "MYR": 0.312712
+    "USD": 1.2973,
+    "CNY": 0.194276,
+    "HKD": 0.165622,
+    "MYR": 0.313093
   },
   "riskFlags": [],
   "navHistory": [
@@ -238,14 +238,18 @@
     },
     {
       "date": "2026-12-10",
-      "nav": 10124720.0
+      "nav": 10112622.0
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 10102004.0
     }
   ],
-  "snapshotAt": "2026-12-10T07:40:02+08:00",
+  "snapshotAt": "2026-12-11T07:40:05+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,124,720 (+0.07%; zero risk flags, 2nd day)</h3>\n<ul>\n<li><b>Biggest mover:</b> silver +4.85% to $47.10 settle (+$2.18) — gold +1.6% to $3,857, miners +3.3-3.4% (GDX +3.41%, SILJ +3.40%, SLVP +3.28%, VNM +2.02%) on the post-FOMC relief rally. NVDA +2.28% to $132.82, snapping its 5-day slide as the delayed 10-Q landed.</li>\n<li><b>The one thing:</b> Fed hiked 25bp to 4.00-4.25% (unanimous 12-0) but the 2027 dot plot signals ~2 MORE hikes, and November CPI lands tonight 8:30am ET (9:30pm SGT) restoring the missing y/y rate (~3.8-4.0% expected). The relief rally gets tested immediately.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li><b>US Wed (FOMC day):</b> SPX 7,258.07 +0.01% · Nasdaq +0.15% · Dow -0.01% · VIX 20.73 -5.04% · 10y 4.937% (-6.7bp, buy-the-news). Hike unanimous, highest funds rate since Sep 2025; dots show +50bp in 2027; Warsh vows \"timelier return\" to 2%. Stocks trimmed losses into close. AVGO reported after the bell — reaction tonight. <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html\">Yahoo</a> <a href=\"https://www.kriptofoni.com/en/fed-rate-decision-kevin-warsh-december-2026/\">Kriptofoni</a></li>\n<li><b>Asia Wed:</b> HSI 22,443 -0.5% (-109) — morning +232 faded; Tencent HK$347.60 -0.52%, Xiaomi HK$24.66 -1.20%, SMIC HK$52.00 +0.19%; HKMA rate decision today follows the Fed. STI 4,906.18 -0.69%; DBS S$64.87 -0.96%, Singtel S$4.20 +1.69%, CDL S$6.23 -1.42%. <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE HK</a> <a href=\"https://tradingeconomics.com/singapore/stock-market\">TE SG</a></li>\n<li><b>Metals:</b> silver settle $47.10 +4.85%, gold $3,857.20 +1.58% — relief rally as yields fell and the dollar eased. Yahoo revised Tuesday settles overnight again (4th consecutive revision); Wednesday settles are the line.</li>\n</ul>\n<h3>Insider</h3>\n<ul>\n<li>None found for held names in the 7-day window. Singtel's recurring Yuen Kuan Moon change-of-interest entries are routine share-plan filings, not open-market dealings.</li>\n</ul>\n<h3>Congress</h3>\n<ul>\n<li>No new filings Dec 6-10 (3rd quiet day). Newest: Bacon Dec 5 buys VUG/SCHF/IVV ($15K-$50K). Dec 3 filings (Hageman, Suozzi, Liccardo) now aged out of a strict 5-day window. <a href=\"https://www.congressstock.com/trades\">congressstock</a></li>\n</ul>\n<h3>Policy watch</h3>\n<ul>\n<li><b>Fed hiked 25bp to 4.00-4.25% (12-0)</b>, dots signal ~2 more hikes in 2027; relief reaction: 10y 4.937%, VIX -5%, silver +4.9%. <a href=\"https://www.kriptofoni.com/en/fed-rate-decision-kevin-warsh-december-2026/\">Kriptofoni</a></li>\n<li><b>White House pressure:</b> Trump aide emailed Fed officials pushing lower rates (Dec 9); hike lands in direct opposition to Trump's \"giant cut\" call — Fed-White House conflict is live risk. <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html\">Yahoo</a></li>\n<li><b>NVDA 10-Q filed Dec 9:</b> material weaknesses didn't misstate prior results but could cause future misstatement; Taiwan delivery review for one customer; fines \"reasonably possible and could be material\"; SEC/DOJ/Commerce/state probes widen. Barron's: investigations \"just getting started\". <a href=\"https://www.sacbee.com/news/business/article318478552.html\">Reuters</a> <a href=\"https://www.barrons.com/articles/nvidia-10q-filing-a881a62f\">Barron's</a></li>\n<li><b>Lutnick rescheduled to Dec 17 sworn interview;</b> House data shows approvals for 850,000+ Nvidia/AMD AI chips to Chinese firms incl. Pentagon-linked ones; House voted on Chinese-automaker ban bill. <a href=\"https://casrai.org/news/senate-banking-lutnick-december-17-sworn-interview-chip-exports-2026\">Casrai</a> <a href=\"https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/\">The Hill</a></li>\n<li><b>CPI today 8:30am ET:</b> restores y/y rate (~3.8-4.0% expected; Oct +0.4% m/m headline, +0.3% core). Hot print tests the relief rally. <a href=\"https://jorgai.com/blog/november-2026-cpi-report-december-10\">JorgAI</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Silver line ~1.92x</b> at settle $47.10 (collateral ~S$108.1k vs S$56,240 loan; equity ~S$51.8k, +S$4.7k d/d). -$1 silver = -S$2,295. Comfortable after the rally, CPI is the test.</li>\n<li>CPI tonight 9:30pm SGT — a hot print after hawkish dots hits exactly what rallied yesterday (bonds, metals, miners).</li>\n<li>2027 dots (2 more hikes) vs White House pressure — policy-path volatility; Trump-Warsh conflict tail.</li>\n<li>NVDA probes widening (SEC/DOJ/Commerce/states; Taiwan review); Warren/Wyden answers Dec 14; Lutnick sworn Dec 17.</li>\n<li>HSI faded -0.5% after morning pop; HKMA decision today; ~35% non-SGD; MYR 4th drift day (+1.01% cumulative); L46.SI 404 50th session; Wed NAV restated -S$1.2k.</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Real assets — post-FOMC tell confirmed bullish:</b> silver +4.9%, gold +1.6%, miners +3.3-3.4%; line ~1.92x. First unlevered tranche signal stands — the line gets nothing. CPI tonight is the test.</li>\n<li><b>Defense — gate further away:</b> 10y 4.937%, now ~26bp from the 5.20% TLT gate; hawkish dots + CPI keep the path open. Gate unchanged: TLT only at 5.20%.</li>\n<li><b>AI bottlenecks — window open, not cleared:</b> NVDA +2.28% to 132.82 on the 10-Q landing, but probes widen and fines \"could be material\"; AVGO reaction tonight is the next read. ANT 118.47 +1.43%.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,102,004 (reported -0.31%; listed book -1.93%; zero flags, 3rd day)</h3>\n<ul>\n<li><b>Biggest mover:</b> miners crushed — SILJ -7.6%, SLVP -7.0%, GDX -6.9%; silver -5.0% to $43.185 settle, gold -2.7% to $3,700.60. NVDA -5.46% to $125.57. AVGO +1.99% against the tape on its Q4 blowout.</li>\n<li><b>The one thing:</b> November CPI came in LINE (headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y) but the market crashed anyway — January hike odds spiked 74% to 80%, Dow -1,589 (-3.1%), VIX +26.5% to 26.23. The crash was positioning + NVDA governance fallout, not the print.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li><b>US Thu (CPI day):</b> SPX 7,046.57 -2.92% · Nasdaq -3.03% · Dow -3.13% · VIX 26.23 +26.5% · 10y 4.929% (flat). CPI headline -0.1% m/m in line (gas -8.6%), y/y 3.7%; core +0.2% m/m softest since July, 2.9% y/y ties year's high. All 11 sectors down; CAT -7.8%; indexes each down over 3% this week. <a href=\"https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209\">Investopedia</a> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/\">IBD</a></li>\n<li><b>Asia Thu:</b> HSI 22,424 -0.1% — HKMA raised base rate 25bp to 4.50% following the Fed; Broadcom's AI outlook limited tech losses. Tencent HK$349.40 +0.5%, Xiaomi HK$24.28 -1.5%, SMIC HK$51.40 -1.2%. STI 4,909.14 +0.06%; DBS S$64.84 -0.05%, Singtel S$4.22 +0.48%, CDL S$6.10 -2.09%, UOL S$6.94 -1.42%. <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE HK</a> <a href=\"https://tradingeconomics.com/singapore/stock-market\">TE SG</a></li>\n<li><b>Metals:</b> silver settle $43.185 -5.02%, gold $3,700.60 -2.66% — Wednesday's relief spike fully reversed as January odds jumped and the dollar firmed. Yahoo revised Wednesday settles down hard overnight (silver was reported 47.10, now 45.467; gold 3,857.2, now 3,801.8) — 5th consecutive revision; yesterday's brief figures are superseded.</li>\n</ul>\n<h3>Insider</h3>\n<ul>\n<li>None found for held names in the 7-day window (SGX and HKEX checked).</li>\n</ul>\n<h3>Congress</h3>\n<ul>\n<li>No new filings Dec 6-11 (4th quiet day); the Bacon Dec 5 batch (VUG/SCHF/IVV buys $15K-$50K) has now aged past the strict 5-day window. Dec 3 filings: Hageman, Suozzi, Liccardo. <a href=\"https://www.congressstock.com/trades\">congressstock</a></li>\n</ul>\n<h3>Policy watch</h3>\n<ul>\n<li><b>CPI in line, core sticky:</b> headline -0.1% m/m / 3.7% y/y; core +0.2% m/m / 2.9% y/y (ties year's high); January hike odds 80%. <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/\">IBD</a></li>\n<li><b>AI sell-off resumed:</b> NVDA -5.46% as the 10-Q fallout met Huang's 3rd Hill appearance — classified House Intelligence hearing Dec 10; redacted 253-page transcript of the Dec 1 interview published; Warren/Wyden answers due Dec 14. <a href=\"https://ca.finance.yahoo.com/news/nvidias-huang-appear-us-house-010215481.html\">Reuters</a></li>\n<li><b>AVGO blowout vs the tape:</b> Q4 rev $35.4B +97%, EPS $3.91 +100%, AI semi $22.3B +245%; Q1 guide ~$38.7B (+100% y/y) with AI semi $26.0B; dividend +11%. AI capex demand intact; selling is NVDA-idiosyncratic. <a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026\">Broadcom IR</a> <a href=\"https://www.investors.com/news/technology/broadcom-stock-avgo-fiscal-q4-2026-earnings/\">IBD</a></li>\n<li><b>HKMA raised base rate 25bp to 4.50%</b> following the Fed — HK property funding costs up. <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE</a></li>\n<li><b>Standing cliffs:</b> Warren/Wyden Dec 14 · Nov PPI Dec 15 · Lutnick sworn interview Dec 17 · Xi G20 this month · Pentagon RE ban Jan 1 · truce Jan 10 · Dec CPI Jan 13 · gallium/germanium Jan 27. <a href=\"https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals\">Wiley</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Silver line ~1.77x</b> at settle $43.185 (collateral ~S$99.6k vs S$56,240 loan; equity ~S$43.3k, -S$8.5k d/d). -$1 silver = -S$2,305. Sharpest single-day compression since the line opened; still above the ~1.5x reference zone.</li>\n<li>Miners drawdown hits the book directly (SILJ -7.6%, GDX -6.9%); listed sleeve -1.93%.</li>\n<li>VIX +26.5% to 26.23; Friday US session + classified-hearing fallout still ahead.</li>\n<li>10y flat at 4.929% on an equity crash = de-grossing, not rate shock; January odds 80% keep the long-end live.</li>\n<li>~35% non-SGD; USD firmed to 1.2973; MYR 5th drift day (+1.13% cumulative); Thu NAV restated -S$12.1k; L46.SI 404 51st session.</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Real assets — stress test, hold fire:</b> silver -5%, miners -7%, line ~1.77x. Wednesday's bullish tell reversed in 24h; signal reverts to wait — first unlevered tranche only on stabilization; the line gets nothing.</li>\n<li><b>Defense — gate watch:</b> 10y 4.929%, ~27bp from the 5.20% TLT gate; January odds 80%. Gate unchanged: TLT only at 5.20%.</li>\n<li><b>AI bottlenecks — divergence confirmed:</b> AVGO proves AI capex intact while NVDA carries the governance discount; within the 15% sleeve, custom-silicon/networking exposure is the cleaner expression until the probe overhang clears. ANT 116.20 steady.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
@@ -332,46 +336,46 @@
   ],
   "trumpWatch": [
     {
-      "title": "Fed hiked 25bp to 4.00-4.25%, unanimous 12-0",
-      "detail": "Highest funds rate since Sep 2025; 2027 dot plot signals ~2 more hikes (+50bp); Warsh vows 'timelier return' to 2%; relief reaction: 10y 4.937%, VIX -5%, silver +4.9%, gold +1.6%.",
-      "url": "https://www.kriptofoni.com/en/fed-rate-decision-kevin-warsh-december-2026/"
+      "title": "Nov CPI in line but core sticky; January hike odds 80%",
+      "detail": "Headline -0.1% m/m / 3.7% y/y (gas -8.6%); core +0.2% m/m (softest since July) / 2.9% y/y (ties year's high). CME FedWatch January hike odds spiked 74% to 80%; Dow -1,589, VIX +26.5% — the market crashed on positioning, not the print.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/"
     },
     {
-      "title": "White House pressure on the Fed escalates",
-      "detail": "Trump aide emailed Fed officials pushing lower rates (Dec 9); the hike lands in direct opposition to Trump's call for a 'giant' cut — Fed-White House conflict is live policy risk.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+      "title": "AI sell-off resumed; Huang's 3rd Hill appearance (classified HPSCI Dec 10)",
+      "detail": "NVDA -5.46% to $125.57 as the 10-Q fallout met the classified House Intelligence hearing; redacted 253-page transcript of the Dec 1 interview published; Warren/Wyden answers due Dec 14; MarketWatch: Huang looked 'gray, ordinary and humbled'.",
+      "url": "https://ca.finance.yahoo.com/news/nvidias-huang-appear-us-house-010215481.html"
     },
     {
-      "title": "NVDA 10-Q filed Dec 9, probes widen",
-      "detail": "Filed within extended deadline; material weaknesses didn't misstate prior results but could cause future misstatement; Taiwan delivery review for one customer; fines 'reasonably possible and could be material'; SEC/DOJ/Commerce/state probes; Barron's: investigations 'just getting started'.",
-      "url": "https://www.sacbee.com/news/business/article318478552.html"
+      "title": "Broadcom Q4 blowout vs the tape",
+      "detail": "Q4 FY26 rev $35.4B +97%, non-GAAP EPS $3.91 +100%, AI semi $22.3B +245%, FCF $13.3B, dividend +11%; Q1 FY27 guide ~$38.7B (+100% y/y) with AI semi $26.0B — AVGO +1.99% on a -3% tape: AI capex demand intact, selling is NVDA-idiosyncratic.",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
     },
     {
-      "title": "Lutnick rescheduled to Dec 17 sworn interview; 850k+ chip approvals disclosed",
-      "detail": "Dec 10 public hearing withdrawn, replaced by sworn transcribed interview Dec 17; House Foreign Affairs data: >850,000 Nvidia/AMD AI chips approved for Chinese companies incl. Pentagon-linked firms; House voted on Chinese-automaker ban bill.",
-      "url": "https://casrai.org/news/senate-banking-lutnick-december-17-sworn-interview-chip-exports-2026"
+      "title": "HKMA raised base rate 25bp to 4.50%",
+      "detail": "Hong Kong followed the Fed's hike by peg mechanics on Dec 10 — direct read-through to HK property funding costs and HKD liquidity.",
+      "url": "https://tradingeconomics.com/hong-kong/stock-market"
     },
     {
-      "title": "November CPI lands today 8:30am ET (9:30pm SGT)",
-      "detail": "Restores the missing 12-month rate (~3.8-4.0% expected; October +0.4% m/m headline, +0.3% core; Sep y/y 3.7%). A hot print after hawkish dots would test the relief rally in bonds, metals and miners.",
-      "url": "https://jorgai.com/blog/november-2026-cpi-report-december-10"
+      "title": "Standing cliffs",
+      "detail": "Warren/Wyden NVDA answers Dec 14 · Nov PPI Dec 15 · Lutnick sworn Senate Banking interview Dec 17 · Xi G20 this month · Pentagon rare-earth ban Jan 1 (waivers) · truce expiry Jan 10 · Dec CPI Jan 13 · 301 hearings Jan 25 · gallium/germanium Jan 27.",
+      "url": "https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals"
     }
   ],
   "opportunities": [
     {
       "ticker": "GDX/SILJ/SLVP",
-      "thesis": "Real assets — post-FOMC tell confirmed bullish: silver +4.9% to $47.10, gold +1.6% to $3,857, miners +3.3-3.4%; silver line now ~1.92x.",
-      "signal": "First unlevered tranche signal stands; the line gets nothing. Tonight's CPI is the immediate test — soft adds fuel, hot reverses."
+      "thesis": "Real assets — stress test: silver -5% to $43.19 settle, miners -7%, silver line compressed to ~1.77x; Wednesday's bullish tell reversed within 24h.",
+      "signal": "Signal reverts to wait: first unlevered tranche only on stabilization; the line gets nothing; a deeper flush toward pre-FOMC levels re-opens deployment with the 62% cash book."
     },
     {
       "ticker": "TLT",
-      "thesis": "Defense — 10y fell 6.7bp to 4.937%, now ~26bp from the 5.20% gate; hawkish 2027 dots + tonight's CPI keep the path back to 5.20% open.",
-      "signal": "Gate unchanged: TLT only at 5.20%."
+      "thesis": "Defense — 10y at 4.929% (~27bp from the 5.20% gate), flat on an equity crash; January hike odds 80%; core CPI momentum keeps the long-end live.",
+      "signal": "Gate unchanged: TLT only at 5.20%; a 10y break above 5.0% is the early tell."
     },
     {
-      "ticker": "NVDA",
-      "thesis": "AI bottlenecks — NVDA +2.28% to 132.82 on the 10-Q landing; reassessment window open but not cleared: probes widen, fines 'could be material'.",
-      "signal": "AVGO reported after the bell — its reaction tonight is the next read on the AI complex; ANT 118.47 +1.43%."
+      "ticker": "AVGO",
+      "thesis": "AI bottlenecks — divergence confirmed: AVGO blowout (AI semi +245%, Q1 guide $26.0B) proves the capex engine intact while NVDA carries the governance discount.",
+      "signal": "Within the 15% AI-bottleneck sleeve, custom-silicon/networking exposure is the cleaner expression until NVDA's probe overhang clears; ANT 116.20 steady."
     }
   ]
 }
