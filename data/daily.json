@@ -1,16 +1,27 @@
 {
-  "date": "2026-12-11",
-  "navSgd": 10102004.0,
-  "navChgPct": -0.314,
-  "listedChgPct": -1.933,
+  "date": "2026-12-14",
+  "navSgd": 10089162.0,
+  "navChgPct": -0.336,
+  "listedChgPct": -2.078,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.2973,
-    "CNY": 0.194276,
-    "HKD": 0.165622,
-    "MYR": 0.313093
+    "USD": 1.297,
+    "CNY": 0.194386,
+    "HKD": 0.165639,
+    "MYR": 0.310957
   },
-  "riskFlags": [],
+  "riskFlags": [
+    {
+      "level": "critical",
+      "title": "DBS Group -6.9% in a day",
+      "detail": "Position is 1.8% of NW."
+    },
+    {
+      "level": "critical",
+      "title": "ETFMG Jr Silver Miners -5.4% in a day",
+      "detail": "Position is 0.7% of NW."
+    }
+  ],
   "navHistory": [
     {
       "date": "2026-09-01",
@@ -242,21 +253,25 @@
     },
     {
       "date": "2026-12-11",
-      "nav": 10102004.0
+      "nav": 10089086.0
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 10089162.0
     }
   ],
-  "snapshotAt": "2026-12-11T07:40:05+08:00",
+  "snapshotAt": "2026-12-14T07:40:21+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,102,004 (reported -0.31%; listed book -1.93%; zero flags, 3rd day)</h3>\n<ul>\n<li><b>Biggest mover:</b> miners crushed — SILJ -7.6%, SLVP -7.0%, GDX -6.9%; silver -5.0% to $43.185 settle, gold -2.7% to $3,700.60. NVDA -5.46% to $125.57. AVGO +1.99% against the tape on its Q4 blowout.</li>\n<li><b>The one thing:</b> November CPI came in LINE (headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y) but the market crashed anyway — January hike odds spiked 74% to 80%, Dow -1,589 (-3.1%), VIX +26.5% to 26.23. The crash was positioning + NVDA governance fallout, not the print.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li><b>US Thu (CPI day):</b> SPX 7,046.57 -2.92% · Nasdaq -3.03% · Dow -3.13% · VIX 26.23 +26.5% · 10y 4.929% (flat). CPI headline -0.1% m/m in line (gas -8.6%), y/y 3.7%; core +0.2% m/m softest since July, 2.9% y/y ties year's high. All 11 sectors down; CAT -7.8%; indexes each down over 3% this week. <a href=\"https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209\">Investopedia</a> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/\">IBD</a></li>\n<li><b>Asia Thu:</b> HSI 22,424 -0.1% — HKMA raised base rate 25bp to 4.50% following the Fed; Broadcom's AI outlook limited tech losses. Tencent HK$349.40 +0.5%, Xiaomi HK$24.28 -1.5%, SMIC HK$51.40 -1.2%. STI 4,909.14 +0.06%; DBS S$64.84 -0.05%, Singtel S$4.22 +0.48%, CDL S$6.10 -2.09%, UOL S$6.94 -1.42%. <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE HK</a> <a href=\"https://tradingeconomics.com/singapore/stock-market\">TE SG</a></li>\n<li><b>Metals:</b> silver settle $43.185 -5.02%, gold $3,700.60 -2.66% — Wednesday's relief spike fully reversed as January odds jumped and the dollar firmed. Yahoo revised Wednesday settles down hard overnight (silver was reported 47.10, now 45.467; gold 3,857.2, now 3,801.8) — 5th consecutive revision; yesterday's brief figures are superseded.</li>\n</ul>\n<h3>Insider</h3>\n<ul>\n<li>None found for held names in the 7-day window (SGX and HKEX checked).</li>\n</ul>\n<h3>Congress</h3>\n<ul>\n<li>No new filings Dec 6-11 (4th quiet day); the Bacon Dec 5 batch (VUG/SCHF/IVV buys $15K-$50K) has now aged past the strict 5-day window. Dec 3 filings: Hageman, Suozzi, Liccardo. <a href=\"https://www.congressstock.com/trades\">congressstock</a></li>\n</ul>\n<h3>Policy watch</h3>\n<ul>\n<li><b>CPI in line, core sticky:</b> headline -0.1% m/m / 3.7% y/y; core +0.2% m/m / 2.9% y/y (ties year's high); January hike odds 80%. <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/\">IBD</a></li>\n<li><b>AI sell-off resumed:</b> NVDA -5.46% as the 10-Q fallout met Huang's 3rd Hill appearance — classified House Intelligence hearing Dec 10; redacted 253-page transcript of the Dec 1 interview published; Warren/Wyden answers due Dec 14. <a href=\"https://ca.finance.yahoo.com/news/nvidias-huang-appear-us-house-010215481.html\">Reuters</a></li>\n<li><b>AVGO blowout vs the tape:</b> Q4 rev $35.4B +97%, EPS $3.91 +100%, AI semi $22.3B +245%; Q1 guide ~$38.7B (+100% y/y) with AI semi $26.0B; dividend +11%. AI capex demand intact; selling is NVDA-idiosyncratic. <a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026\">Broadcom IR</a> <a href=\"https://www.investors.com/news/technology/broadcom-stock-avgo-fiscal-q4-2026-earnings/\">IBD</a></li>\n<li><b>HKMA raised base rate 25bp to 4.50%</b> following the Fed — HK property funding costs up. <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE</a></li>\n<li><b>Standing cliffs:</b> Warren/Wyden Dec 14 · Nov PPI Dec 15 · Lutnick sworn interview Dec 17 · Xi G20 this month · Pentagon RE ban Jan 1 · truce Jan 10 · Dec CPI Jan 13 · gallium/germanium Jan 27. <a href=\"https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals\">Wiley</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Silver line ~1.77x</b> at settle $43.185 (collateral ~S$99.6k vs S$56,240 loan; equity ~S$43.3k, -S$8.5k d/d). -$1 silver = -S$2,305. Sharpest single-day compression since the line opened; still above the ~1.5x reference zone.</li>\n<li>Miners drawdown hits the book directly (SILJ -7.6%, GDX -6.9%); listed sleeve -1.93%.</li>\n<li>VIX +26.5% to 26.23; Friday US session + classified-hearing fallout still ahead.</li>\n<li>10y flat at 4.929% on an equity crash = de-grossing, not rate shock; January odds 80% keep the long-end live.</li>\n<li>~35% non-SGD; USD firmed to 1.2973; MYR 5th drift day (+1.13% cumulative); Thu NAV restated -S$12.1k; L46.SI 404 51st session.</li>\n</ul>\n<h3>Alpha (signals, not advice)</h3>\n<ul>\n<li><b>Real assets — stress test, hold fire:</b> silver -5%, miners -7%, line ~1.77x. Wednesday's bullish tell reversed in 24h; signal reverts to wait — first unlevered tranche only on stabilization; the line gets nothing.</li>\n<li><b>Defense — gate watch:</b> 10y 4.929%, ~27bp from the 5.20% TLT gate; January odds 80%. Gate unchanged: TLT only at 5.20%.</li>\n<li><b>AI bottlenecks — divergence confirmed:</b> AVGO proves AI capex intact while NVDA carries the governance discount; within the 15% sleeve, custom-silicon/networking exposure is the cleaner expression until the probe overhang clears. ANT 116.20 steady.</li>\n</ul>",
+  "briefHtml": "<h3>Portfolio Brief - 2026-12-14 (Mon, SGT)</h3><ul><li><b>NAV S$10,089,162</b> - recorded flat Fri to Mon (+S$76 after Friday restatement); listed book <b>-2.08%</b>, 2nd straight ~-2% day; <b>two critical risk flags back</b> after three clean days.</li><li><b>Biggest mover: DBS -4.2% Friday</b> (watcher flag says -6.9%; likely a different measurement base) dragging the <b>STI -2.69%</b> to 4,777, worst day in months; in the US <b>AVGO +8.7% to $350.80</b> extended its post-Q4 blowout.</li><li><b>The one thing:</b> a two-speed, diverging market - Thursday CPI-day crash partially retraced Friday (SPX +0.28%, Nasdaq +1.09%, VIX -11.3% to 23.25) with metals stabilizing (silver +1.6% Sunday to $44.00), while Asia de-rated hard; and the AI complex is splitting: AVGO blowout vs NVDA governance discount, with <b>Warren/Wyden NVDA answers due TODAY</b> and <b>Nov PPI tomorrow</b>.</li></ul><h3>State and flag integrity</h3><ul><li>Snapshot 07:40 SGT, date matches today - data fresh. FX: USD 1.2970, HKD 0.165639, CNY 0.194386, MYR 0.310957 (-0.68% d/d, breaks 5-day drift).</li><li>Flag 1 verbatim: DBS Group -6.9% in a day - position 1.8% of NW. Yahoo Friday close: S$62.12, -4.19%. No company catalyst found; market-driven de-rating of the banks complex (DBS ~28% of STI).</li><li>Flag 2 verbatim: ETFMG Jr Silver Miners -5.4% in a day - position 0.7% of NW. Yahoo shows SILJ $21.40 +0.05% Friday; flag appears to capture Thursday's miners flush (US baseline lags one Wall Street session over the weekend).</li><li>Data hygiene: Friday NAV restated down -S$12.9k to 10,089,086 (6th restatement); Yahoo revised Thursday futures settles up overnight (gold 3,745.8, silver 43.903) - 5th+ consecutive revision, latest prints supersede Friday's brief; L46.SI 404, 52nd session.</li></ul><h3>Markets</h3><ul><li>US Friday: SPX 7,066.17 +0.28%, Nasdaq 23,587.96 +1.09%, Dow 48,993.88 -0.31%, VIX 23.25 -11.3%, UST 10y 4.883%. Thursday recap: Dow -3.13%, SPX -2.92%, Nasdaq -3.03% on in-line CPI (core 2.9% y/y ties year's high); Jan hike odds ~80%.</li><li>AI divergence: AVGO $350.80 +8.73% (Q4 rev $35.4B +97%, AI semi $22.3B +245%, Q1 guide ~$38.7B); NVDA $127.53 +1.56%; ANT $121.64 +4.68%.</li><li>Miners stabilized: GDX $78.86 +0.47%, SILJ $21.40 +0.05%, SLVP $27.56 +0.07%, VNM $15.89 -0.50%. Metals: GC=F settle 3,743.7, SI=F 43.292; Sunday Globex gold 3,758.4, silver $44.00 +1.6%.</li><li>Asia Friday: STI 4,777.29 -2.69% (-9.57% on the month), DBS S$62.12 -4.19%, Singtel 4.19 -0.71%, CDL 6.06 -0.66%, UOL 6.90 -0.58%; Fraser and Neave 1.31 +0.77%, Wing Tai 1.34 +1.5%. HSI 22,227.41 -0.88%: Tencent HK$347.20 -0.63%, Xiaomi HK$24.10 -0.74%, SMIC HK$50.05 -2.63%. HKMA base rate to 4.50% Dec 10.</li></ul><h3>Insider trades (7-day window)</h3><ul><li><b>None found</b> for held SGX and HK names. Singtel's latest director change-of-interest is dated 14 Nov - outside window and recurring share-plan noise. US holdings are ETFs - none exist by construction.</li></ul><h3>US Congress STOCK Act disclosures</h3><ul><li><b>No new filings in the Dec 9-14 window</b>; aggregator tape unchanged since Friday (latest trade Dec 5, latest filing Dec 8). Carried set retained for continuity: Bacon x3 buys (VUG/SCHF/IVV, $15K-$50K, Dec 5), Hageman x4 (MRVL/CSCO sells, PEP buy, CVS sell, Dec 3), Suozzi T-bill (Nov 19), Liccardo FHLB (Dec 3).</li></ul><h3>Trump / policy watch</h3><ul><li><b>NVDA deadline day:</b> Warren/Wyden answers due today - $23.7B Singapore-billed revenue question, Megaspeed (~$12B of chips), tax filings, criminal-probe subject/target question. No public response as of 8am SGT. Lutnick sworn interview Dec 17. <a href=\"https://www.politico.com/live-updates/2026/12/02/congress/senate-democrats-ask-nvidia-to-clear-up-accounting-practices-that-could-obfuscate-china-chip-sales-01190389\">POLITICO</a>, <a href=\"https://qz.com/warren-wyden-nvidia-singapore-sales-accounting-120226\">Quartz</a></li><li><b>Truce final exam:</b> Trump expects the Jan 10 truce to be prolonged; Beijing concurs. <a href=\"https://www.philstar.com/world/2026/12/13/2576581/trump-xi-meeting-puts-trade-truce-final-exam\">Philstar</a></li><li><b>Rare earths:</b> Pentagon preparing waivers to the Jan 1 Chinese-minerals ban; MP and USAR fell 7-9% - near-term softening of the domestic-RE demand story. <a href=\"https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/\">MINING.COM</a></li><li><b>AVGO +8.7%:</b> AI-complex divergence is the defining trade. <a href=\"https://investors.broadcom.com/\">Broadcom IR</a>, <a href=\"https://finance.yahoo.com/markets/stocks/articles/sen-elizabeth-warren-suggests-breaking-175211352.html\">Yahoo Finance</a></li><li><b>Rates:</b> core CPI 2.9% ties year's high; Jan odds ~80%; PPI tomorrow; HKMA 4.50%; STI -2.69% Friday shows Asia beta. <a href=\"https://tradingeconomics.com/singapore/stock-market\">TE Singapore</a>, <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE Hong Kong</a></li></ul><h3>Risk</h3><ul><li>Asia de-rating is live: STI -2.69% Friday, -9.57% on the month; the SGX book is trading high-beta to the US rates shock. DBS ~1.8% of net worth.</li><li>Vol regime: VIX 23.25 after Friday fade; PPI tomorrow is the next catalyst.</li><li>Silver line: collateral ~S$99,798 vs ~S$56,240 loan = <b>~1.77x</b> at Friday settle, ~1.80x at Sunday $44.00; equity ~S$43,558; every -$1 silver = -S$2,305.</li><li>FX: ~35% of net worth non-SGD. Concentration: metals/miners largest thematic sleeve; NVDA overhang unresolved. Data hygiene per above.</li></ul><h3>Alpha (signals, not advice - ~62% of the liquid book idle cash)</h3><ul><li><b>Real assets (20% target):</b> stabilization, not all-clear - first unlevered tranche on hold pending miners holding Thursday's lows plus silver $43.5+; the line gets nothing.</li><li><b>Defense (15% target):</b> TLT gate unchanged - 5.20% or nothing; 10y 4.883% is ~32bp away; PPI tomorrow argues patience.</li><li><b>AI bottlenecks (15% target):</b> divergence confirmed - custom silicon/networking (AVGO, ANT) is the cleaner expression until NVDA's overhang clears.</li></ul><h3>Week ahead</h3><ul><li>Mon 12-14 Warren/Wyden NVDA answers; Tue 12-15 Nov PPI; Wed 12-17 Lutnick sworn interview; Dec 21 STI review effective (no changes); Jan 1 Pentagon RE ban (waivers); Jan 8 Kistenmacher; Jan 10 truce expiry; Jan 13 Dec CPI; Jan 25 Section 301 hearings; Jan 27 gallium/germanium.</li></ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "VUG",
-      "type": "Purchase",
+      "type": "Buy",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
@@ -265,7 +280,7 @@
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "SCHF",
-      "type": "Purchase",
+      "type": "Buy",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
@@ -274,61 +289,61 @@
       "member": "Don Bacon",
       "chamber": "House",
       "ticker": "IVV",
-      "type": "Purchase",
+      "type": "Buy",
       "range": "$15K-$50K",
       "date": "2026-12-05",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Hageman",
+      "member": "Harriet Hageman",
       "chamber": "House",
       "ticker": "MRVL",
-      "type": "Sale",
+      "type": "Sell",
       "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Hageman",
+      "member": "Harriet Hageman",
       "chamber": "House",
       "ticker": "CSCO",
-      "type": "Sale",
+      "type": "Sell",
       "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Hageman",
+      "member": "Harriet Hageman",
       "chamber": "House",
       "ticker": "PEP",
-      "type": "Purchase",
-      "range": "$1K-$15K / $15K-$50K (x2)",
+      "type": "Buy",
+      "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Hageman",
+      "member": "Harriet Hageman",
       "chamber": "House",
       "ticker": "CVS",
-      "type": "Sale",
-      "range": "$1K-$15K / $15K-$50K (x2)",
+      "type": "Sell",
+      "range": "$1K-$15K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Suozzi",
+      "member": "Thomas Suozzi",
       "chamber": "House",
-      "ticker": "US Treasury Bill",
-      "type": "Purchase",
+      "ticker": "US T-Bill",
+      "type": "Buy",
       "range": "$15K-$50K",
-      "date": "2026-12-03",
+      "date": "2026-11-19",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Liccardo",
+      "member": "Sam Liccardo",
       "chamber": "House",
       "ticker": "FHLB bonds",
-      "type": "Purchase",
+      "type": "Buy",
       "range": "$15K-$50K",
       "date": "2026-12-03",
       "url": "https://www.congressstock.com/trades"
@@ -336,46 +351,46 @@
   ],
   "trumpWatch": [
     {
-      "title": "Nov CPI in line but core sticky; January hike odds 80%",
-      "detail": "Headline -0.1% m/m / 3.7% y/y (gas -8.6%); core +0.2% m/m (softest since July) / 2.9% y/y (ties year's high). CME FedWatch January hike odds spiked 74% to 80%; Dow -1,589, VIX +26.5% — the market crashed on positioning, not the print.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/"
+      "title": "NVDA deadline day: Warren/Wyden answers due Dec 14",
+      "detail": "Senators want explained why Nvidia stopped breaking out Singapore-billed revenue ($23.7B, 18% of FY25) after federal probes into Megaspeed began; also customer lists, shipping destinations, tax filings, and whether executives are probe subjects/targets. No public response reported as of 8am SGT. Lutnick sworn interview Dec 17 next; subpoena approved if he no-shows.",
+      "url": "https://www.politico.com/live-updates/2026/12/02/congress/senate-democrats-ask-nvidia-to-clear-up-accounting-practices-that-could-obfuscate-china-chip-sales-01190389"
     },
     {
-      "title": "AI sell-off resumed; Huang's 3rd Hill appearance (classified HPSCI Dec 10)",
-      "detail": "NVDA -5.46% to $125.57 as the 10-Q fallout met the classified House Intelligence hearing; redacted 253-page transcript of the Dec 1 interview published; Warren/Wyden answers due Dec 14; MarketWatch: Huang looked 'gray, ordinary and humbled'.",
-      "url": "https://ca.finance.yahoo.com/news/nvidias-huang-appear-us-house-010215481.html"
+      "title": "Trump-Xi meeting puts trade truce to final exam",
+      "detail": "Trump says he expects the truce expiring Jan 10 to be prolonged; Beijing sees the same outcome as likely. Extension length determines how long lower tariffs hold and how much time Washington has to cut critical-minerals dependence.",
+      "url": "https://www.philstar.com/world/2026/12/13/2576581/trump-xi-meeting-puts-trade-truce-final-exam"
     },
     {
-      "title": "Broadcom Q4 blowout vs the tape",
-      "detail": "Q4 FY26 rev $35.4B +97%, non-GAAP EPS $3.91 +100%, AI semi $22.3B +245%, FCF $13.3B, dividend +11%; Q1 FY27 guide ~$38.7B (+100% y/y) with AI semi $26.0B — AVGO +1.99% on a -3% tape: AI capex demand intact, selling is NVDA-idiosyncratic.",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+      "title": "Rare earths: Pentagon preparing waivers to Jan 1 Chinese-minerals ban",
+      "detail": "Contractors warn missiles, ammunition and engines cannot be delivered on domestic/allied supply alone; MP Materials and USA Rare Earth fell 7-9% on the news - a near-term softening signal for the domestic rare-earth demand story inside the defense theme.",
+      "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/"
     },
     {
-      "title": "HKMA raised base rate 25bp to 4.50%",
-      "detail": "Hong Kong followed the Fed's hike by peg mechanics on Dec 10 — direct read-through to HK property funding costs and HKD liquidity.",
-      "url": "https://tradingeconomics.com/hong-kong/stock-market"
+      "title": "AVGO +8.7%: AI-complex divergence is the defining trade",
+      "detail": "Broadcom Q4 FY26 revenue $35.4B +97%, AI semis $22.3B +245%, Q1 guide ~$38.7B above consensus, FCF $13.3B, dividend +11%. NVDA carries a governance discount: breakup talk, delayed 10-Q, and this week's answer deadline. AVGO $350.80 vs NVDA $127.53.",
+      "url": "https://investors.broadcom.com/"
     },
     {
-      "title": "Standing cliffs",
-      "detail": "Warren/Wyden NVDA answers Dec 14 · Nov PPI Dec 15 · Lutnick sworn Senate Banking interview Dec 17 · Xi G20 this month · Pentagon rare-earth ban Jan 1 (waivers) · truce expiry Jan 10 · Dec CPI Jan 13 · 301 hearings Jan 25 · gallium/germanium Jan 27.",
-      "url": "https://www.wiley.law/alert-2026-NDAA-Imposes-New-Restrictions-on-Rare-Earths-and-Critical-Minerals"
+      "title": "CPI aftermath: PPI tomorrow; Asia rates follow the Fed",
+      "detail": "Core CPI 2.9% y/y ties the year's high; January hike odds ~80%; November PPI due Tue Dec 15. HKMA base rate to 4.50%; STI fell 2.69% Friday, DBS-led, showing how Asia high-beta trades the US rates shock.",
+      "url": "https://tradingeconomics.com/singapore/stock-market"
     }
   ],
   "opportunities": [
     {
-      "ticker": "GDX/SILJ/SLVP",
-      "thesis": "Real assets — stress test: silver -5% to $43.19 settle, miners -7%, silver line compressed to ~1.77x; Wednesday's bullish tell reversed within 24h.",
-      "signal": "Signal reverts to wait: first unlevered tranche only on stabilization; the line gets nothing; a deeper flush toward pre-FOMC levels re-opens deployment with the 62% cash book."
+      "ticker": "Real assets (GDX/SILJ/SLVP sleeve)",
+      "thesis": "Target 20%. Miners flat Friday plus silver +1.6% Sunday Globex to $44.00 after Thursday's flush - stabilization signal, not yet an all-clear. Leveraged line ~1.80x and gets nothing.",
+      "signal": "First unlevered tranche stays on hold pending confirmation: a second session of miners holding Thursday's lows plus silver holding $43.5+."
     },
     {
-      "ticker": "TLT",
-      "thesis": "Defense — 10y at 4.929% (~27bp from the 5.20% gate), flat on an equity crash; January hike odds 80%; core CPI momentum keeps the long-end live.",
-      "signal": "Gate unchanged: TLT only at 5.20%; a 10y break above 5.0% is the early tell."
+      "ticker": "Defense / duration (TLT gate)",
+      "thesis": "Target 15%. UST 10y at 4.883% is ~32bp from the 5.20% TLT gate; January hike odds ~80% and PPI tomorrow argue for patience. Pentagon rare-earth waivers soften the near-term domestic-RE demand story.",
+      "signal": "Gate unchanged: TLT only at 5.20%. No deployment at 4.88%."
     },
     {
-      "ticker": "AVGO",
-      "thesis": "AI bottlenecks — divergence confirmed: AVGO blowout (AI semi +245%, Q1 guide $26.0B) proves the capex engine intact while NVDA carries the governance discount.",
-      "signal": "Within the 15% AI-bottleneck sleeve, custom-silicon/networking exposure is the cleaner expression until NVDA's probe overhang clears; ANT 116.20 steady."
+      "ticker": "AI bottlenecks (AVGO/ANT expression)",
+      "thesis": "Target 15%. Divergence confirmed: AVGO $350.80 +8.7% (guide +100% y/y) vs NVDA $127.53 with governance discount that resolves this week (answers today, Lutnick Wednesday). ANT $121.64 +4.7%.",
+      "signal": "Bottleneck is migrating from GPUs to custom silicon and networking until NVDA's overhang clears; ~62% of the liquid book is still idle cash."
     }
   ]
 }
