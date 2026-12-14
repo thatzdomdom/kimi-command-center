@@ -1,25 +1,45 @@
 {
-  "date": "2026-12-14",
-  "navSgd": 10089162.0,
-  "navChgPct": -0.336,
-  "listedChgPct": -2.078,
+  "date": "2026-12-15",
+  "navSgd": 10082148.0,
+  "navChgPct": -0.385,
+  "listedChgPct": -2.382,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.297,
-    "CNY": 0.194386,
-    "HKD": 0.165639,
-    "MYR": 0.310957
+    "USD": 1.2992,
+    "CNY": 0.19407,
+    "HKD": 0.165856,
+    "MYR": 0.311484
   },
   "riskFlags": [
     {
       "level": "critical",
-      "title": "DBS Group -6.9% in a day",
-      "detail": "Position is 1.8% of NW."
+      "title": "DBS Group -5.2% in a day",
+      "detail": "Position is 1.9% of NW."
     },
     {
       "level": "critical",
-      "title": "ETFMG Jr Silver Miners -5.4% in a day",
+      "title": "VanEck Gold Miners -7.7% in a day",
+      "detail": "Position is 1.0% of NW."
+    },
+    {
+      "level": "critical",
+      "title": "ETFMG Jr Silver Miners -8.7% in a day",
       "detail": "Position is 0.7% of NW."
+    },
+    {
+      "level": "critical",
+      "title": "iShares Global Silver Miners -8.7% in a day",
+      "detail": "Position is 0.7% of NW."
+    },
+    {
+      "level": "critical",
+      "title": "Silver — unallocated (IBKR) -7.7% in a day",
+      "detail": "Position is 1.0% of NW."
+    },
+    {
+      "level": "critical",
+      "title": "Silver -7.7% — leveraged IBKR line",
+      "detail": "~1.5x leverage implies account equity ~-11.5%."
     }
   ],
   "navHistory": [
@@ -257,140 +277,135 @@
     },
     {
       "date": "2026-12-14",
-      "nav": 10089162.0
+      "nav": 10087002.0
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 10082148.0
     }
   ],
-  "snapshotAt": "2026-12-14T07:40:21+08:00",
+  "snapshotAt": "2026-12-15T07:40:06+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>Portfolio Brief - 2026-12-14 (Mon, SGT)</h3><ul><li><b>NAV S$10,089,162</b> - recorded flat Fri to Mon (+S$76 after Friday restatement); listed book <b>-2.08%</b>, 2nd straight ~-2% day; <b>two critical risk flags back</b> after three clean days.</li><li><b>Biggest mover: DBS -4.2% Friday</b> (watcher flag says -6.9%; likely a different measurement base) dragging the <b>STI -2.69%</b> to 4,777, worst day in months; in the US <b>AVGO +8.7% to $350.80</b> extended its post-Q4 blowout.</li><li><b>The one thing:</b> a two-speed, diverging market - Thursday CPI-day crash partially retraced Friday (SPX +0.28%, Nasdaq +1.09%, VIX -11.3% to 23.25) with metals stabilizing (silver +1.6% Sunday to $44.00), while Asia de-rated hard; and the AI complex is splitting: AVGO blowout vs NVDA governance discount, with <b>Warren/Wyden NVDA answers due TODAY</b> and <b>Nov PPI tomorrow</b>.</li></ul><h3>State and flag integrity</h3><ul><li>Snapshot 07:40 SGT, date matches today - data fresh. FX: USD 1.2970, HKD 0.165639, CNY 0.194386, MYR 0.310957 (-0.68% d/d, breaks 5-day drift).</li><li>Flag 1 verbatim: DBS Group -6.9% in a day - position 1.8% of NW. Yahoo Friday close: S$62.12, -4.19%. No company catalyst found; market-driven de-rating of the banks complex (DBS ~28% of STI).</li><li>Flag 2 verbatim: ETFMG Jr Silver Miners -5.4% in a day - position 0.7% of NW. Yahoo shows SILJ $21.40 +0.05% Friday; flag appears to capture Thursday's miners flush (US baseline lags one Wall Street session over the weekend).</li><li>Data hygiene: Friday NAV restated down -S$12.9k to 10,089,086 (6th restatement); Yahoo revised Thursday futures settles up overnight (gold 3,745.8, silver 43.903) - 5th+ consecutive revision, latest prints supersede Friday's brief; L46.SI 404, 52nd session.</li></ul><h3>Markets</h3><ul><li>US Friday: SPX 7,066.17 +0.28%, Nasdaq 23,587.96 +1.09%, Dow 48,993.88 -0.31%, VIX 23.25 -11.3%, UST 10y 4.883%. Thursday recap: Dow -3.13%, SPX -2.92%, Nasdaq -3.03% on in-line CPI (core 2.9% y/y ties year's high); Jan hike odds ~80%.</li><li>AI divergence: AVGO $350.80 +8.73% (Q4 rev $35.4B +97%, AI semi $22.3B +245%, Q1 guide ~$38.7B); NVDA $127.53 +1.56%; ANT $121.64 +4.68%.</li><li>Miners stabilized: GDX $78.86 +0.47%, SILJ $21.40 +0.05%, SLVP $27.56 +0.07%, VNM $15.89 -0.50%. Metals: GC=F settle 3,743.7, SI=F 43.292; Sunday Globex gold 3,758.4, silver $44.00 +1.6%.</li><li>Asia Friday: STI 4,777.29 -2.69% (-9.57% on the month), DBS S$62.12 -4.19%, Singtel 4.19 -0.71%, CDL 6.06 -0.66%, UOL 6.90 -0.58%; Fraser and Neave 1.31 +0.77%, Wing Tai 1.34 +1.5%. HSI 22,227.41 -0.88%: Tencent HK$347.20 -0.63%, Xiaomi HK$24.10 -0.74%, SMIC HK$50.05 -2.63%. HKMA base rate to 4.50% Dec 10.</li></ul><h3>Insider trades (7-day window)</h3><ul><li><b>None found</b> for held SGX and HK names. Singtel's latest director change-of-interest is dated 14 Nov - outside window and recurring share-plan noise. US holdings are ETFs - none exist by construction.</li></ul><h3>US Congress STOCK Act disclosures</h3><ul><li><b>No new filings in the Dec 9-14 window</b>; aggregator tape unchanged since Friday (latest trade Dec 5, latest filing Dec 8). Carried set retained for continuity: Bacon x3 buys (VUG/SCHF/IVV, $15K-$50K, Dec 5), Hageman x4 (MRVL/CSCO sells, PEP buy, CVS sell, Dec 3), Suozzi T-bill (Nov 19), Liccardo FHLB (Dec 3).</li></ul><h3>Trump / policy watch</h3><ul><li><b>NVDA deadline day:</b> Warren/Wyden answers due today - $23.7B Singapore-billed revenue question, Megaspeed (~$12B of chips), tax filings, criminal-probe subject/target question. No public response as of 8am SGT. Lutnick sworn interview Dec 17. <a href=\"https://www.politico.com/live-updates/2026/12/02/congress/senate-democrats-ask-nvidia-to-clear-up-accounting-practices-that-could-obfuscate-china-chip-sales-01190389\">POLITICO</a>, <a href=\"https://qz.com/warren-wyden-nvidia-singapore-sales-accounting-120226\">Quartz</a></li><li><b>Truce final exam:</b> Trump expects the Jan 10 truce to be prolonged; Beijing concurs. <a href=\"https://www.philstar.com/world/2026/12/13/2576581/trump-xi-meeting-puts-trade-truce-final-exam\">Philstar</a></li><li><b>Rare earths:</b> Pentagon preparing waivers to the Jan 1 Chinese-minerals ban; MP and USAR fell 7-9% - near-term softening of the domestic-RE demand story. <a href=\"https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/\">MINING.COM</a></li><li><b>AVGO +8.7%:</b> AI-complex divergence is the defining trade. <a href=\"https://investors.broadcom.com/\">Broadcom IR</a>, <a href=\"https://finance.yahoo.com/markets/stocks/articles/sen-elizabeth-warren-suggests-breaking-175211352.html\">Yahoo Finance</a></li><li><b>Rates:</b> core CPI 2.9% ties year's high; Jan odds ~80%; PPI tomorrow; HKMA 4.50%; STI -2.69% Friday shows Asia beta. <a href=\"https://tradingeconomics.com/singapore/stock-market\">TE Singapore</a>, <a href=\"https://tradingeconomics.com/hong-kong/stock-market\">TE Hong Kong</a></li></ul><h3>Risk</h3><ul><li>Asia de-rating is live: STI -2.69% Friday, -9.57% on the month; the SGX book is trading high-beta to the US rates shock. DBS ~1.8% of net worth.</li><li>Vol regime: VIX 23.25 after Friday fade; PPI tomorrow is the next catalyst.</li><li>Silver line: collateral ~S$99,798 vs ~S$56,240 loan = <b>~1.77x</b> at Friday settle, ~1.80x at Sunday $44.00; equity ~S$43,558; every -$1 silver = -S$2,305.</li><li>FX: ~35% of net worth non-SGD. Concentration: metals/miners largest thematic sleeve; NVDA overhang unresolved. Data hygiene per above.</li></ul><h3>Alpha (signals, not advice - ~62% of the liquid book idle cash)</h3><ul><li><b>Real assets (20% target):</b> stabilization, not all-clear - first unlevered tranche on hold pending miners holding Thursday's lows plus silver $43.5+; the line gets nothing.</li><li><b>Defense (15% target):</b> TLT gate unchanged - 5.20% or nothing; 10y 4.883% is ~32bp away; PPI tomorrow argues patience.</li><li><b>AI bottlenecks (15% target):</b> divergence confirmed - custom silicon/networking (AVGO, ANT) is the cleaner expression until NVDA's overhang clears.</li></ul><h3>Week ahead</h3><ul><li>Mon 12-14 Warren/Wyden NVDA answers; Tue 12-15 Nov PPI; Wed 12-17 Lutnick sworn interview; Dec 21 STI review effective (no changes); Jan 1 Pentagon RE ban (waivers); Jan 8 Kistenmacher; Jan 10 truce expiry; Jan 13 Dec CPI; Jan 25 Section 301 hearings; Jan 27 gallium/germanium.</li></ul>",
+  "briefHtml": "<h3>Portfolio Brief - 2026-12-15 (Tue, SGT)</h3><ul><li><b>NAV S$10,082,148</b> - recorded roughly flat Mon to Tue (-S$4.9k vs Monday's restated print); listed book <b>-2.38%</b>, 3rd straight ~-2% day; <b>six critical flags - widest set yet</b>.</li><li><b>Biggest mover: metals/miners second leg down Monday</b> - silver futures settle -3.2% to $41.92 (watcher flags say -7.7%); leveraged silver line cover down to ~1.72x.</li><li><b>The one thing:</b> the two-speed tape flipped sign - Asia rebounded Monday (STI +0.93%, HSI +0.5%, Xiaomi +4.6%) into <b>today's Trump-Xi bilateral at the Doral G20</b>, while the US de-rated again (Dow -494, SPX -1.16%) on AI-capex sustainability fears - answered after the bell by Oracle: <b>OCI +146%, $42B new cloud contracts, $638B backlog</b>, alongside <b>-$24.4B FCF</b> in one quarter. <b>Nov PPI tonight 9:30pm SGT.</b></li></ul><h3>State and flag integrity</h3><ul><li>Snapshot 07:40 SGT, date matches today - data fresh. FX: USD 1.2992, HKD 0.165856, CNY 0.19407, MYR 0.311484. L46.SI 404, 53rd session. Monday NAV restated down -S$2,160 (7th restatement).</li><li>Six critical flags verbatim: DBS -5.2% (1.9% NW); GDX -7.7% (1.0%); SILJ -8.7% (0.7%); SLVP -8.7% (0.7%); unallocated silver -7.7% (1.0%); leveraged line equity ~-11.5%.</li><li><b>Cross-check:</b> Yahoo Monday closes - DBS <b>+0.47%</b> (flag wrong on direction), GDX -3.74%, SILJ -3.08%, SLVP -4.21%, SI=F -3.17%. Third straight day of flag/close mismatch; metals flags run ~2x hot vs settles. Flags reported verbatim; key off exchange settles for sizing.</li></ul><h3>Markets</h3><ul><li>US Monday: SPX 6,984.58 -1.16%, Nasdaq 23,308.75 -1.18%, Dow 48,499.55 -1.01% (-494), VIX 24.61 +5.8%, UST 10y 4.86% (-2bp, bonds bid). AI-capex jitters: MSFT -2.7%, META -4%, NVDA -3.1%, AMD -2.8%, INTC -5.1%; TSLA +3.8% (China FSD); ORCL +1.5% into the print.</li><li><b>Oracle Q2 FY27 (after the bell):</b> revenue $22.1B +38% (~$1B above guide); OCI +146% to $10B; $42B new contracts (Alphabet, Meta); backlog $638B; Q3 guided +36-40%; FCF -$24.4B; FY27 capex $90-95B reaffirmed.</li><li>Metals second leg down: GC=F settle 3,677.90 -1.8%, SI=F 41.92 -3.2%. Miners: GDX $75.91 -3.74%, SILJ $20.74 -3.08%, SLVP $26.40 -4.21%, VNM $15.93 +0.25%. AVGO $348.12 -0.76%, ANT $123.21 +1.29%, NVDA $123.62 -3.07%.</li><li>Asia Monday rebound: STI 4,821.84 +0.93% - DBS S$62.41 +0.47%, Singtel 4.21 +0.48%, CDL 6.07 +0.17%, UOL 6.95 +0.72%; Fraser and Neave 1.31 flat, Wing Tai 1.32 -1.49%. HSI 22,332.37 +0.47% tech-led: Xiaomi HK$25.20 +4.6%, Tencent 351.20 +1.15%, SMIC 50.60 +1.10%.</li></ul><h3>Insider trades (7-day window)</h3><ul><li><b>None found</b> for held SGX and HK names. US holdings are ETFs - none exist by construction.</li></ul><h3>US Congress STOCK Act disclosures (3-5 day window)</h3><ul><li><b>Eight new filings, all filed 2026-12-10</b> (prior carried set aged out): David Taylor (R) - JPM buy x2 and T sell x2, $1K-$15K each (traded Dec 9).</li><li>Rohit Khanna (D) - JPM SPX-linked note buy $15K-$50K, UBER buy (spouse) $1K-$15K, DIS sell (spouse) $15K-$50K.</li><li>Jake Auchincloss (D) - STT sell (spouse) $50K-$100K. Financials active both ways: Taylor adds JPM while the Auchincloss household exits State Street.</li></ul><h3>Trump / policy watch</h3><ul><li><b>Trump-Xi bilateral TODAY (Doral G20):</b> Trump pre-committed to extending the truce ('they are going to buy a lot more soybeans'); Monday remarks split on tariffs; US-crude-to-China refining deal floated. Watch the communique for tariff levels, rare-earth volumes, chip language. <a href=\"https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc\">AP</a>, <a href=\"https://boereport.com/2026/12/14/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit/\">BOE Report</a></li><li><b>NVDA deadline passed quietly:</b> Warren/Wyden answers due Dec 14 - no public response reported as of 8am SGT; NVDA -3.1% Monday. Lutnick sworn interview Dec 17. <a href=\"https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china/\">Senate Finance</a></li><li><b>Oracle redefines the AI-capex debate:</b> demand accelerating (OCI +146%, $42B new contracts) with the constraint shifting to power, construction and financing (-$24.4B FCF). <a href=\"https://www.nasdaq.com/articles/stock-market-today-dec-14-oracles-ai-revenue-surges-146-massive-spending-raises-questions\">Nasdaq</a></li><li><b>Rare earths:</b> Pentagon waiver prep for the Jan 1 ban stands; a truce extension keeps Chinese RE flows legal and softens the domestic-RE premium. <a href=\"https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/\">MINING.COM</a></li><li><b>Rates calendar:</b> Nov PPI tonight 9:30pm SGT; retail sales Wed; ECB Thu; Micron Thu AMC. <a href=\"https://tradingeconomics.com/united-states/stock-market\">TE US</a></li></ul><h3>Risk</h3><ul><li>Silver line: collateral ~S$96,784 vs ~S$56,240 loan = <b>~1.72x</b> at Monday's settle, equity ~S$40,544; on the watcher's -7.7% print ~1.64x / ~S$36,014 (consistent with the flag's ~-11.5% equity hit). Every -$1 silver = -S$2,309; ~$40 silver tests ~1.6x.</li><li>Flag-integrity risk itself: 3 straight days of watcher/close mismatch (wrong direction on DBS Monday) - size off exchange settles, not flag magnitudes.</li><li>Vol regime: VIX 24.61 rising; PPI tonight plus Oracle's afterglow make Tuesday binary. 10y 4.86% - bonds bid Monday even as equities fell.</li><li>Event risk today: Trump-Xi bilateral - extension is the priced base case in Asia (Xiaomi +4.6%); a surprise collapse hits HK tech and the rare-earth complex at once.</li><li>FX: ~35% of net worth non-SGD; USDSGD 1.2992, USDCNY ~6.69. Concentration: metals/miners largest sleeve, in drawdown; DBS ~1.9% NW. 7th NAV restatement; L46.SI 404 (53rd session).</li></ul><h3>Alpha (signals, not advice - ~62% of the liquid book idle cash)</h3><ul><li><b>Real assets (20% target):</b> Friday's stabilization signal FAILED - second leg down Monday. Unlevered tranche on hold; line gets nothing. Next decision levels: $40 silver, ~1.6x cover; confirmation now requires reclaiming Thursday's breakdown levels.</li><li><b>AI bottlenecks (15% target):</b> Oracle is the strongest demand evidence yet - favor build-out picks-and-shovels (networking, custom silicon, power) over GPU-pure plays until NVDA's overhang clears.</li><li><b>Defense (15% target):</b> TLT gate unchanged - 5.20% or nothing; 10y 4.86% is ~34bp away; PPI tonight is the binary.</li></ul><h3>Week ahead</h3><ul><li>Tue 12-15 Trump-Xi bilateral plus Nov PPI 9:30pm SGT; Wed 12-16 US retail sales; Wed 12-17 Lutnick sworn interview; Thu 12-17 ECB decision and Micron AMC; Dec 21 STI review effective (no changes); Jan 1 Pentagon RE ban (waivers); Jan 8 Kistenmacher; Jan 10 truce expiry (extension expected); Jan 13 Dec CPI; Jan 25 Section 301 hearings; Jan 27 gallium/germanium.</li></ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
-      "member": "Don Bacon",
+      "member": "David Taylor",
       "chamber": "House",
-      "ticker": "VUG",
+      "ticker": "JPM",
       "type": "Buy",
-      "range": "$15K-$50K",
-      "date": "2026-12-05",
+      "range": "$1K-$15K",
+      "date": "2026-12-09",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Don Bacon",
+      "member": "David Taylor",
       "chamber": "House",
-      "ticker": "SCHF",
+      "ticker": "JPM",
       "type": "Buy",
-      "range": "$15K-$50K",
-      "date": "2026-12-05",
+      "range": "$1K-$15K",
+      "date": "2026-12-09",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Don Bacon",
+      "member": "David Taylor",
       "chamber": "House",
-      "ticker": "IVV",
-      "type": "Buy",
-      "range": "$15K-$50K",
-      "date": "2026-12-05",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Harriet Hageman",
-      "chamber": "House",
-      "ticker": "MRVL",
+      "ticker": "T",
       "type": "Sell",
       "range": "$1K-$15K",
-      "date": "2026-12-03",
+      "date": "2026-12-09",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "David Taylor",
       "chamber": "House",
-      "ticker": "CSCO",
+      "ticker": "T",
       "type": "Sell",
       "range": "$1K-$15K",
-      "date": "2026-12-03",
+      "date": "2026-12-09",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Harriet Hageman",
+      "member": "Rohit Khanna",
       "chamber": "House",
-      "ticker": "PEP",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-03",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Harriet Hageman",
-      "chamber": "House",
-      "ticker": "CVS",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-03",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Thomas Suozzi",
-      "chamber": "House",
-      "ticker": "US T-Bill",
+      "ticker": "JPM SPX-linked note",
       "type": "Buy",
       "range": "$15K-$50K",
+      "date": "2026-11-20",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Rohit Khanna",
+      "chamber": "House",
+      "ticker": "UBER",
+      "type": "Buy",
+      "range": "$1K-$15K",
       "date": "2026-11-19",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Sam Liccardo",
+      "member": "Rohit Khanna",
       "chamber": "House",
-      "ticker": "FHLB bonds",
-      "type": "Buy",
+      "ticker": "DIS",
+      "type": "Sell",
       "range": "$15K-$50K",
-      "date": "2026-12-03",
+      "date": "2026-11-16",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Jake Auchincloss",
+      "chamber": "House",
+      "ticker": "STT",
+      "type": "Sell",
+      "range": "$50K-$100K",
+      "date": "2026-11-17",
       "url": "https://www.congressstock.com/trades"
     }
   ],
   "trumpWatch": [
     {
-      "title": "NVDA deadline day: Warren/Wyden answers due Dec 14",
-      "detail": "Senators want explained why Nvidia stopped breaking out Singapore-billed revenue ($23.7B, 18% of FY25) after federal probes into Megaspeed began; also customer lists, shipping destinations, tax filings, and whether executives are probe subjects/targets. No public response reported as of 8am SGT. Lutnick sworn interview Dec 17 next; subpoena approved if he no-shows.",
-      "url": "https://www.politico.com/live-updates/2026/12/02/congress/senate-democrats-ask-nvidia-to-clear-up-accounting-practices-that-could-obfuscate-china-chip-sales-01190389"
+      "title": "Trump-Xi bilateral TODAY at the Doral G20",
+      "detail": "Trump pre-committed Thursday: truce will be extended ('they are going to buy a lot more soybeans'). Monday remarks showed the two split on tariffs; Trump floated a US-crude-to-China refining deal. Truce expires Jan 10, caps tariffs at 20%, restored rare-earth flows. Watch the communique for tariff levels, RE volumes and any chip language.",
+      "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
     },
     {
-      "title": "Trump-Xi meeting puts trade truce to final exam",
-      "detail": "Trump says he expects the truce expiring Jan 10 to be prolonged; Beijing sees the same outcome as likely. Extension length determines how long lower tariffs hold and how much time Washington has to cut critical-minerals dependence.",
-      "url": "https://www.philstar.com/world/2026/12/13/2576581/trump-xi-meeting-puts-trade-truce-final-exam"
+      "title": "NVDA deadline passed quietly; Lutnick Dec 17 next",
+      "detail": "Warren/Wyden answers on the $23.7B Singapore-billed revenue question were due Dec 14 - no public response reported as of 8am SGT Tuesday. NVDA fell 3.1% Monday. Lutnick sworn transcribed interview Dec 17; subpoena approved if he no-shows.",
+      "url": "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china/"
     },
     {
-      "title": "Rare earths: Pentagon preparing waivers to Jan 1 Chinese-minerals ban",
-      "detail": "Contractors warn missiles, ammunition and engines cannot be delivered on domestic/allied supply alone; MP Materials and USA Rare Earth fell 7-9% on the news - a near-term softening signal for the domestic rare-earth demand story inside the defense theme.",
+      "title": "Oracle redefines the AI-capex debate",
+      "detail": "Q2 FY27 revenue $22.1B +38% (~$1B above guide); OCI +146% to $10B; $42B new cloud contracts (Alphabet, Meta) lifting backlog to $638B; but FCF -$24.4B in the quarter and FY27 capex reaffirmed at $90-95B. The AI trade's binding constraint is shifting from chips to power, construction and financing.",
+      "url": "https://www.nasdaq.com/articles/stock-market-today-dec-14-oracles-ai-revenue-surges-146-massive-spending-raises-questions"
+    },
+    {
+      "title": "Rare earths: truce extension would keep Chinese RE flows legal",
+      "detail": "Pentagon waiver prep for the Jan 1 Chinese-minerals ban stands; an extension today further softens the near-term domestic-RE premium (MP Materials and USA Rare Earth fell 7-9% on the waiver news).",
       "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/"
     },
     {
-      "title": "AVGO +8.7%: AI-complex divergence is the defining trade",
-      "detail": "Broadcom Q4 FY26 revenue $35.4B +97%, AI semis $22.3B +245%, Q1 guide ~$38.7B above consensus, FCF $13.3B, dividend +11%. NVDA carries a governance discount: breakup talk, delayed 10-Q, and this week's answer deadline. AVGO $350.80 vs NVDA $127.53.",
-      "url": "https://investors.broadcom.com/"
-    },
-    {
-      "title": "CPI aftermath: PPI tomorrow; Asia rates follow the Fed",
-      "detail": "Core CPI 2.9% y/y ties the year's high; January hike odds ~80%; November PPI due Tue Dec 15. HKMA base rate to 4.50%; STI fell 2.69% Friday, DBS-led, showing how Asia high-beta trades the US rates shock.",
-      "url": "https://tradingeconomics.com/singapore/stock-market"
+      "title": "Rates calendar: PPI tonight, ECB Thursday",
+      "detail": "Nov PPI 9:30pm SGT Tuesday (core CPI 2.9% ties year's high; Jan hike odds ~80%); US retail sales Wed; ECB decision Thu; Micron reports Thu AMC. HKMA base rate 4.50% after the Fed.",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
     }
   ],
   "opportunities": [
     {
       "ticker": "Real assets (GDX/SILJ/SLVP sleeve)",
-      "thesis": "Target 20%. Miners flat Friday plus silver +1.6% Sunday Globex to $44.00 after Thursday's flush - stabilization signal, not yet an all-clear. Leveraged line ~1.80x and gets nothing.",
-      "signal": "First unlevered tranche stays on hold pending confirmation: a second session of miners holding Thursday's lows plus silver holding $43.5+."
-    },
-    {
-      "ticker": "Defense / duration (TLT gate)",
-      "thesis": "Target 15%. UST 10y at 4.883% is ~32bp from the 5.20% TLT gate; January hike odds ~80% and PPI tomorrow argue for patience. Pentagon rare-earth waivers soften the near-term domestic-RE demand story.",
-      "signal": "Gate unchanged: TLT only at 5.20%. No deployment at 4.88%."
+      "thesis": "Target 20%. Friday's stabilization signal FAILED: second leg down Monday (silver settle -3.2% to $41.92, GDX -3.7%, SLVP -4.2%). Line cover ~1.72x on the settle (~1.64x on the watcher's print).",
+      "signal": "First unlevered tranche stays on hold; the line gets nothing. Next decision levels: $40 silver and ~1.6x cover. Confirmation now requires miners reclaiming Thursday's breakdown levels, not just holding them."
     },
     {
       "ticker": "AI bottlenecks (AVGO/ANT expression)",
-      "thesis": "Target 15%. Divergence confirmed: AVGO $350.80 +8.7% (guide +100% y/y) vs NVDA $127.53 with governance discount that resolves this week (answers today, Lutnick Wednesday). ANT $121.64 +4.7%.",
-      "signal": "Bottleneck is migrating from GPUs to custom silicon and networking until NVDA's overhang clears; ~62% of the liquid book is still idle cash."
+      "thesis": "Target 15%. Oracle is the strongest demand evidence yet: OCI +146%, $42B new contracts, $638B backlog - with the constraint migrating to power, construction and financing (-$24.4B FCF). AVGO held $348 after Friday's spike; ANT +1.3%; NVDA -3.1% still discounted into Lutnick Wednesday.",
+      "signal": "Favor build-out picks-and-shovels (networking, custom silicon, power) over GPU-pure plays until NVDA's overhang clears; ~62% of the liquid book is still idle cash."
+    },
+    {
+      "ticker": "Defense / duration (TLT gate)",
+      "thesis": "Target 15%. UST 10y at 4.86% is ~34bp from the 5.20% TLT gate; bonds caught a risk-off bid Monday. PPI tonight is the binary - a hot print reopens the path to the gate, a soft one pushes it out.",
+      "signal": "Gate unchanged: TLT only at 5.20%. No deployment at 4.86%."
     }
   ]
 }
