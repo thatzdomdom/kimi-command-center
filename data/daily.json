@@ -1,45 +1,20 @@
 {
-  "date": "2026-12-17",
-  "navSgd": 10076793.0,
-  "navChgPct": -0.514,
-  "listedChgPct": -3.175,
+  "date": "2026-12-18",
+  "navSgd": 10071224.0,
+  "navChgPct": -0.269,
+  "listedChgPct": -1.687,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.304,
-    "CNY": 0.194322,
-    "HKD": 0.166452,
-    "MYR": 0.312148
+    "USD": 1.3011,
+    "CNY": 0.194267,
+    "HKD": 0.166086,
+    "MYR": 0.311268
   },
   "riskFlags": [
     {
       "level": "critical",
-      "title": "DBS Group -6.3% in a day",
+      "title": "DBS Group -8.1% in a day",
       "detail": "Position is 1.8% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "VanEck Gold Miners -10.1% in a day",
-      "detail": "Position is 1.0% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "ETFMG Jr Silver Miners -11.4% in a day",
-      "detail": "Position is 0.7% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "iShares Global Silver Miners -11.5% in a day",
-      "detail": "Position is 0.7% of NW."
-    },
-    {
-      "level": "critical",
-      "title": "Listed book -3.18% today",
-      "detail": "All listed securities combined."
-    },
-    {
-      "level": "watch",
-      "title": "MYR moved +1.13% vs USD/SGD basket today",
-      "detail": "Material for your ~35% non-SGD exposure."
     }
   ],
   "navHistory": [
@@ -289,16 +264,155 @@
     },
     {
       "date": "2026-12-17",
-      "nav": 10076793.0
+      "nav": 10075081.0
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 10071224.0
     }
   ],
-  "snapshotAt": "2026-12-17T07:40:08+08:00",
+  "snapshotAt": "2026-12-18T07:40:16+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,076,793 (+0.05% recorded)</h3>\n<ul>\n<li><b>Headline -0.51% / listed -3.18% are stale-baseline artefacts</b> (frozen ~Dec 10-11 baseline); recorded Wed-Thu move is +S$4,670 after the 9th restatement (-S$10,575 on 12-16).</li>\n<li><b>Biggest mover: US rebound</b> - SPX +1.17% to 6,974.08, Nasdaq +1.48%, NVDA +3.4% back above $120, AVGO +3.1% to $360.68; miners actually dipped only 1-2% while watcher flags screamed a fake -10/-11% crash (5th straight day of broken flags).</li>\n<li><b>The one thing: the Trump-Xi dinner produced NO truce extension.</b> Beijing-only readout (Taiwan unchanged, \"more semiconductors to China\", \"constructive strategic stability\"); White House silent. The Jan 10 cliff is now live.</li>\n</ul>\n<h3>Markets (Wed Dec 16)</h3>\n<ul>\n<li>US: SPX 6,974.08 +1.17%; Dow +0.43%; VIX 23.77; 10y 4.89% (+5bp, bonds sold on the rebound). NVDA 123.28 +3.41%, AVGO 360.68 +3.06%, ANT 131.40 +1.69%. VNM +1.57% on the US-Vietnam side deal.</li>\n<li>Miners/metals: GDX 75.78 -0.90%, SILJ 20.50 -1.82%, SLVP 26.20 -1.35%; gold settle $3,686.80 (-1.4% vs upwardly revised), silver $42.77 (-0.4%). Prior settles restated again overnight.</li>\n<li>Asia: STI 4,754.80 -0.10%; HSI 21,956.81 -0.77% (lowest since late April, -13.8% y/y). DBS 60.80 -0.38% (64.84 to 60.80 = -6.2% in 5 sessions); UOL -1.16%; Tencent -0.87%; Xiaomi -1.83%; SMIC -1.71%.</li>\n<li>FX: USDSGD 1.3040 (SGD still weakening); USDCNY ~6.71.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found in the 7-day window for held SGX/HKEX names (DBS, Fraser and Neave, VICOM, Straits Trading, CDL, UOL, Wing Tai, Yanlord, Ho Bee, Seatrium, YZJ, Singtel, Keppel REIT; Tencent, SMIC, Xiaomi). US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (filed last ~5 days; all 9 filed 2026-12-14)</h3>\n<ul>\n<li><b>Jonathan Jackson (D, House)</b>: PANW buy $50K-$100K (joint) + PANW buy $15K-$50K (spouse); sold GH $15K-$50K, DDOG $15K-$50K, WMB $1K-$15K, C $1K-$15K; bought ELF $1K-$15K.</li>\n<li><b>Rudy Yakym (R, House)</b>: bought 17-week Treasury bills $15K-$50K.</li>\n<li><b>Suzan DelBene (D, House)</b>: bought Alabama gas district muni bonds $15K-$50K (joint).</li>\n<li>Read: Jackson's Palo Alto buys ($65K-$150K) while selling Datadog/Guardant is the week's only directional tech signal - cybersecurity over observability. <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>No truce extension from the Trump-Xi dinner.</b> Xinhua readout only: US Taiwan policy unchanged, \"willing to export more semiconductors to China\", chip-sector cooperation; White House silent. Busan truce lapses Jan 10. <a href=\"https://asiatoday.id/read/trump-xi-dinner-ends-without-announced-trade-truce-extension\">Asia Today</a></li>\n<li><b>Greer wants short renewals</b>; soybeans \"where they need to be\"; US \"pried loose\" some rare earths; retaliation over export controls = escalation. <a href=\"https://www.usnews.com/news/world/articles/2026-12-15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner\">US News</a></li>\n<li><b>Doral Declaration adopted 19/21 - Brazil refused.</b> Silent on climate/tariffs; shipping-lane language; US-India and US-Vietnam side deals (VNM +1.57%). <a href=\"https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/\">White House</a></li>\n<li><b>Lutnick sworn Senate interview TODAY Dec 17</b> (subpoena ready); Warren/Wyden NVDA answers still unpublicized; HK narrative cites reported Nvidia suspension of certain AI-chip shipments to China - contradicts the \"more exports\" claim. <a href=\"https://casrai.org/news/senate-banking-lutnick-december-17-sworn-interview-chip-exports-2026\">CASRAI</a></li>\n<li><b>Tonight:</b> ECB decision ~9:15pm SGT; Micron reports AMC. 10y 4.89%; Nov PPI +5.7% y/y, core goods \"powered by corporate AI mania\". <a href=\"https://wolfstreet.com/2026/12/15/this-red-hot-core-goods-ppi-inflation-powered-by-corporate-ai-mania-is-exactly-what-the-fed-is-fretting-about/\">Wolf Street</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Flag feed broken (5th day):</b> flags claim GDX -10.1% / SILJ -11.4% / SLVP -11.5% / DBS -6.3%; exchange settles show -0.90% / -1.82% / -1.35% / -0.38%. Size off settles only.</li>\n<li><b>Jan 10 cliff live:</b> no extension announced; Tencent/Xiaomi/SMIC sleeve exposed; HSI lowest since late April.</li>\n<li><b>Silver line ~1.76x</b> (S$99,107 collateral vs ~S$56,240 loan); equity ~S$42,867; -$1 silver = -S$2,317.</li>\n<li>Concentration: metals cluster dominant; DBS -6.2% in 5 sessions. FX: ~35% non-SGD, USD 1.3040. L46.SI 404, 55th session; 9th NAV restatement.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> base building; actual tape silver -0.4%, miners -1-2%. Unlevered tranche gated on $44 reclaim + GDX 78.9; leveraged line gets nothing.</li>\n<li><b>AI bottlenecks:</b> bifurcation resolved upward (NVDA +3.4%, AVGO $360.68, ANT $131.40) but \"more chip exports to China\" is a supply-side wildcard; networking/power/custom silicon cleaner. Micron tonight is the next datapoint.</li>\n<li><b>Defense/duration:</b> 10y 4.89% is ~31bp from the 5.20% TLT gate; bonds sold on a risk-on day - path alive. ECB tonight. No deployment.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,071,224 (-0.04% recorded)</h3>\n<ul>\n<li><b>New run low, but only -S$3,857 on the day</b>; headline -0.27% / listed -1.69% are stale-baseline artefacts (frozen ~Dec 10). 12-17 was restated down S$1,712 - 10th restatement.</li>\n<li><b>Biggest mover: US melt-up</b> - SPX +3.19% to 7,196.60, Nasdaq +4.15%, Dow +1,058, best day since Nov 23. NVDA +11.75% to 137.77, AVGO +7.88% to 389.05, AMD +11.6%.</li>\n<li><b>The one thing: Asia did not get the memo.</b> STI -1.41% to lowest since Jan 5 (banks -2.2%), HSI down a 3rd day at 21,873 (-14.2% y/y). US-Asia correlation has broken with the Jan 10 truce cliff 23 days out and no extension announced.</li>\n</ul>\n<h3>Markets (Thu Dec 17)</h3>\n<ul>\n<li>US: VIX 20.38 (-14.2%); 10y 4.97% (+8bp, ~23bp from the 5.20% TLT gate). Drivers: Anthropic/Apple updates, Samsung US chipmaking spend, US-China chip cooperation, Micron anticipation. VNM -0.74%.</li>\n<li>Miners/metals: GDX 77.26 +1.95%, SILJ 21.19 +3.37%, SLVP 26.93 +2.79%; silver settle $43.53 (+5.2% vs downwardly revised base), gold $3,709.30 (+1.9%). Prior settles restated again.</li>\n<li>Asia: STI 4,687.85 -1.41%; DBS 59.56 -2.04% (-8.1% in 6 sessions); Singtel 4.17 -1.65%; Tencent -0.12%; Xiaomi -1.95%; SMIC +0.24%. NODX eased to +28.3% y/y.</li>\n<li>FX: USDSGD 1.3011; USDCNY ~6.70.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (6th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (24 in window, filed 12-14/12-15)</h3>\n<ul>\n<li><b>Gil Cisneros (D, House), filed 12-15:</b> sold UTZ $15K-$50K, TDY (Teledyne) $15K-$50K, FINMF (Leonardo SpA - defense) $1K-$15K, ETN $1K-$15K; ten small buys (UFPI, DSGX, SHAK, CYTK, COMP, BOOT, BNS, AZTA, PBT, NVS) $1K-$15K each. <b>Gottheimer (D)</b> sold UTZ $1K-$15K.</li>\n<li><b>Still in window from 12-14:</b> Jackson (D) PANW buys $65K-$150K, sold GH/DDOG/WMB/C, bought ELF; Yakym (R) T-bills $15K-$50K; DelBene (D) AL gas munis $15K-$50K.</li>\n<li>Read: Cisneros trimmed defense (Leonardo, Teledyne) into strength; Jackson's PANW buys remain the week's clearest tech signal. <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>ECB hiked 25bp to 2.75%</b> (third \"insurance\" hike; effective Dec 23). Core inflation projections revised UP (2.8% in 2027); Lagarde's penultimate meeting. Global duration sold off with it. <a href=\"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html\">ECB</a></li>\n<li><b>Lutnick testified Thursday; no bombshell in the tape</b> - NVDA +11.7% through the session; transcript release pending. Tillis: \"all roads lead to Lutnick\"; four GOP senators say colleagues want his downfall. <a href=\"https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224\">POLITICO</a></li>\n<li><b>Micron blowout:</b> record FQ1; FQ2 guide $68B +/- $1.5B vs ~$61.8B consensus, GM ~87%; 26 take-or-pay agreements, $32B commitments; HBM4 in volume production for Vera Rubin. Shares slipped after hours; Bernstein cut to $760. <a href=\"https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html\">GlobeNewswire</a></li>\n<li><b>Truce watch - day 3 of silence:</b> no White House readout, no extension; Greer's \"shorter increments\" the last word. Jan 10 cliff 23 days out. <a href=\"https://asiatoday.id/read/trump-xi-dinner-ends-without-announced-trade-truce-extension\">Asia Today</a></li>\n<li><b>Melt-up mechanics:</b> broad semis surge on Anthropic/Apple updates, Samsung US chipmaking spend, US-China chip cooperation; NVDA delayed 10-Q (material weaknesses) still a live filing watch. <a href=\"https://tradingeconomics.com/united-states/stock-market\">Trading Economics</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Flag feed proven stale:</b> \"DBS -8.1% in a day\" flag = exact cumulative drop from Dec ~10 (actual day move -2.04%). Miner flags gone. Size off exchange settles only.</li>\n<li><b>US-Asia correlation break:</b> SG/HK sleeves de-rated while SPX +3.2% - the exposed sleeves into the Jan 10 cliff are HK tech and SG banks, not the US ETFs.</li>\n<li><b>Silver line ~1.79x</b> (S$100,643 collateral vs ~S$56,240 loan); equity ~S$44,403; -$1 silver = -S$2,312.</li>\n<li>Rates: 10y 4.97% (+8bp) + ECB hike = global duration selloff; bad for SG property/REIT sleeve. Concentration: metals cluster dominant. FX: ~35% non-SGD. 10th restatement; L46.SI 404, 56th session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> silver +5.2% to $43.53; GDX 77.26 closing on the 78.9 trigger; $44 reclaim + GDX 78.9 within a session's reach. Friday settle decides the weekly signal.</li>\n<li><b>AI bottlenecks:</b> supercycle confirmed (Micron $68B guide); memory/HBM the tightest link; networking/power/custom silicon the cleaner second leg. Crowding caveat: Micron slipped AH, Bernstein cut.</li>\n<li><b>Defense/duration:</b> 10y 4.97%, ~23bp from the 5.20% TLT gate - fastest approach yet; be deployment-ready. Color: Cisneros sold Leonardo/Teledyne.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "UTZ",
+      "type": "Sell",
+      "range": "$15K-$50K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "TDY",
+      "type": "Sell",
+      "range": "$15K-$50K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "FINMF (Leonardo)",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "ETN",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "UFPI",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "DSGX",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "SHAK",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "CYTK",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "COMP",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "BOOT",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "BNS",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "AZTA",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "PBT",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Gil Cisneros",
+      "chamber": "House",
+      "ticker": "NVS",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Josh Gottheimer",
+      "chamber": "House",
+      "ticker": "UTZ",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-15",
+      "url": "https://www.congressstock.com/trades"
+    },
     {
       "member": "Jonathan Jackson",
       "chamber": "House",
@@ -383,46 +497,46 @@
   ],
   "trumpWatch": [
     {
-      "title": "Trump-Xi dinner ends with NO truce extension announced",
-      "detail": "Beijing's Xinhua readout only: Trump said US Taiwan policy unchanged, US 'willing to export more semiconductors to China'; Xi proposed a 'new framework of constructive strategic stability'; chip-sector cooperation agreed (unspecified). White House silent by late Wednesday. Busan truce lapses Jan 10 - cliff now live.",
+      "title": "ECB hikes 25bp to 2.75% - third 'insurance' hike",
+      "detail": "Deposit 2.75%, MRO 2.90%, MLF 3.15% effective Dec 23. Core inflation projections revised UP (2.4%/2.8%/2.4%/2.3% for 2026-29); headline 2.0% only in 2029. Final Nov HICP 3.7%, energy +17.9%. Lagarde's penultimate meeting before February exit. Global duration sold off.",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "title": "Lutnick testifies - no bombshell in the tape; NVDA +11.7%",
+      "detail": "Commerce Secretary sat for the Dec 17 Senate Banking session (subpoena stayed holstered). No enforcement bombshell reached markets; transcript release pending. Tillis: 'all roads lead to Lutnick'; four GOP senators say many colleagues want his downfall; Daines floated as successor - complicated by Democrats taking 56 Senate seats in January.",
+      "url": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
+    },
+    {
+      "title": "Micron: record FQ1, blowout $68B FQ2 guide - shares slip AH",
+      "detail": "FQ2-27 guide: revenue $68B +/- $1.5B vs ~$61.8B consensus, GM ~87%, non-GAAP EPS $43.50 +/- $1.00. HBM4 36GB 12-high in volume production for NVIDIA Vera Rubin; custom NVHBM (HBM4E); 26 take-or-pay Strategic Customer Agreements backed by $32B commitments. Bernstein cut to $760 target; shares slipped after hours - sell-the-news risk after +189% 1yr.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+    },
+    {
+      "title": "Truce watch - day 3 of silence; Jan 10 cliff 23 days out",
+      "detail": "Still no White House readout and no extension after Tuesday's Trump-Xi dinner; Greer's 'shorter increments' stance is the last official word. China's mineral controls and the US export rule lapse together Jan 10. Asia pricing it: HSI -14.2% y/y, STI at 11-month low, Singapore NODX +28.3% (from +79.8%).",
       "url": "https://asiatoday.id/read/trump-xi-dinner-ends-without-announced-trade-truce-extension"
     },
     {
-      "title": "Greer favors only short-term truce renewals",
-      "detail": "USTR: China 'right where they need to be' on soybeans; US 'pried loose some additional rare earth elements'; prefers shorter increments; warned extension might not be announced that night; Chinese retaliation over export controls would be escalation. Trump claims 250 Boeing orders (Beijing confirms 200).",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner"
-    },
-    {
-      "title": "Doral Declaration adopted by 19 of 21 - Brazil refuses",
-      "detail": "Brazil rejected the text over climate silence and legitimised unilateral tariffs (12.5% on Brazilian goods); South Africa not invited. Declaration covers Hormuz/Bab al-Mandab/Black Sea shipping, 'Super Intelligence' wording, $2.5B Ebola pledge. US-India and US-Vietnam side deals struck - VNM +1.57% Wednesday.",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
-    },
-    {
-      "title": "Lutnick sworn Senate interview TODAY; NVDA questions unanswered",
-      "detail": "Commerce Secretary sits for a sworn transcribed Senate Banking interview Dec 17 (subpoena approved if he no-shows). Warren/Wyden questions on NVDA's obscured Singapore/China revenue (due Dec 14) remain unpublicized. Hong Kong desk narrative cites reports Nvidia suspended shipments of certain AI chips to China - contradicts Trump's 'more semiconductor exports' claim.",
-      "url": "https://casrai.org/news/senate-banking-lutnick-december-17-sworn-interview-chip-exports-2026"
-    },
-    {
-      "title": "ECB tonight, Micron AMC; PPI +5.7% y/y keeps Jan hike live",
-      "detail": "ECB decision ~9:15pm SGT Thursday; Micron reports after the close (next AI-capex datapoint). UST 10y 4.89% (+5bp, sold on the rebound). Nov PPI -0.1% m/m but +5.7% y/y, core goods 'powered by corporate AI mania'.",
-      "url": "https://wolfstreet.com/2026/12/15/this-red-hot-core-goods-ppi-inflation-powered-by-corporate-ai-mania-is-exactly-what-the-fed-is-fretting-about/"
+      "title": "US melt-up: best day since Nov 23 on broad semis surge",
+      "detail": "SPX +3.19%, Nasdaq +4.15%, Dow +1,058. NVDA +11.7%, AMD +11.6%, AVGO +7.9%, MU +7.2%. Drivers: Anthropic/Apple updates, Samsung's new US chipmaking spend, US-China chip cooperation, Micron anticipation. NVDA's delayed 10-Q (material weaknesses) remains a live filing watch.",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
     }
   ],
   "opportunities": [
     {
       "ticker": "GDX/SILJ/SLVP + silver",
-      "thesis": "Real assets (target 20%): base still building - actual Wednesday tape was silver -0.4% to $42.77 and miners -1-2%, not the flags' fake crash. Leveraged line at ~1.76x gets nothing new.",
-      "signal": "Unlevered tranche gated on $44 silver reclaim and GDX 78.9. No deployment signal today."
+      "thesis": "Real assets (target 20%): silver +5.2% Thursday to $43.53 (vs revised base), gold $3,709, GDX 77.26 +1.95% closing on the 78.9 trigger. Leveraged line ~1.79x gets nothing new.",
+      "signal": "Unlevered tranche gated on $44 reclaim + GDX 78.9 - both within a session's reach. Friday's settle decides the weekly signal."
     },
     {
-      "ticker": "NVDA/AVGO/ANT + networking, power, custom silicon",
-      "thesis": "AI bottlenecks: bifurcation resolved upward Wednesday (NVDA +3.4% back above $120, AVGO $360.68, ANT $131.40), but the dinner's 'more chip exports to China' claim plus reported Nvidia shipment suspensions are a supply-side wildcard for the GPU-bottleneck leg.",
-      "signal": "Prefer networking/power/custom-silicon bottlenecks over GPU supply. Micron tonight AMC is the next hard AI-capex datapoint; Lutnick interview today is the policy datapoint."
+      "ticker": "NVDA/AVGO/ANT + memory/HBM, networking, power",
+      "thesis": "AI bottlenecks: supercycle confirmed - melt-up tape plus Micron's $68B FQ2 guide, ~87% GM, 26 take-or-pay agreements ($32B), HBM4 in volume production for Vera Rubin. Memory/HBM is the tightest link.",
+      "signal": "Crowding caveat: Micron slipped after hours, Bernstein cut to $760. Prefer networking/power/custom silicon as the cleaner second leg over chasing the melt-up."
     },
     {
       "ticker": "TLT (duration gate)",
-      "thesis": "Defense/duration: 10y at 4.89% is ~31bp from the 5.20% TLT trigger; bonds sold on a risk-on day, so the gate path is alive rather than stalled.",
-      "signal": "No deployment yet - wait for 5.20%. ECB decision tonight could move global duration."
+      "thesis": "Defense/duration: UST 10y 4.97% (+8bp), ~23bp from the 5.20% trigger; ECB hiking adds to the global selloff - fastest gate approach yet.",
+      "signal": "Be deployment-ready per plan. Color: Rep. Cisneros just sold Leonardo and Teledyne - congressional defense exposure trimmed into strength."
     }
   ]
 }
