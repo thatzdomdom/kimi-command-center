@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-21",
-  "navSgd": 10075035.0,
-  "navChgPct": -0.164,
-  "listedChgPct": -1.031,
+  "date": "2026-12-22",
+  "navSgd": 10083718.0,
+  "navChgPct": 0.009,
+  "listedChgPct": 0.056,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.3022,
-    "CNY": 0.194503,
-    "HKD": 0.166214,
-    "MYR": 0.311382
+    "USD": 1.3007,
+    "CNY": 0.194253,
+    "HKD": 0.166109,
+    "MYR": 0.310875
   },
   "riskFlags": [],
   "navHistory": [
@@ -266,221 +266,90 @@
     },
     {
       "date": "2026-12-21",
-      "nav": 10075035.0
+      "nav": 10085560.0
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 10083718.0
     }
   ],
-  "snapshotAt": "2026-12-21T07:40:09+08:00",
+  "snapshotAt": "2026-12-22T07:40:17+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,075,035 (+0.06% recorded)</h3>\n<ul>\n<li><b>Recorded Fri-Mon +S$5,711</b> after the 11th restatement (12-18 cut S$1,900 to 10,069,324). Headline -0.16% / listed -1.03% remain stale-baseline artefacts.</li>\n<li><b>riskFlags EMPTY for the first time</b> - DBS slid further Friday yet its \"-8.1% crash\" flag vanished, confirming the flag feed measures off a frozen baseline. Feed remains broken until fixed.</li>\n<li><b>Biggest mover: ANT +12.78% Friday to $155.07</b>, leading a third US up day (SPX +1.46% to 7,301.33; Nasdaq +1.92% - +5.5% on the week, back positive for December).</li>\n<li><b>The one thing: the Lutnick hearing blew the Nvidia case wide open</b> - he expects Alice Huang indicted \"very, very soon\" (the AG contradicted him), blamed Bessent for China export policy, and the committee demanded Nvidia board, Teter and Kessler testimony by Jan 29. BoJ hiked to 1.5% (31-year high); truce silence hit day 6 with 20 days to the Jan 10 cliff.</li>\n</ul>\n<h3>Markets (Fri Dec 18)</h3>\n<ul>\n<li>US: SPX 7,301.33 +1.46%; Dow +1.23% (+600.83); VIX 17.39 (-14.7%); 10y 4.98% (~22bp from the 5.20% TLT gate). NVDA 141.22 +2.51%, AVGO 391.05 +0.51%, ANT 155.07 +12.78%.</li>\n<li><b>MU -6.20% (intraday -10%) sell-the-news</b> despite the $68B FQ2 guide; SanDisk -9.7%. Rotation into cybersecurity: FTNT +7.4%, CRWD +6.8%, PANW +6.4%.</li>\n<li>Miners/metals: GDX 77.07 -0.25%, SILJ +0.33%, SLVP +0.15%, VNM -0.87%. Settles: gold $3,677.90 (-1.5% vs upwardly revised), silver $42.75 (-1.3% vs revised). Monday live: gold ~$3,685, silver ~$43.47 rebounding.</li>\n<li>Asia Friday: STI 4,705.43 +0.38% (3-day slide snapped); HSI 22,006.64 +0.61% (-1.0% week, -14.3% y/y). DBS 59.30 -0.44% (-8.5% over the slide); F&amp;N -3.82%; CDL +2.17%; UOL +1.17%; Tencent -0.29%; SMIC flat.</li>\n<li>FX: USDSGD 1.3022; USDCNY ~6.70.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (7th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (18 in window, filed 12-15/12-16)</h3>\n<ul>\n<li><b>Mitch McConnell (R, Senate): bought Wells Fargo $15K-$50K (spouse)</b> - senior Republican adding bank exposure into the global hiking cycle. Armstrong (R, Senate) bought FL transport revenue bonds $15K-$50K; Peters (D, House) bought T-bills $100K-$250K.</li>\n<li><b>Still in window:</b> Cisneros x14 (sold UTZ, Teledyne, Leonardo-defense, ETN; ten small buys); Gottheimer sold UTZ. Rolled out: Jackson's PANW buys set (filed 12-14).</li>\n<li>Reads: defense trimmed into strength (Cisneros); financials over defense (McConnell); Jackson's PANW +6.4% Friday. <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Lutnick fallout:</b> Alice Huang indictment expected \"very, very soon\" (AG Blanche: no knowledge); Bessent \"in charge of China export control policy\", Lutnick \"an implementer\" - Warren: \"kiddie table\"; Blunt Rochester: \"not fit for this job\". Teter/Lutnick timeline conflict on the Megaspeed block (June vs October 2025). Next: Nvidia board, Teter, Kessler by Jan 29, subpoenas authorised; affiliates-rule bill coming. Trump: \"defended himself very well\". <a href=\"https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html\">Yahoo live</a></li>\n<li><b>BoJ hiked 25bp to 1.5% - 31-year high</b>, third hike this year, more signalled; synchronized Fed/ECB/BoJ tightening pushed UST 10y to ~4.98%. <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html\">Yahoo Finance</a></li>\n<li><b>Micron sell-the-news -6.2%:</b> crowding unwound after +189% in a year; rotation into cybersecurity - the market is shopping for the next bottleneck. <a href=\"https://septinvesting.com/news/2026-12-18\">SEPT Investing</a></li>\n<li><b>Truce day 6 of silence:</b> nothing published on renewal from either government; FXI put/call 2.38 = hedging not euphoria; China controlled rare-earth exports to US averaged 19.3t/month - a trickle; Pentagon MP Materials floor the real hedge. <a href=\"https://www.ainvest.com/news/read-the-receipt-on-the-trump-xi-truce-2612/\">AInvest</a></li>\n<li><b>Trump vetoed the Epstein files bill Thursday</b> and praised Lutnick; the veto keeps the fight - and its Hill bandwidth cost - alive into the January truce/CPI/301 fortnight. <a href=\"https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html\">Yahoo live</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Flag feed:</b> empty flags today confirm last week's criticals were stale-baseline artefacts; treat as broken until the watcher is fixed.</li>\n<li><b>Truce cliff - 20 days, day 6 of silence;</b> exposed sleeves: HK tech and SG banks/property. Rates plumbing: BoJ 31-year high, UST 10y ~4.98% - SG property/REIT sleeve rate-hostage.</li>\n<li><b>Silver line ~1.76x</b> (Fri settle: S$98,914 collateral vs ~S$56,240 loan); equity ~S$42,674; -$1 silver = -S$2,314; Monday live ~$43.47 implies ~1.79x.</li>\n<li>Concentration: metals cluster dominant; DBS -8.5% slide paused, not reversed. FX: ~35% non-SGD, USD 1.3022. 11th restatement; L46.SI 404, 57th session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> whippy week - silver $42.75 Friday, live ~$43.47 Monday; GDX 77.07 still below the 78.9 trigger; $44 reclaim + GDX 78.9 gate untriggered.</li>\n<li><b>AI bottlenecks:</b> week resolved upward (ANT +12.8%, NVDA 141.22); memory tight but crowded (MU -6.2%); Friday's rotation picked cybersecurity (PANW +6.4%, FTNT +7.4%, CRWD +6.8%) - security/compliance is the emerging third bottleneck alongside networking/power.</li>\n<li><b>Defense/duration:</b> 10y 4.98%, ~22bp from the 5.20% TLT gate with BoJ steepening global curves; stay deployment-ready. Color: Cisneros trimmed Leonardo/Teledyne; McConnell bought WFC.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,083,718 (-0.02% recorded)</h3>\n<ul>\n<li><b>Recorded Mon-Tue -S$1,842</b> after the 12th restatement (12-21 lifted S$10,525 to 10,085,560). Headline +0.01% / listed +0.06% remain stale-baseline artefacts.</li>\n<li><b>riskFlags EMPTY for the 2nd day</b> - the flag feed is confirmed broken (frozen baseline); track per-position moves manually until the watcher is fixed.</li>\n<li><b>Biggest book mover: VNM -3.83% to $15.31</b>; Asia bounced the other way - DBS +2.21% to $60.61, its first real bounce of the slide. US 4th up day: SPX 7,349.16 +0.66%, Nasdaq 25,017.28 +0.52% (first close above 25K).</li>\n<li><b>The one thing: Congress is legislating around Trump</b> - chip-export bill passed 331-0 (on his desk), Chinese-car ban through 2042 cleared 405-7, and his Epstein veto was overridden (415-5 / 98-1, first of the term). Trump opened the door to extending the China truce past Jan 10. Nvidia halted AI-GPU shipments to SG/MY/TH/ID data centres pending export licences.</li>\n</ul>\n<h3>Markets (Mon Dec 21)</h3>\n<ul>\n<li>US: SPX 7,349.16 +0.66%; Dow +0.45% (+220); VIX 17.00; <b>10y 5.01% - back above 5%</b>, ~19bp from the 5.20% TLT gate. ANT 148.50 -4.24% (Nasdaq-100 inclusion fade), AVGO 399.79 +2.24%, NVDA 141.44 +0.16%, MU 800.00 -0.79%.</li>\n<li>Miners/metals: GDX 76.47 -0.78%, SILJ flat, SLVP +0.74%, VNM 15.31 -3.83%. Settles: gold $3,640.60 (-1.0%), silver $42.40 (-0.8%) - third weak settle in a row.</li>\n<li>Asia Monday: STI 4,774.39 +1.47%; HSI 22,214.80 +0.95% (MiniMax +13.2%, Alibaba +3.7%). DBS 60.61 +2.21%; F&amp;N +2.38%; Tencent +2.46%; Xiaomi +1.98%; SMIC -1.84%. PBOC held LPRs; HK Nov CPI 2.2%.</li>\n<li>FX: USDSGD 1.3007; USDCNY ~6.70.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (8th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (3 in window, all filed 12-17)</h3>\n<ul>\n<li><b>Tom Kean Jr. (R, House) x2</b>: sold Stryker $1K-$15K and bought Akamai $1K-$15K (both dependent-child accounts). <b>Steve Cohen (D, House)</b>: bought T-bills $250K-$500K - the week's only size.</li>\n<li>Rolled out of window: McConnell WFC, Cisneros x14, Gottheimer, Armstrong, Peters (filed 12-15/16). <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Export Controls Modernization Act to Trump's desk (House 331-0):</b> most comprehensive export-control package ever (Mast); wraps AI OVERWATCH + Chip Security Act (diversion-detection mandated in exported chips) + MATCH Act. Warren, Banking chair from January, praised it. <a href=\"https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html\">Yahoo Finance</a></li>\n<li><b>Trump opens door to truce extension past Jan 10:</b> \"if we make the right deal\" (Bartiromo interview); China MOFCOM says both sides keep working on extension. Cliff still live - 19 days. <a href=\"https://1news.az/en/news/20261219090506860-Trump-allows-for-extension-of-trade-truce-between-the-U-S-and-China-after-January-10\">1news.az (indicative)</a></li>\n<li><b>Chinese-car ban cleared Congress</b> (House 405-7, Senate unanimous): ban through at least 2042, Commerce can extend indefinitely; on Trump's desk unsigned. <a href=\"https://finance.yahoo.com/markets/stocks/articles/congress-clears-15-ban-chinese-172411981.html\">Yahoo Finance / Reuters</a></li>\n<li><b>Epstein veto overridden - first of the term:</b> House 415-5, Senate 98-1; EFTA II is law, DOJ to fight parts in court; Garcia demands materials by Dec 24. <a href=\"https://www.yahoo.com/news/politics/articles/congress-overrides-trumps-veto-epstein-190317876.html\">Yahoo News</a></li>\n<li><b>Lutnick's brick rule</b> due in ~a month: chipmakers must trace export-restricted chips and disable units reaching China; ~127,000 H200s sold under China licences; Nvidia halted AI-GPU shipments to SG/MY/TH/ID data centres pending licences - SG data-centre supply risk. <a href=\"https://dentro.de/ai/news/\">dentro.de</a>, <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china\">Tom's Hardware</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Flag feed broken</b> (frozen baseline, 2nd empty day). <b>Truce cliff - 19 days, tone thawing</b> but unsigned; exposed: HK tech, SG banks/property.</li>\n<li><b>Silver line ~1.74x</b> (Mon settle: S$98,003 collateral vs ~S$56,240 loan); equity ~S$41,763; -$1 silver = -S$2,311; three weak settles in a row.</li>\n<li><b>10y 5.01% above 5%</b> with ECB effective Dec 23 and PCE + GDP-3 same day; duration gate 19bp away. Concentration: metals dominant; DBS -6.5% from peak. FX ~35% non-SGD. 12th restatement; L46.SI 404, 58th session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> silver $42.40, gold $3,640.60, GDX 76.47 - gate further away; no trigger, thin holiday tape exaggerates both ways.</li>\n<li><b>AI bottlenecks:</b> compliance bottleneck now law (pending signature) - diversion-detection + congressional oversight mandate; ANT inclusion fade -4.2% is front-run unwind; AVGO 399.79 near $400 tells custom silicon is where the incremental dollar goes.</li>\n<li><b>Defense/duration:</b> 10y 5.01%, 19bp from the 5.20% TLT gate; ECB + PCE Dec 23 could put the gate in play pre-holiday. Color: Cohen's $250-500K T-bill add is the week's only size.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
-      "member": "Mitch McConnell",
-      "chamber": "Senate",
-      "ticker": "WFC",
-      "type": "Buy",
-      "range": "$15K-$50K",
-      "date": "2026-12-15",
+      "member": "Tom Kean Jr.",
+      "chamber": "House",
+      "ticker": "SYK",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-17",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Alan Armstrong",
-      "chamber": "Senate",
-      "ticker": "FL transport rev bonds",
+      "member": "Tom Kean Jr.",
+      "chamber": "House",
+      "ticker": "AKAM",
       "type": "Buy",
-      "range": "$15K-$50K",
-      "date": "2026-12-15",
+      "range": "$1K-$15K",
+      "date": "2026-12-17",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Scott Peters",
+      "member": "Steve Cohen",
       "chamber": "House",
       "ticker": "T-Bill",
       "type": "Buy",
-      "range": "$100K-$250K",
-      "date": "2026-12-16",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "UTZ",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "TDY",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "FINMF (Leonardo)",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "ETN",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "UFPI",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "DSGX",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "SHAK",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "CYTK",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "COMP",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "BOOT",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "BNS",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "AZTA",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "PBT",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Gil Cisneros",
-      "chamber": "House",
-      "ticker": "NVS",
-      "type": "Buy",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "chamber": "House",
-      "ticker": "UTZ",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-15",
+      "range": "$250K-$500K",
+      "date": "2026-12-17",
       "url": "https://www.congressstock.com/trades"
     }
   ],
   "trumpWatch": [
     {
-      "title": "Lutnick hearing blows the Nvidia case wide open",
-      "detail": "Lutnick expects Alice Huang indicted 'very, very soon' - AG Blanche says he has no knowledge of impending charges. Lutnick blamed Bessent: 'the China trade team led by Secretary Bessent would be in charge of China export control policy and I am an implementer'. Warren: 'kiddie table'; Blunt Rochester: 'not fit for this job'; Kennedy: 'nonsense on stilts'. Teter/Lutnick conflict on when Nvidia blocked Megaspeed (June vs October 2025). Next witnesses by Jan 29: Nvidia GC Teter, board chair Jones plus board, BIS chief Kessler - subpoenas authorised; Scott to introduce affiliates-rule bill, wants Bessent and Greer; Warren wants Bessent and Rubio. Trump: 'defended himself very well'.",
-      "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html"
+      "title": "House passes Export Controls Modernization Act 331-0 - on Trump's desk",
+      "detail": "Most comprehensive export-control package in Congress history (Mast). Wraps AI OVERWATCH (congressional say on advanced-chip sales to China), Chip Security Act (diversion-detection safeguards mandated in exported chips) and MATCH Act (allies must match US equipment limits). Senate passed early Sunday by unanimous consent after it was freed from the stalled NDAA. Warren, Banking chair from January: 'Congress showed we can work together.'",
+      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
     },
     {
-      "title": "Bank of Japan hikes to 1.5% - 31-year high",
-      "detail": "BoJ raised 25bp Friday, its third hike this year, highest policy rate in 31 years, and signalled room for more. Synchronized Fed/ECB/BoJ tightening pushed the UST 10y to ~4.98%, just under 5% - yen/bond plumbing is the quiet risk under the equity melt-up.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      "title": "Trump opens door to extending China truce past Jan 10",
+      "detail": "'I think so, if we make the right deal' in the Bartiromo/America Business Forum interview published over the weekend; China's MOFCOM said Dec 17 both sides would keep working on an extension. The cliff is still live - 19 days - but the tone has shifted from silence to negotiation.",
+      "url": "https://1news.az/en/news/20261219090506860-Trump-allows-for-extension-of-trade-truce-between-the-U-S-and-China-after-January-10"
     },
     {
-      "title": "Micron sell-the-news -6.2%; rotation into cybersecurity",
-      "detail": "MU fell 6.2% Friday (intraday -10%) despite the $68B FQ2 guide and ~87% margin - crowding unwound after +189% in a year; SanDisk -9.7%. Rotation: FTNT +7.4%, CRWD +6.8%, PANW +6.4% - the market is shopping for the next bottleneck rather than paying up for the proven one.",
-      "url": "https://septinvesting.com/news/2026-12-18"
+      "title": "Chinese-car ban cleared Congress - also on Trump's desk",
+      "detail": "House 405-7 Thursday after a unanimous Senate; bans Chinese cars through at least 2042, Commerce can extend indefinitely, trucks/buses by 2032; ownership thresholds 25% then 20% (the Mercedes fix). Unsigned as of this morning; Beijing already summoned GM. Parallel headline risk into the Jan 10 window.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/congress-clears-15-ban-chinese-172411981.html"
     },
     {
-      "title": "Truce watch - day 6 of silence; 20 days to the Jan 10 cliff",
-      "detail": "No extension over the weekend; trackers confirm both China's rare-earth control suspension and the US tariff truce lapse Jan 10 with nothing published on renewal. FXI has lost $1.8B to redemptions this year with a 2.38 put/call ratio - hedging, not euphoria. China's controlled rare-earth exports to the US averaged 19.3t/month since the Oct 2025 deal; the Pentagon's $400M MP Materials stake and $110/kg NdPr floor are the real hedge.",
-      "url": "https://www.ainvest.com/news/read-the-receipt-on-the-trump-xi-truce-2612/"
+      "title": "Congress overrides Trump's Epstein veto - first of his second term",
+      "detail": "House 415-5, Senate 98-1 (Tuberville lone no). Epstein Files Transparency Act II is now law: victims, state AGs and prosecutors can sue DOJ over withheld files. Blanche says DOJ will fight parts in court; incoming Oversight chair Garcia demands materials by Dec 24. Massie: 'Trump's iron grip on the House GOP is over.'",
+      "url": "https://www.yahoo.com/news/politics/articles/congress-overrides-trumps-veto-epstein-190317876.html"
     },
     {
-      "title": "Trump vetoes Epstein files bill; praises Lutnick",
-      "detail": "Trump vetoed the Epstein files legislation Thursday, keeping the fight - and its Hill bandwidth cost - alive into the January truce/CPI/301 fortnight. On Lutnick: 'he defended himself very well'; 'bringing the chip industry back so that we make the chips here'.",
-      "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html"
+      "title": "Lutnick's brick rule coming; Nvidia halts SEA data-centre shipments",
+      "detail": "Tracking rule due in ~a month: chipmakers must trace export-restricted silicon and disable units landing in China; researchers warn the kill-switch is hackable. Lutnick disclosed ~127,000 H200s sold under China licences (State dissented). Nvidia stopped AI-GPU shipments to Singapore, Malaysia, Thailand and Indonesia data centres pending export licences, moving to lease-not-sell - direct supply risk to the SG data-centre theme.",
+      "url": "https://dentro.de/ai/news/"
     }
   ],
   "opportunities": [
     {
       "ticker": "GDX/SILJ/SLVP + silver",
-      "thesis": "Real assets (target 20%): whippy week - silver +5.2% Thursday then -1.3% Friday to $42.75; GDX 77.07 still below the 78.9 trigger; Monday live silver ~$43.47. Leveraged line ~1.76x gets nothing.",
-      "signal": "Gate untriggered: needs $44 reclaim + GDX 78.9. Watch the holiday-thinned week for a decisive settle."
+      "thesis": "Real assets (target 20%): three weak settles - silver $42.40, gold $3,640.60, GDX 76.47; the $44 reclaim + GDX 78.9 gate is further away. Leveraged line ~1.74x gets nothing.",
+      "signal": "No trigger. Thin holiday books exaggerate both directions - watch for a year-end squeeze either way."
     },
     {
-      "ticker": "NVDA/AVGO/ANT + cybersecurity, networking, power",
-      "thesis": "AI bottlenecks: week resolved upward (ANT +12.8% Friday, NVDA 141.22, AVGO 391.05); memory confirmed tight but crowded (MU -6.2%). Friday's rotation picked cybersecurity (PANW +6.4%, FTNT +7.4%, CRWD +6.8%) - the compliance/security layer is emerging as the next bottleneck, helped by the Hill's export-control drumbeat.",
-      "signal": "Prefer networking/power/custom silicon as the second leg and watch the security layer (PANW, FTNT, CRWD) as the third; do not chase the proven memory trade at +189% 1yr."
+      "ticker": "AVGO/NVDA/ANT + chip-compliance layer",
+      "thesis": "AI bottlenecks: 331-0 export-control vote mandates diversion-detection and congressional oversight - chip provenance/tracking becomes a sellable layer on top of the cyber rotation. ANT's inclusion fade (-4.2% to 148.50) is front-run unwind, not thesis damage; Nvidia's SEA shipment halt shows export compliance is its core risk.",
+      "signal": "AVGO 399.79 knocking on $400 - the print that confirms custom silicon takes the incremental dollar. Watch ANT fade for a re-entry per plan; do not chase."
     },
     {
       "ticker": "TLT (duration gate)",
-      "thesis": "Defense/duration: UST 10y 4.98%, ~22bp from the 5.20% trigger; BoJ at a 31-year high steepening global curves - fastest sustained gate approach yet.",
-      "signal": "Stay deployment-ready per plan. Color: Cisneros trimmed Leonardo/Teledyne; McConnell's spouse bought Wells Fargo - Congress rotating financials-over-defense too."
+      "thesis": "Defense/duration: 10y 5.01% - first close back above 5%, 19bp from the 5.20% trigger; ECB hike effective Dec 23 plus PCE + Q3 GDP-3 the same day.",
+      "signal": "Two hawkish prints could put the gate in play before the holiday. Stay deployment-ready per plan. Color: Cohen's $250-500K T-bill add is the week's only size."
     }
   ]
 }
