@@ -1,16 +1,22 @@
 {
-  "date": "2026-12-22",
-  "navSgd": 10083718.0,
-  "navChgPct": 0.009,
-  "listedChgPct": 0.056,
+  "date": "2026-12-23",
+  "navSgd": 10078227.0,
+  "navChgPct": -0.028,
+  "listedChgPct": -0.177,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.3007,
-    "CNY": 0.194253,
-    "HKD": 0.166109,
-    "MYR": 0.310875
+    "USD": 1.3005,
+    "CNY": 0.193931,
+    "HKD": 0.16602,
+    "MYR": 0.311758
   },
-  "riskFlags": [],
+  "riskFlags": [
+    {
+      "level": "critical",
+      "title": "SMIC -9.7% in a day",
+      "detail": "Position is 0.8% of NW."
+    }
+  ],
   "navHistory": [
     {
       "date": "2026-09-01",
@@ -270,86 +276,306 @@
     },
     {
       "date": "2026-12-22",
-      "nav": 10083718.0
+      "nav": 10080534.0
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 10078227.0
     }
   ],
-  "snapshotAt": "2026-12-22T07:40:17+08:00",
+  "snapshotAt": "2026-12-23T07:40:01+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,083,718 (-0.02% recorded)</h3>\n<ul>\n<li><b>Recorded Mon-Tue -S$1,842</b> after the 12th restatement (12-21 lifted S$10,525 to 10,085,560). Headline +0.01% / listed +0.06% remain stale-baseline artefacts.</li>\n<li><b>riskFlags EMPTY for the 2nd day</b> - the flag feed is confirmed broken (frozen baseline); track per-position moves manually until the watcher is fixed.</li>\n<li><b>Biggest book mover: VNM -3.83% to $15.31</b>; Asia bounced the other way - DBS +2.21% to $60.61, its first real bounce of the slide. US 4th up day: SPX 7,349.16 +0.66%, Nasdaq 25,017.28 +0.52% (first close above 25K).</li>\n<li><b>The one thing: Congress is legislating around Trump</b> - chip-export bill passed 331-0 (on his desk), Chinese-car ban through 2042 cleared 405-7, and his Epstein veto was overridden (415-5 / 98-1, first of the term). Trump opened the door to extending the China truce past Jan 10. Nvidia halted AI-GPU shipments to SG/MY/TH/ID data centres pending export licences.</li>\n</ul>\n<h3>Markets (Mon Dec 21)</h3>\n<ul>\n<li>US: SPX 7,349.16 +0.66%; Dow +0.45% (+220); VIX 17.00; <b>10y 5.01% - back above 5%</b>, ~19bp from the 5.20% TLT gate. ANT 148.50 -4.24% (Nasdaq-100 inclusion fade), AVGO 399.79 +2.24%, NVDA 141.44 +0.16%, MU 800.00 -0.79%.</li>\n<li>Miners/metals: GDX 76.47 -0.78%, SILJ flat, SLVP +0.74%, VNM 15.31 -3.83%. Settles: gold $3,640.60 (-1.0%), silver $42.40 (-0.8%) - third weak settle in a row.</li>\n<li>Asia Monday: STI 4,774.39 +1.47%; HSI 22,214.80 +0.95% (MiniMax +13.2%, Alibaba +3.7%). DBS 60.61 +2.21%; F&amp;N +2.38%; Tencent +2.46%; Xiaomi +1.98%; SMIC -1.84%. PBOC held LPRs; HK Nov CPI 2.2%.</li>\n<li>FX: USDSGD 1.3007; USDCNY ~6.70.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (8th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (3 in window, all filed 12-17)</h3>\n<ul>\n<li><b>Tom Kean Jr. (R, House) x2</b>: sold Stryker $1K-$15K and bought Akamai $1K-$15K (both dependent-child accounts). <b>Steve Cohen (D, House)</b>: bought T-bills $250K-$500K - the week's only size.</li>\n<li>Rolled out of window: McConnell WFC, Cisneros x14, Gottheimer, Armstrong, Peters (filed 12-15/16). <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Export Controls Modernization Act to Trump's desk (House 331-0):</b> most comprehensive export-control package ever (Mast); wraps AI OVERWATCH + Chip Security Act (diversion-detection mandated in exported chips) + MATCH Act. Warren, Banking chair from January, praised it. <a href=\"https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html\">Yahoo Finance</a></li>\n<li><b>Trump opens door to truce extension past Jan 10:</b> \"if we make the right deal\" (Bartiromo interview); China MOFCOM says both sides keep working on extension. Cliff still live - 19 days. <a href=\"https://1news.az/en/news/20261219090506860-Trump-allows-for-extension-of-trade-truce-between-the-U-S-and-China-after-January-10\">1news.az (indicative)</a></li>\n<li><b>Chinese-car ban cleared Congress</b> (House 405-7, Senate unanimous): ban through at least 2042, Commerce can extend indefinitely; on Trump's desk unsigned. <a href=\"https://finance.yahoo.com/markets/stocks/articles/congress-clears-15-ban-chinese-172411981.html\">Yahoo Finance / Reuters</a></li>\n<li><b>Epstein veto overridden - first of the term:</b> House 415-5, Senate 98-1; EFTA II is law, DOJ to fight parts in court; Garcia demands materials by Dec 24. <a href=\"https://www.yahoo.com/news/politics/articles/congress-overrides-trumps-veto-epstein-190317876.html\">Yahoo News</a></li>\n<li><b>Lutnick's brick rule</b> due in ~a month: chipmakers must trace export-restricted chips and disable units reaching China; ~127,000 H200s sold under China licences; Nvidia halted AI-GPU shipments to SG/MY/TH/ID data centres pending licences - SG data-centre supply risk. <a href=\"https://dentro.de/ai/news/\">dentro.de</a>, <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china\">Tom's Hardware</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>Flag feed broken</b> (frozen baseline, 2nd empty day). <b>Truce cliff - 19 days, tone thawing</b> but unsigned; exposed: HK tech, SG banks/property.</li>\n<li><b>Silver line ~1.74x</b> (Mon settle: S$98,003 collateral vs ~S$56,240 loan); equity ~S$41,763; -$1 silver = -S$2,311; three weak settles in a row.</li>\n<li><b>10y 5.01% above 5%</b> with ECB effective Dec 23 and PCE + GDP-3 same day; duration gate 19bp away. Concentration: metals dominant; DBS -6.5% from peak. FX ~35% non-SGD. 12th restatement; L46.SI 404, 58th session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> silver $42.40, gold $3,640.60, GDX 76.47 - gate further away; no trigger, thin holiday tape exaggerates both ways.</li>\n<li><b>AI bottlenecks:</b> compliance bottleneck now law (pending signature) - diversion-detection + congressional oversight mandate; ANT inclusion fade -4.2% is front-run unwind; AVGO 399.79 near $400 tells custom silicon is where the incremental dollar goes.</li>\n<li><b>Defense/duration:</b> 10y 5.01%, 19bp from the 5.20% TLT gate; ECB + PCE Dec 23 could put the gate in play pre-holiday. Color: Cohen's $250-500K T-bill add is the week's only size.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,078,227 (-0.02% recorded)</h3>\n<ul>\n<li><b>Recorded Tue-Wed -S$2,307</b> after the 13th restatement (12-22 cut S$3,184 to 10,080,534). Headline -0.03% / listed -0.18% remain stale-baseline artefacts.</li>\n<li><b>riskFlags: 1 critical - \"SMIC -9.7% in a day\"</b> - partially real. SMIC fell 6.6% Tuesday; the -9.7% matches its 5-session slide from the Dec 15 close (frozen-baseline flag again), but the move itself is large and real.</li>\n<li><b>Biggest book mover: SMIC -6.6% to HK$45.94</b> as the chip bill hit both sides of the Pacific - NVDA -4.6% to $134.93 (S and P Global also cut its credit rating), MRVL -9.5%, AMD -5.8%, AVGO -2.7%.</li>\n<li><b>The one thing: the tech war is escalating into the truce cliff</b> - chip bill awaits Trump's signature, Beijing threatened countermeasures, the Pentagon's full-stack Chinese-magnet ban lands Jan 1 (MP +11.7%), and China's rare-earth suspension expires Jan 10. Today: US PCE + Q3 GDP-3, ECB hike effective, 10y at 5.01%.</li>\n</ul>\n<h3>Markets (Tue Dec 22)</h3>\n<ul>\n<li>US: SPX 7,318.07 -0.42%; Nasdaq 24,745.98 -1.09% (back below 25K); Dow -0.04%; VIX 17.35; 10y 5.01%. Winners: MP Materials +11.7%, Gilead +3.8%, energy on the $90 Brent bid.</li>\n<li>Semis de-rated: NVDA 134.93 -4.6%, MRVL -9.5%, AMD 475.64 -5.8%, AVGO 388.94 -2.7% (under $400), MU 773.91 -3.3%, ANT 137.85 -7.2% (-11% from the inclusion peak).</li>\n<li>Miners/metals: GDX 76.05 -0.55%, SILJ -1.36%, SLVP -1.07%, VNM +0.52%. Settles: gold $3,618.40 (-0.5%), silver $41.78 (-0.3%) - fourth weak settle; Monday settles restated lower again.</li>\n<li>Asia Tuesday: STI 4,784.02 +0.20%; HSI 22,230.68 +0.07% (Chinese financials +1.7-2.3%). SMIC 45.94 -6.6%; Tencent -1.38%; Xiaomi -0.97%; DBS 60.50 -0.18%; Wing Tai +2.96%; CDL +1.62%; UOL +0.86%.</li>\n<li>FX: USDSGD 1.3005; USDCNY ~6.71.</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (9th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (27 in window, all Newhouse, filed 12-18)</h3>\n<ul>\n<li><b>Dan Newhouse (R, House) - 27 trades (spouse, $1K-$15K each, trade 12-11):</b> bought the power/grid bottleneck - VRT, GEV, ETN, CEG, AEE, AEIS, ALB, CAT, BKR; bought semis - NVDA, AVGO, AMD, QCOM, AMAT, DELL; bought DECK, BKNG, ADSK, AXP; sold PANW (profit after the cyber run), AAPL, ACN, DHR, NKE, MPC, EVRG, VMRK.</li>\n<li><b>Read:</b> a House member who passed the chip bill 331-0 spent Dec 11 buying the AI-power value chain plus the semis he was about to restrict. Congress is buying the power layer while it legislates the chip layer. Rolled out: Kean x2, Cohen T-Bill (filed 12-17). <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Chip bill de-rated semis; signature pending:</b> NVDA -4.6% (rating cut), MRVL -9.5%; retaliation risk explicit. House passed on its last day before the Democratic Congress convenes Jan 3. <a href=\"https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html\">Yahoo Finance</a>, <a href=\"https://www.whsv.com/2026/12/22/house-passes-bill-tighten-ai-export-controls-aftermath-nvidia-hearings/\">AP</a></li>\n<li><b>Beijing threatens countermeasures over chip curbs</b> - rare earths the obvious lever: RE suspension expires Jan 10; Pentagon full-stack magnet ban (mine-to-magnet) effective Jan 1, waivers only for urgent cases. MP +11.7%, USAR up. <a href=\"https://www.benzinga.com/trading-ideas/movers/26/12/64371820/mp-materials-usa-rare-earth-stocks-rise-with-pentagons-china-magnet-ban-10-days-away\">Benzinga</a></li>\n<li><b>Trump warns of new-year Iran strikes if no deal;</b> Iran shut government offices for a day; Brent $90.02 (+6.2% wk) after 8+ tanker strikes - the oil bid underpinned energy. <a href=\"https://astig.ph/iran-government-shutdown-dec-22-oil-minister-bovard-2026/\">ASTIG.PH</a></li>\n<li><b>Rate gauntlet today:</b> US Nov PCE + Q3 GDP-3 tonight, ECB hike effective, 10y 5.01% - two-sided day for the 5.20% duration gate. Singapore Nov CPI due ~1pm SGT. <a href=\"https://www.stockstobuynow.ai/prediction/plpc-stock-price-prediction-2028/\">calendar</a></li>\n<li><b>Congress moves to ban its own trading:</b> Stop Insider Trading Act passed the House 296-126 Dec 9; broader STOP Stock Trading Act (S.6069) introduced Dec 18 - covers members, President, VP, Supreme Court, Cabinet. <a href=\"https://wgme.com/news/nation-world/fact-check-team-americans-see-congressional-stock-trading-as-corruption-senate-house\">WGME</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>SMIC flag:</b> frozen-baseline feed, but the move is real - HK chips repricing a harder tech war. Escalation loop: chip bill, Beijing countermeasures, Jan 1 magnet ban, Jan 10 truce/RE expiry (18 days). Exposure: SMIC, Tencent, Xiaomi; SG banks/property second-order.</li>\n<li><b>Silver line ~1.72x</b> (Tue settle: S$96,525 collateral vs ~S$56,240 loan); equity ~S$40,285; -$1 silver = -S$2,310; four weak settles.</li>\n<li><b>Rates:</b> 10y 5.01% into PCE + GDP-3 + ECB today; hot print puts 5.20% in play pre-Christmas. Brent $90 + Iran strike talk = stagflation tail. Concentration: metals dominant; DBS bounce stalled. FX ~35% non-SGD. 13th restatement; L46.SI 404, 59th session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Real assets (target 20%):</b> bifurcating - precious drifting (silver $41.78, GDX 76.05, gate further away) while critical minerals run hot into the Jan 1 Pentagon ban (MP +12%); the week's bottleneck is magnets, not bullion.</li>\n<li><b>AI bottlenecks - follow the power layer:</b> chip bill de-rates chip revenue but not power capex; Newhouse mapped the trade (VRT/GEV/ETN/CEG/AEE/AEIS/ALB/CAT/BKR). ANT 137.85 now -11% from the inclusion peak - approaching watch level, not yet re-entry.</li>\n<li><b>Defense/duration:</b> gate day - 10y 5.01%, PCE + GDP-3 tonight, ECB effective; 5.20% one hot print away. Defense materials already paying (MP +12%); oil at $90 argues for trigger discipline.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
-      "member": "Tom Kean Jr.",
+      "member": "Dan Newhouse",
       "chamber": "House",
-      "ticker": "SYK",
+      "ticker": "VRT",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "QCOM",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "NVDA",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "GEV",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "ETN",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "DELL",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "DECK",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "CEG",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "CAT",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AVGO",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "BKNG",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "BKR",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "ADSK",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AMAT",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AXP",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AEE",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "ALB",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AMD",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AEIS",
+      "type": "Buy",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "VMRK",
       "type": "Sell",
       "range": "$1K-$15K",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Tom Kean Jr.",
+      "member": "Dan Newhouse",
       "chamber": "House",
-      "ticker": "AKAM",
-      "type": "Buy",
+      "ticker": "PANW",
+      "type": "Sell",
       "range": "$1K-$15K",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "url": "https://www.congressstock.com/trades"
     },
     {
-      "member": "Steve Cohen",
+      "member": "Dan Newhouse",
       "chamber": "House",
-      "ticker": "T-Bill",
-      "type": "Buy",
-      "range": "$250K-$500K",
-      "date": "2026-12-17",
+      "ticker": "NKE",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "MPC",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "EVRG",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "DHR",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "AAPL",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
+      "url": "https://www.congressstock.com/trades"
+    },
+    {
+      "member": "Dan Newhouse",
+      "chamber": "House",
+      "ticker": "ACN",
+      "type": "Sell",
+      "range": "$1K-$15K",
+      "date": "2026-12-18",
       "url": "https://www.congressstock.com/trades"
     }
   ],
   "trumpWatch": [
     {
-      "title": "House passes Export Controls Modernization Act 331-0 - on Trump's desk",
-      "detail": "Most comprehensive export-control package in Congress history (Mast). Wraps AI OVERWATCH (congressional say on advanced-chip sales to China), Chip Security Act (diversion-detection safeguards mandated in exported chips) and MATCH Act (allies must match US equipment limits). Senate passed early Sunday by unanimous consent after it was freed from the stalled NDAA. Warren, Banking chair from January: 'Congress showed we can work together.'",
-      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+      "title": "Chip bill de-rates semis; Trump signature pending",
+      "detail": "NVDA -4.6% Tuesday (S and P Global also cut its credit rating), MRVL -9.5%, AMD -5.8%, AVGO -2.7%. The Export Controls Modernization Act passed the House 331-0 on the last day before the Democratic Congress convenes Jan 3; the White House has not said when Trump signs. Retaliation risk is explicit.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html"
     },
     {
-      "title": "Trump opens door to extending China truce past Jan 10",
-      "detail": "'I think so, if we make the right deal' in the Bartiromo/America Business Forum interview published over the weekend; China's MOFCOM said Dec 17 both sides would keep working on an extension. The cliff is still live - 19 days - but the tone has shifted from silence to negotiation.",
-      "url": "https://1news.az/en/news/20261219090506860-Trump-allows-for-extension-of-trade-truce-between-the-U-S-and-China-after-January-10"
+      "title": "Beijing threatens countermeasures; Pentagon magnet ban lands Jan 1",
+      "detail": "Unspecified countermeasures flagged after the chip curbs; rare earths the obvious lever - China's export-control suspension expires Jan 10 and the Pentagon's full-stack Chinese-magnet ban (mine-to-magnet, NdFeB + SmCo) takes effect Jan 1 with waivers only for urgent cases. MP +11.7%, USA Rare Earth up Tuesday.",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64371820/mp-materials-usa-rare-earth-stocks-rise-with-pentagons-china-magnet-ban-10-days-away"
     },
     {
-      "title": "Chinese-car ban cleared Congress - also on Trump's desk",
-      "detail": "House 405-7 Thursday after a unanimous Senate; bans Chinese cars through at least 2042, Commerce can extend indefinitely, trucks/buses by 2032; ownership thresholds 25% then 20% (the Mercedes fix). Unsigned as of this morning; Beijing already summoned GM. Parallel headline risk into the Jan 10 window.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/congress-clears-15-ban-chinese-172411981.html"
+      "title": "Trump warns of new-year Iran strikes if no deal; Brent $90",
+      "detail": "Iran shut all government offices for a day to save gas and confirmed a sanctioned oil minister. Brent settled $90.02 Friday (+6.2% on the week) after Iran struck at least eight tankers in 24 hours; Middle East exports still at 110% of pre-war levels (JPMorgan). The oil bid underpinned energy Tuesday.",
+      "url": "https://astig.ph/iran-government-shutdown-dec-22-oil-minister-bovard-2026/"
     },
     {
-      "title": "Congress overrides Trump's Epstein veto - first of his second term",
-      "detail": "House 415-5, Senate 98-1 (Tuberville lone no). Epstein Files Transparency Act II is now law: victims, state AGs and prosecutors can sue DOJ over withheld files. Blanche says DOJ will fight parts in court; incoming Oversight chair Garcia demands materials by Dec 24. Massie: 'Trump's iron grip on the House GOP is over.'",
-      "url": "https://www.yahoo.com/news/politics/articles/congress-overrides-trumps-veto-epstein-190317876.html"
+      "title": "Rate gauntlet today: PCE + GDP-3, ECB effective, 10y at 5.01%",
+      "detail": "US November PCE inflation and Q3 GDP (third estimate) tonight with the ECB hike effective the same day and the UST 10y already back above 5% - a two-sided day for the 5.20% duration gate. Singapore November CPI due about 1pm SGT today.",
+      "url": "https://www.stockstobuynow.ai/prediction/plpc-stock-price-prediction-2028/"
     },
     {
-      "title": "Lutnick's brick rule coming; Nvidia halts SEA data-centre shipments",
-      "detail": "Tracking rule due in ~a month: chipmakers must trace export-restricted silicon and disable units landing in China; researchers warn the kill-switch is hackable. Lutnick disclosed ~127,000 H200s sold under China licences (State dissented). Nvidia stopped AI-GPU shipments to Singapore, Malaysia, Thailand and Indonesia data centres pending export licences, moving to lease-not-sell - direct supply risk to the SG data-centre theme.",
-      "url": "https://dentro.de/ai/news/"
+      "title": "Congress moves to ban its own stock trading",
+      "detail": "House passed the Stop Insider Trading Act 296-126 on Dec 9; on Dec 18 Gillibrand and Moody introduced the broader STOP Stock Trading Act (S.6069) - no individual stocks for members, spouses, the President, VP, Supreme Court and Cabinet. Lands the same week as Newhouse's 27-trade filing.",
+      "url": "https://wgme.com/news/nation-world/fact-check-team-americans-see-congressional-stock-trading-as-corruption-senate-house"
     }
   ],
   "opportunities": [
     {
-      "ticker": "GDX/SILJ/SLVP + silver",
-      "thesis": "Real assets (target 20%): three weak settles - silver $42.40, gold $3,640.60, GDX 76.47; the $44 reclaim + GDX 78.9 gate is further away. Leveraged line ~1.74x gets nothing.",
-      "signal": "No trigger. Thin holiday books exaggerate both directions - watch for a year-end squeeze either way."
+      "ticker": "GDX/SILJ/SLVP + critical minerals (MP/USAR)",
+      "thesis": "Real assets (target 20%): bifurcating - precious drifting (silver $41.78, gold $3,618.40, GDX 76.05; gate further away) while the critical-minerals leg runs hot into the Jan 1 Pentagon magnet ban (MP +12%, USAR funded, Niron building $1.8B plant).",
+      "signal": "No bullion trigger for the ~1.72x line. If the sleeve deploys, this week's bottleneck is magnets/heavy rare earths, not bullion."
     },
     {
-      "ticker": "AVGO/NVDA/ANT + chip-compliance layer",
-      "thesis": "AI bottlenecks: 331-0 export-control vote mandates diversion-detection and congressional oversight - chip provenance/tracking becomes a sellable layer on top of the cyber rotation. ANT's inclusion fade (-4.2% to 148.50) is front-run unwind, not thesis damage; Nvidia's SEA shipment halt shows export compliance is its core risk.",
-      "signal": "AVGO 399.79 knocking on $400 - the print that confirms custom silicon takes the incremental dollar. Watch ANT fade for a re-entry per plan; do not chase."
+      "ticker": "VRT/GEV/ETN/CEG + grid-power layer",
+      "thesis": "AI bottlenecks: the chip bill de-rates chip revenue (NVDA -4.6%, AVGO back under $400) but does nothing to power capex - and Congress itself mapped the trade: Newhouse bought Vertiv, GE Vernova, Eaton, Constellation, Ameren, Advanced Energy, Albemarle, CAT and Baker Hughes on Dec 11.",
+      "signal": "Grid/electrification is where policy and order flow align. ANT 137.85 is -11% off the inclusion peak - approaching the watch level, not yet the re-entry per plan."
     },
     {
       "ticker": "TLT (duration gate)",
-      "thesis": "Defense/duration: 10y 5.01% - first close back above 5%, 19bp from the 5.20% trigger; ECB hike effective Dec 23 plus PCE + Q3 GDP-3 the same day.",
-      "signal": "Two hawkish prints could put the gate in play before the holiday. Stay deployment-ready per plan. Color: Cohen's $250-500K T-bill add is the week's only size."
+      "thesis": "Defense/duration: 10y 5.01% with PCE + Q3 GDP-3 tonight and the ECB hike effective - 5.20% is one hot print away; defense materials already paying (MP +12%); oil at $90 with Iran strike talk adds the stagflation tail.",
+      "signal": "Trigger discipline, not anticipation: a hot print puts the gate in play before Christmas; stay deployment-ready per plan."
     }
   ]
 }
