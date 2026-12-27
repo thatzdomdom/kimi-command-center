@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-25",
-  "navSgd": 10101842.0,
-  "navChgPct": 0.292,
-  "listedChgPct": 1.862,
+  "date": "2026-12-28",
+  "navSgd": 10102341.0,
+  "navChgPct": 0.293,
+  "listedChgPct": 1.869,
   "fx": {
     "SGD": 1.0,
-    "USD": 1.2985,
-    "CNY": 0.194698,
-    "HKD": 0.165682,
-    "MYR": 0.312515
+    "USD": 1.2989,
+    "CNY": 0.1947,
+    "HKD": 0.165727,
+    "MYR": 0.312611
   },
   "riskFlags": [
     {
@@ -288,338 +288,72 @@
     },
     {
       "date": "2026-12-25",
-      "nav": 10101842.0
+      "nav": 10102126.0
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 10102341.0
     }
   ],
-  "snapshotAt": "2026-12-25T07:40:26+08:00",
+  "snapshotAt": "2026-12-28T07:40:13+08:00",
   "priceErrors": [
     "L46.SI: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/L46.SI?interval=1d&range=5d"
   ],
-  "briefHtml": "<h3>NAV S$10,101,842 (+0.02% recorded)</h3>\n<ul>\n<li><b>Recorded Thu-Fri +S$2,375</b> after the 15th restatement (12-24 revised UP S$5,001 to 10,099,467). Headline +0.29% / listed +1.86% remain stale-baseline artefacts.</li>\n<li><b>riskFlags: 1 critical - \"SMIC -12.1% in a day\"</b> - frozen-baseline flag (off the Dec 18 close of 50.10). Real move: -0.99% Thursday, a seventh straight down day, -13.4% from Dec 15. Position is 0.8% of NW.</li>\n<li><b>The overnight story is a collision:</b> the US and China extended the trade truce six months - to July 10, 2027 - defusing the Jan 10 rare-earth/tariff cliff, while Trump told NBC he WILL sign the chip bill (\"I'm not going to do a veto\") despite warning of \"a large-scale trade war, and worse.\" Beijing called the bill a \"serious departure\" from the Xi-Trump understandings and promised \"resolute countermeasures.\"</li>\n<li><b>The one thing: the macro cliff is gone, the tech-war cliff sharpened</b> - tariffs and rare earths are a July problem now, but the chip bill signs within days, Singapore charges Megaspeed on Monday, and SMIC is being repriced daily for it. Book: Xiaomi +2.1%; SMIC -0.99% (7th down day). Theme: MP +7.3% into the Jan 1 magnet ban.</li>\n</ul>\n<h3>Markets (Thu Dec 24, Christmas Eve)</h3>\n<ul>\n<li>US (early close): SPX 7,430.93 +0.71%; Nasdaq 25,187.15 +0.63%; <b>Dow 50,539.15 +0.86%</b> (second record day above 50K); VIX 14.82 (-5.5%); 10y 5.03% flat.</li>\n<li>Chips mixed on the signing news: ASML -1.5%, AMD -1.6%, AMAT -1.8%, MU 760.19 -1.41% (-5.6% from Dec 18); NVDA 141.83 +0.72%; AVGO 398.38 -0.32%; <b>ANT 157.05 +2.71%</b>; <b>MP +7.26%</b>.</li>\n<li>Miners/metals: GDX 77.72 +0.70%, SILJ 21.49 +0.19%, SLVP 27.50 +0.44%, VNM 15.16 -1.49%. Settles: gold $3,646.70, silver $42.75 - but Wednesday restated DOWN again (gold to 3,618.60, silver to 41.46).</li>\n<li>Asia Thursday (shortened sessions): STI 4,825.70 (+0.4% vs Wednesday); HSI 22,697.41 +0.46% (5th straight gain). Xiaomi 25.22 +2.11%; SMIC 44.04 -0.99%; Tencent 358.80 -0.50%; DBS 61.13 +0.48%; CDL 6.29 +1.13%; Wing Tai +1.46%; UOL +0.71%; F&amp;N 1.29 -1.53%; Singtel -0.23%.</li>\n<li>FX: USDSGD 1.2985; USDCNY ~6.67 (yuan at multi-year highs).</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (11th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (31 in window, all Hern, all sells, filed 12-22)</h3>\n<ul>\n<li><b>Rep. Kevin Hern (R, House) - 31 trades, ALL SELLS, trade dates 12-11 to 12-17:</b> semis sold the week the House passed the chip bill 331-0 - ASML, TXN, INTC, STX; energy trimmed with Brent ~$90 - XOM x2, CVX x2, PSX, OKE, WMB; industrials/financials/consumer - ROK x2 ($100K-$250K each, the largest), JPM x2, LOW x2, CMI x2, PWR, MSFT, WMT, V, WELL, ORLY; small caps - OGE, CSX, COST, KO, BOKF, ETN. <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n<li><b>Read:</b> Newhouse bought the AI-power dip on 12-11 while Hern was selling semis, energy and automation into strength the same week - including ASML and TXN days before the 331-0 vote. One member bought the power layer; another distributed the chip layer. Both trades make sense only if the bill becomes law - which Trump confirmed on Christmas Eve.</li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Truce EXTENDED six months, to July 10, 2027:</b> announced Dec 24 after the Doral G20 dinner - keeps tariffs low and eases export restrictions including rare earths. The Jan 10 cliff anchoring this brief's risk section for weeks is defused. <a href=\"https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce\">NPR</a>, <a href=\"https://abc7ny.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/\">ABC7</a></li>\n<li><b>Trump will sign the chip bill:</b> \"I'm not going to do a veto\" (NBC, Dec 24) - sign \"soon, as it gets sent to me\"; he still warns of \"a large-scale trade war, and worse.\" Two tiers: elite chips barred from countries of concern, mid-tier licensed with 15-day congressional notice; location verification; cloud-access licensing; higher penalties. Beijing: \"serious departure\" from the Xi-Trump understandings, \"resolute countermeasures\" if not halted. <a href=\"https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html\">Yahoo Finance</a>, <a href=\"https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/\">CBS News</a></li>\n<li><b>Megaspeed charged Monday (Dec 29) in Singapore:</b> court documents show prosecutors preparing criminal charges against the Singapore-based Nvidia customer at the centre of the chip-diversion allegations (Alice Huang's employer until Aug 2025). Company denies violating US export controls. Lands on Singapore soil - watch the local data-centre/AI-hub narrative. <a href=\"https://www.ms.now/news/trump-ai-chip-export-bill-veto\">MS NOW</a></li>\n<li><b>Christmas Eve session: records again, chips mixed:</b> Dow 50,539 (+0.86%), VIX 14.82; ASML -1.5%, AMD -1.6%, AMAT -1.8%, MU -1.4% on the signing news while NVDA held. MP +7.26% - the Jan 1 Pentagon full-stack magnet ban is NOT part of the truce and lands in 7 days. <a href=\"https://aiweekly.co/alerts/trump-to-sign-export-controls-bill-warns-of-chip-market-crash\">AI Weekly</a>, <a href=\"https://finance.yahoo.com/economy/policy/articles/trump-secures-6-month-china-144000745.html\">Yahoo Finance</a></li>\n<li><b>DOJ faced its Christmas Eve EFTA II deadline:</b> unredacted Epstein records (FBI interviews, charging memos, Trump-referencing documents) due to Congress Dec 24; AG Blanche calls the law unconstitutional and will fight portions; Congress, state AGs and victims can sue for non-compliance. <a href=\"https://www.newsnationnow.com/politics/justice-christmas-eve-deadline-epstein-files/\">NewsNation</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>SMIC flag:</b> broken mechanism, real trend - 7 straight down days, -13.4% from Dec 15, 0.8% of NW. The truce/tech-war split: tariffs and rare-earth curbs pushed to July 10, but escalation is now concentrated in chips, where the book is exposed - SMIC gets the bill, Tencent/Xiaomi get the truce.</li>\n<li><b>Magnet ban stands alone:</b> the Jan 1 Pentagon ban is a defense rule, not covered by the truce - MP +7.3% says the market knows. Records + complacency: Dow 50,539, VIX 14.82, 10y 5.03% - 17bp from the gate; thin holiday tape; FOMC minutes Dec 30.</li>\n<li><b>Silver line ~1.75x</b> (Thu settle: ~S$98,633 collateral vs ~S$56,240 loan); equity ~S$42,393; -$1 silver = -S$2,307. Caution: Wednesday restated to 41.46 - provisional. Concentration: metals dominant; DBS 61.13 recovering. FX ~35% non-SGD; USDSGD softened to 1.2985. 15th restatement; L46.SI 404, 61st session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>Asia barbell (target 10%) - the truce removes the worst tail:</b> six months of tariff/rare-earth stability plus a multi-year-high yuan is the friendliest macro backdrop for China consumer/platform tech all quarter - HSI five straight up days. The bifurcation is the tell: software/consumer up, foundry/hardware down; truce beneficiaries and chip-bill targets are now cleanly separable.</li>\n<li><b>Real assets (target 20%) - magnets are now a pure US-policy story:</b> the truce postpones Chinese RE leverage, but the Jan 1 Pentagon ban does not move - MP +7.3%. Silver settled $42.75, GDX 77.72 closing on the 78.9 gate - watch, not yet: settles still restating lower overnight.</li>\n<li><b>AI bottlenecks (target 15%) - signature imminent, tiers codified:</b> structurally negative for China-exposed chip revenue (SMIC, ASML -1.5%, MU -5.6% from Dec 18), neutral-to-positive for the power layer (ANT 157.05). Megaspeed charged Monday keeps the enforcement ratchet turning. Newhouse's map (VRT/GEV/ETN/CEG) unchanged; Hern sold the names the bill hurts.</li>\n</ul>",
+  "briefHtml": "<h3>NAV S$10,102,341 (+0.00% recorded)</h3>\n<ul>\n<li><b>Recorded Fri-Mon +S$215</b> after the 16th restatement (12-25 revised UP S$284 to 10,102,126). Headline +0.29% / listed +1.87% remain stale-baseline artefacts. US closed Friday; SGX/HKEX reopen this morning.</li>\n<li><b>riskFlags: 1 critical - \"SMIC -12.1% in a day\"</b> - frozen-baseline flag (off the Dec 18 close of 50.10). SMIC last traded Thursday at HK$44.04, a seventh straight down day (-13.4% from Dec 15); HKEX reopens today. Position is 0.8% of NW.</li>\n<li><b>The weekend story is a reversal:</b> Trump will NOT sign the Export Controls Modernization Act but lets it become law without his signature on Jan 1 - it \"does serious damage to our relationship with China,\" he posted, blaming the bill for China ending US agriculture purchases. Three days earlier he had told NBC \"I'm going to sign it.\"</li>\n<li><b>The one thing: the tech war is now statute, not negotiation</b> - the two-tier chip regime becomes law unsigned Jan 1, the same day the Pentagon magnet ban bites (MP +25% in 6 sessions), Megaspeed is charged in Singapore today, and the truce floor holds to Jul 10, 2027. Book mover: SMIC frozen at 44.04 (7 down days); theme mover: MP 41.56.</li>\n</ul>\n<h3>Markets</h3>\n<ul>\n<li>US closed Friday Dec 26; last cash close Thu Dec 24: SPX 7,430.93; Nasdaq 25,187.15; <b>Dow 50,539.15</b>; VIX 14.82; 10y 5.03% - 17bp from the 5.20% gate.</li>\n<li>Book ETFs (Thu): GDX 77.72; SILJ 21.49; SLVP 27.50; VNM 15.16; NVDA 141.83; AVGO 398.38; MU 760.19; ANT 157.05; <b>MP 41.56 (+3.7% d/d, +25% in 6 sessions)</b> into the Jan 1 magnet ban.</li>\n<li>Early-Monday Globex marks (12-27): <b>gold $3,637.70</b> (vs Thu settle 3,646.70); <b>silver $42.67</b> - Thursday's settle was restated 42.75 to 42.42, so silver is actually UP ~0.6% vs the restated number. Provisional - settles keep restating.</li>\n<li>Asia last traded Thursday (SGX/HKEX reopen this morning): STI 4,825.70 (+0.4%); HSI 22,697.41 +0.46% (5th straight gain). Xiaomi 25.22; SMIC 44.04 (7th down day); Tencent 358.80; DBS 61.13; CDL 6.29; UOL 7.08; F&amp;N 1.29; Wing Tai 1.39; Singtel 4.27. First full session to price the truce AND the chip law together.</li>\n<li>FX: USDSGD 1.2989; USDCNY ~6.67 (yuan at multi-year highs).</li>\n</ul>\n<h3>Insider trades</h3>\n<ul><li>None found (14th consecutive day) for held SGX/HKEX names. US holdings are ETFs - no insider filings exist.</li></ul>\n<h3>Congress trades (1 in window)</h3>\n<ul>\n<li><b>Rep. Dwight Evans (D, House) - sold NVDA $1K-$15K</b>, trade date 12-11, filed 12-23. A House Democrat trimmed Nvidia the same month the chamber voted 331-0 to restrict chip exports. <a href=\"https://www.congressstock.com/trades\">congressstock.com</a></li>\n<li>Nothing filed 12-24 to today (Christmas recess; new Congress convenes Jan 3). Rolled out of window: <b>Hern's 31-trade all-sell package</b> (ASML, TXN, INTC, STX, energy, industrials) and Newhouse's power-layer buys (VRT/GEV/ETN/CEG) - the standing picture: Hern sold the chip layer, Newhouse bought the power layer, into a bill that becomes law unsigned Jan 1.</li>\n</ul>\n<h3>Trump / policy watch</h3>\n<ul>\n<li><b>Trump will NOT sign the chip bill - it becomes law unsigned Jan 1:</b> Sunday Truth Social reversal - \"I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China... I will allow this misguided Legislation to move forward.\" He blamed the bill for China ending its pledge to buy US agriculture. Two tiers (elite barred, mid-tier licensed with 15-day notice), location verification, cloud-access licensing, higher penalties. Warren: \"a step forward to ensure AI technology is not used against us.\" <a href=\"https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him\">AP via US News</a>, <a href=\"https://www.yahoo.com/news/politics/articles/trump-allow-ai-chip-export-220848263.html\">USA Today via Yahoo</a></li>\n<li><b>Megaspeed charged in Singapore TODAY:</b> two counts under Section 54(1)(b) and 54(2)(b) of the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act - converting, transferring or removing alleged criminal proceeds from Singapore's jurisdiction. First criminal counts directly against Megaspeed after a 22-month investigation; company denies wrongdoing. <a href=\"https://mlq.ai/news/singapore-prosecutors-to-charge-megaspeed-international-on-dec-28-over-criminal-proceeds/\">MLQ</a>, <a href=\"https://i10x.ai/news/singapore-criminal-charges-megaspeed-dec-28-nvidia-chip-smuggling\">i10x</a></li>\n<li><b>T-3 days to the Jan 1 Pentagon full-stack Chinese-magnet ban:</b> a defense rule, NOT part of the truce extension - MP +25% in six sessions to $41.56 says the market is pricing the bottleneck, not the diplomacy. <a href=\"https://aiweekly.co/alerts/trump-to-sign-export-controls-bill-warns-of-chip-market-crash\">AI Weekly</a>, <a href=\"https://abc7ny.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/\">ABC7</a></li>\n<li><b>Truce holding, chip track decoupling from the trade track:</b> tariffs and rare-earth curbs are a Jul 10, 2027 problem; Beijing's \"resolute countermeasures\" threat now points at a statute, and Trump's own post counts the ag-purchase reversal as countermeasure number one. <a href=\"https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce\">NPR</a>, <a href=\"https://abc7ny.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/\">ABC7</a></li>\n<li><b>Jan 3: new Congress - Democratic Senate (56 seats), Warren chairs Banking</b> the week the chip law takes effect; Nvidia board/Teter/Kessler testimony deadline Jan 29. DOJ's Dec 24 Epstein-files deadline has passed; AG Blanche calls the law unconstitutional and will fight portions. <a href=\"https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him\">US News</a>, <a href=\"https://www.newsnationnow.com/politics/justice-christmas-eve-deadline-epstein-files/\">NewsNation</a></li>\n</ul>\n<h3>Risk</h3>\n<ul>\n<li><b>SMIC flag frozen</b> (7 straight down days through Thursday, -13.4% from Dec 15, 0.8% of NW); HKEX reopens today - the flag unfreezes one way or the other. Statute risk is now law risk: countermeasures point at a law, not a bill - SMIC gets the law, Tencent/Xiaomi get the truce.</li>\n<li><b>Magnet ban stands alone</b> (T-3, not covered by the truce; MP +25%). Records + complacency: Dow 50,539, VIX 14.82, 10y 5.03% - 17bp from the gate; thin year-end tape; FOMC minutes Dec 30.</li>\n<li><b>Silver line ~1.74x</b> (Thu restated settle $42.42 x 1.2989: ~S$97,921 collateral vs ~S$56,240 loan); equity ~S$41,681; -$1 silver = -S$2,308; third straight settle restatement - provisional. Concentration: metals dominant; DBS 61.13 recovering. FX ~35% non-SGD; USDSGD 1.2989. 16th NAV restatement; L46.SI 404, 62nd session.</li>\n</ul>\n<h3>Alpha (signals, not advice; ~62% idle cash)</h3>\n<ul>\n<li><b>AI bottlenecks (target 15%) - the two-tier regime becomes statute Thursday:</b> export control leaves executive discretion (harder to bargain away, easier to extend) - structurally negative for China-exposed chip revenue (SMIC; MU -5.6% from Dec 18), neutral-to-positive for the power layer (ANT 157.05). Megaspeed charged on Singapore soil today keeps the enforcement ratchet local. The congressional tape agrees: Hern sold ASML/TXN/INTC/STX, Evans trimmed NVDA, Newhouse bought VRT/GEV/ETN/CEG.</li>\n<li><b>Real assets (target 20%) - magnets are the live expression:</b> T-3 to the Pentagon ban, MP +25% in six sessions. Silver's Sunday mark ($42.67) is up vs the restated Thursday settle ($42.42) - but settles keep restating, so watch, not yet: no trigger for the ~1.74x line; GDX 77.72 remains below the 78.9 deployment gate.</li>\n<li><b>Asia barbell (target 10%) - first full session to price both facts:</b> SGX/HKEX reopen with the truce floor (Jul 10, 2027) and the chip-law ceiling (Jan 1) both new. The bifurcation is the signal: if SMIC's 7-day slide extends while Tencent/Xiaomi hold, truce beneficiaries and chip-law targets are confirmed as separable exposures - the sleeve doesn't have to take both.</li>\n</ul>",
   "insiderTrades": [],
   "congressTrades": [
     {
-      "member": "Kevin Hern",
+      "member": "Dwight Evans",
       "chamber": "House",
-      "ticker": "WMB",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "WELL",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "WMT",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "V",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "ORLY",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "OGE",
+      "ticker": "NVDA",
       "type": "Sell",
       "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "XOM",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "CMI",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "CSX",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "COST",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "KO",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "CVX",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "BOKF",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "STX",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "ROK",
-      "type": "Sell",
-      "range": "$100K-$250K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "PSX",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "OKE",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "MSFT",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "LOW",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "JPM",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "XOM",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "ETN",
-      "type": "Sell",
-      "range": "$1K-$15K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "CVX",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "ASML",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "ROK",
-      "type": "Sell",
-      "range": "$100K-$250K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "PWR",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "LOW",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "JPM",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "CMI",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "TXN",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
-      "url": "https://www.congressstock.com/trades"
-    },
-    {
-      "member": "Kevin Hern",
-      "chamber": "House",
-      "ticker": "INTC",
-      "type": "Sell",
-      "range": "$15K-$50K",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "url": "https://www.congressstock.com/trades"
     }
   ],
   "trumpWatch": [
     {
-      "title": "US-China trade truce extended six months, to July 10, 2027",
-      "detail": "Announced December 24 following the Trump-Xi meeting at the G20 in Doral - keeps tariff rates low and eases export restrictions, including on rare earths. The Jan 10 expiry cliff that anchored the risk outlook for weeks is defused; the one-year truce agreed in South Korea in late 2025 had been set to expire Jan 10.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+      "title": "Trump will not sign the chip bill - it becomes law without his signature Jan 1",
+      "detail": "Sunday Truth Social reversal of Thursday's 'I'm going to sign it': 'I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China... I will allow this misguided Legislation to move forward.' He blamed the bill for China ending its pledge to buy US agriculture. Two chip tiers (elite barred from countries of concern, mid-tier licensed with 15-day congressional notice), location verification, cloud-access licensing, higher penalties. Warren, in line to chair Senate Banking from Jan 3, called it 'a step forward.'",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
     },
     {
-      "title": "Trump will sign the chip-export bill - 'I'm not going to do a veto'",
-      "detail": "Told NBC News Dec 24 he will sign the Export Controls Modernization Act 'soon, as it gets sent to me' while warning it could cause 'a large-scale trade war, and worse' and texting the WSJ 'the chip market is crashing!'. Two chip tiers (elite barred from countries of concern, mid-tier licensed with 15-day congressional notice), location verification, cloud-access licensing, higher penalties. Beijing's Foreign Ministry called it a 'serious departure' from the Xi-Trump understandings and promised 'resolute countermeasures' if not halted.",
-      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+      "title": "Megaspeed International scheduled to be charged in Singapore today",
+      "detail": "Two charges under Section 54(1)(b) and 54(2)(b) of the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act - converting, transferring or removing alleged criminal proceeds from Singapore's jurisdiction. The first criminal counts brought directly against Megaspeed after a 22-month investigation into the diversion of Nvidia-equipped servers to China; the company denies wrongdoing.",
+      "url": "https://mlq.ai/news/singapore-prosecutors-to-charge-megaspeed-international-on-dec-28-over-criminal-proceeds/"
     },
     {
-      "title": "Singapore prosecutors prepare to charge Megaspeed International on Monday",
-      "detail": "Court documents indicate criminal charges against the Singapore-based Nvidia customer at the centre of allegations that advanced US chips were diverted to China (Alice Huang, the alleged Chinese intelligence asset, was an executive until Aug 2025). The company denies violating US export controls. Charges expected Monday Dec 29 - lands on Singapore soil.",
-      "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto"
-    },
-    {
-      "title": "Christmas Eve: records again, chips mixed; MP +7.3% into the magnet ban",
-      "detail": "Dow 50,539.15 (+0.86%), VIX 14.82 in the shortened session; ASML -1.5%, AMD -1.6%, AMAT -1.8%, MU -1.4% on the signing news while NVDA held. MP +7.26% - the Jan 1 Pentagon full-stack Chinese-magnet ban is a defense rule, NOT part of the truce extension, and lands in 7 days.",
+      "title": "T-3 days to the Jan 1 Pentagon full-stack Chinese-magnet ban",
+      "detail": "A defense rule, NOT part of the truce extension. MP Materials closed Christmas Eve at $41.56, +3.7% on the day and +25% in six sessions - the market is pricing the bottleneck, not the diplomacy.",
       "url": "https://aiweekly.co/alerts/trump-to-sign-export-controls-bill-warns-of-chip-market-crash"
     },
     {
-      "title": "DOJ faced its Christmas Eve EFTA II deadline",
-      "detail": "Under the veto-overridden Epstein Files Transparency Act II, DOJ had to turn unredacted records (FBI interview reports, charging memoranda, all Trump-referencing documents) over to Congress by Dec 24. AG Blanche has called the law unconstitutional and says DOJ will fight portions; the law gives Congress, state AGs and victims the right to sue for non-compliance.",
+      "title": "Truce holding to Jul 10, 2027, but the chip track decouples from the trade track",
+      "detail": "Tariffs and rare-earth curbs are a July 2027 problem; chips and magnets are a this-week problem. Beijing's 'resolute countermeasures' threat now points at a statute rather than a negotiable bill, and Trump's own Sunday post counts China walking back agriculture purchases as the first visible countermeasure.",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+      "title": "Jan 3: new Congress convenes - Democratic Senate (56 seats), Warren chairs Banking",
+      "detail": "Warren takes the gavel the week the chip law takes effect, with the Nvidia board/Teter/Kessler testimony deadline on Jan 29. Separately, DOJ's Dec 24 Epstein-files (EFTA II) deadline has passed; AG Blanche calls the law unconstitutional and will fight portions.",
       "url": "https://www.newsnationnow.com/politics/justice-christmas-eve-deadline-epstein-files/"
     }
   ],
   "opportunities": [
     {
-      "ticker": "Tencent/Xiaomi + Asia barbell",
-      "thesis": "Asia barbell (target 10%): the truce extension (to July 10, 2027) removes the worst macro tail for China consumer/platform tech; yuan at multi-year highs (~6.67); HSI five straight up days; Xiaomi +2.1% Thursday. The bifurcation is the tell - software/consumer up, foundry/hardware down (SMIC 7 straight).",
-      "signal": "If the sleeve deploys, truce beneficiaries (platforms, consumer) and chip-bill targets (foundries, hardware) are now cleanly separable - the two exposures no longer have to be taken together."
+      "ticker": "ANT/VRT/GEV/ETN/CEG + power layer",
+      "thesis": "AI bottlenecks (target 15%): the two-tier chip regime becomes statute on Jan 1 - export control leaves executive discretion, structurally negative for China-exposed chip revenue (SMIC; MU -5.6% from Dec 18) and neutral-to-positive for power capex (ANT 157.05). Megaspeed charged on Singapore soil today keeps the enforcement ratchet local.",
+      "signal": "The congressional tape agrees with the map: Hern sold ASML/TXN/INTC/STX, Evans trimmed NVDA, Newhouse bought VRT/GEV/ETN/CEG - positioning for a law that now takes effect unsigned on Thursday."
     },
     {
       "ticker": "GDX/SILJ/SLVP + magnets (MP)",
-      "thesis": "Real assets (target 20%): the truce postpones Chinese rare-earth leverage, but the Jan 1 Pentagon full-stack magnet ban is a defense rule and does not move - MP +7.3% on Christmas Eve. Silver settled $42.75 (+3.1% vs the restated Wednesday) and GDX 77.72 is closing on the 78.9 deployment gate.",
-      "signal": "Watch, not yet: futures settles are still being restated lower overnight (Wed silver 42.28 to 41.46). No trigger for the ~1.75x silver line; the policy-backed magnet leg is the live expression."
+      "thesis": "Real assets (target 20%): T-3 to the Jan 1 Pentagon full-stack magnet ban; MP +25% in six sessions to $41.56. Silver's Sunday Globex mark ($42.67) is up vs the restated Thursday settle ($42.42); GDX 77.72 remains below the 78.9 deployment gate.",
+      "signal": "Watch, not yet: futures settles keep restating (third straight), so no trigger for the ~1.74x silver line. The policy-backed magnet leg is the live expression of the sleeve."
     },
     {
-      "ticker": "VRT/GEV/ETN/CEG + power layer",
-      "thesis": "AI bottlenecks (target 15%): the bill's two-tier regime (elite barred, mid-tier licensed with notice) is structurally negative for China-exposed chip revenue - SMIC, ASML -1.5%, MU -5.6% from Dec 18 - and neutral-to-positive for power capex: ANT 157.05 (+2.7%) again. Megaspeed charged Monday in Singapore keeps the enforcement ratchet turning.",
-      "signal": "Newhouse's map (VRT/GEV/ETN/CEG/AEE) is unchanged; Hern's 31-sell package is the mirror image - he distributed the names the bill hurts (ASML, TXN, INTC, STX) days before the vote."
+      "ticker": "Tencent/Xiaomi + Asia barbell",
+      "thesis": "Asia barbell (target 10%): SGX/HKEX reopen today - the first full session to price the truce floor (Jul 10, 2027) and the chip-law ceiling (Jan 1) together. SMIC sat out the holiday on a 7-day slide; Tencent/Xiaomi hold the truce bid; yuan ~6.67 at multi-year highs.",
+      "signal": "If SMIC's slide extends while Tencent/Xiaomi hold, truce beneficiaries and chip-law targets are confirmed as separable exposures - the sleeve doesn't have to take both."
     }
   ]
 }
